@@ -37,7 +37,9 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI.
    eng yangi davr. Tekshirib bo'lmagan fakt **joylanmaydi**: aniq manbasi bor boshqa faktga yoki shu mavzudagi boshqa faktga almashtir.
    Manbalar bir-biriga zid bo'lsa — o'sha raqamni ishlatma. Sabab-oqibatni manbasiz da'vo qilma (savol qilib qo'y).
 4. Raqamlar ODDIY xalqqa tushunarli: foiz, o'nli kasr, "har 1000 / har 10 000 kishiga" YO'Q. Faqat to'g'ridan-to'g'ri son ("6 500 ta kam"),
-   "2 baravar", "har 7 tadan 1 tasi", yaxlitlangan sonlar (muallif talabi, 18-dek).
+   "2 baravar", yaxlitlangan sonlar (muallif talabi, 18-dek).
+   TABIIY gapir: o'zgarishni "oldin → hozir" qilib ayt — "o'tgan yili 7 ta bola tug'ilgan bo'lsa, bu yil 6 ta", "48 mingdan 41 mingga tushdi".
+   "Har 7 tadan 1 tasi kam tug'ildi" kabi g'ayritabiiy ulushlar ISHLATILMAYDI (muallif, 18-dek). Har jumlani ovoz chiqarib o'qib ko'r: oddiy odam shunday gapiradimi?
    Hook radikal: aniq guruhga qaratilgan ("Nega toshkentliklar …?").
 5. Skript: hook "Nega …?" (ikki viloyat yoki aniq raqam), keyin "Xullas, …". 35–50 s. Raqamlar so'z bilan, "ming" ("bir ming" emas).
    Oxiri: savol + "Izohda yozing" + "Saqlab qo'ying va do'stingizga yuboring".
