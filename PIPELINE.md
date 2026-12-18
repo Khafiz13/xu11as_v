@@ -8,14 +8,17 @@ Javob va hisobotlar o'zbekcha, qisqa.
 ## Kunlik jadval (Asia/Tashkent)
 | Vaqt | Nima |
 |---|---|
-| 08:00–10:00 | 1 ta Trial Reel — **"viloyat va hayot"** (Hidden Origins statistik xarita) + 1 ta "kun fakti" storisi |
-| 19:00–20:00 | 1 ta Trial Reel — **geografiya / geopolitika** (V1–V5) + 1 ta "kun fakti" storisi |
-Geopolitika haftasiga 1–2 marta, qolgan kechqurunlar g'alati geografiya / yillar bo'yicha o'zgarish / chegaralar.
+| 08:00–10:00 | 1 ta Trial Reel + 1 ta "kun fakti" storisi |
+| 19:00–20:00 | 1 ta Trial Reel + 1 ta "kun fakti" storisi |
+**Mavzular ARALASH** (muallif, 18-dek): ertalab/kechqurun qat'iy bo'linmaydi; ketma-ket ikki post bir xil mavzu turida bo'lmasin.
+Har run Windsor statistikasidan profilda **eng ko'p uchgan** (ko'rish + ulashish/ko'rish %) videolarni topadi va keyingi videoni
+o'shalarning mavzu turi, formati va dizayniga asoslab qiladi (hozir: kuyov/kelin yoshi, ko'chish, uy narxi, oylik, ajrim, Qo'shtepa).
+Geopolitika haftasiga 1–2 marta.
 
 ## Versiyalar (mavzu turi → uslub, oldindan kelishilgan)
 | Mavzu turi | Uslub | Shablon |
 |---|---|---|
-| Viloyat va hayot (statistika) | Hidden Origins asl uslubi (iliq sun'iy yo'ldosh + relyef, markaz sarlavha, viloyat 'ko'tariladi', katta raqam + oq yorliq, tilla qator, #reyting, choropleth) | `templates/ho_original.py` (+`pipeline/dem.py NAME` relyef uchun) |
+| Viloyat va hayot (statistika) | **Hidden Origins ASOSIY DIZAYN — O'ZGARTIRILMAYDI** (Daromad/To'ylar videolari bilan bir xil: qorong'i relyefli sun'iy yo'ldosh, teal→sariq→to'q sariq→qizil viloyatlar, ko'tarilgan viloyat + krem yorliq, tilla chip, oq sarlavha + tilla qator, rangli reyting raqami, qora panel ustunlar, qora mushuk, markaz subtitr) | `templates/ho_main.py` (+`pipeline/dem.py NAME` relyef uchun) |
 | G'alati geografiya | V1 klassik sun'iy yo'ldosh | `templates/v1_classic_sox.py` (+`fetch_sox.py`) |
 | Geopolitika | V2 yorqin sun'iy yo'ldosh + navy/tilla kartochkalar | `templates/v2_satellite.py` |
 | A vs B / masofa / daryo | V3 sokin Map Story | `templates/v3.py` (+`v2_base.py`) |
@@ -33,7 +36,8 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI.
 3. **Faktlar qoidasi (muallif sharti):** har raqam rasmiy/ishonchli manbadan (stat.uz, cbu.uz, gov.uz, kun.uz, xalqaro tashkilotlar) va
    eng yangi davr. Tekshirib bo'lmagan fakt **joylanmaydi**: aniq manbasi bor boshqa faktga yoki shu mavzudagi boshqa faktga almashtir.
    Manbalar bir-biriga zid bo'lsa — o'sha raqamni ishlatma. Sabab-oqibatni manbasiz da'vo qilma (savol qilib qo'y).
-4. Raqamlar ODDIY bo'lsin: foiz va o'nli kasr yo'q — "har 7 tadan 1 tasi", "6 500 ta kam", yaxlitlangan sonlar (muallif talabi, 18-dek).
+4. Raqamlar ODDIY xalqqa tushunarli: foiz, o'nli kasr, "har 1000 / har 10 000 kishiga" YO'Q. Faqat to'g'ridan-to'g'ri son ("6 500 ta kam"),
+   "2 baravar", "har 7 tadan 1 tasi", yaxlitlangan sonlar (muallif talabi, 18-dek).
    Hook radikal: aniq guruhga qaratilgan ("Nega toshkentliklar …?").
 5. Skript: hook "Nega …?" (ikki viloyat yoki aniq raqam), keyin "Xullas, …". 35–50 s. Raqamlar so'z bilan, "ming" ("bir ming" emas).
    Oxiri: savol + "Izohda yozing" + "Saqlab qo'ying va do'stingizga yuboring".
