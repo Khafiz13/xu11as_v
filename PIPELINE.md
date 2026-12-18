@@ -15,7 +15,7 @@ Geopolitika haftasiga 1–2 marta, qolgan kechqurunlar g'alati geografiya / yill
 ## Versiyalar (mavzu turi → uslub, oldindan kelishilgan)
 | Mavzu turi | Uslub | Shablon |
 |---|---|---|
-| Viloyat va hayot (statistika) | Hidden Origins statistik xarita (qorong'i sun'iy yo'ldosh, viloyatlar rangda, ikki viloyat hook) | `templates/ho_stat.py` |
+| Viloyat va hayot (statistika) | Hidden Origins asl uslubi (iliq sun'iy yo'ldosh + relyef, markaz sarlavha, viloyat 'ko'tariladi', katta raqam + oq yorliq, tilla qator, #reyting, choropleth) | `templates/ho_original.py` (+`pipeline/dem.py NAME` relyef uchun) |
 | G'alati geografiya | V1 klassik sun'iy yo'ldosh | `templates/v1_classic_sox.py` (+`fetch_sox.py`) |
 | Geopolitika | V2 yorqin sun'iy yo'ldosh + navy/tilla kartochkalar | `templates/v2_satellite.py` |
 | A vs B / masofa / daryo | V3 sokin Map Story | `templates/v3.py` (+`v2_base.py`) |
@@ -33,17 +33,19 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI.
 3. **Faktlar qoidasi (muallif sharti):** har raqam rasmiy/ishonchli manbadan (stat.uz, cbu.uz, gov.uz, kun.uz, xalqaro tashkilotlar) va
    eng yangi davr. Tekshirib bo'lmagan fakt **joylanmaydi**: aniq manbasi bor boshqa faktga yoki shu mavzudagi boshqa faktga almashtir.
    Manbalar bir-biriga zid bo'lsa — o'sha raqamni ishlatma. Sabab-oqibatni manbasiz da'vo qilma (savol qilib qo'y).
-4. Skript: hook "Nega …?" (ikki viloyat yoki aniq raqam), keyin "Xullas, …". 35–50 s. Raqamlar so'z bilan, "ming" ("bir ming" emas).
+4. Raqamlar ODDIY bo'lsin: foiz va o'nli kasr yo'q — "har 7 tadan 1 tasi", "6 500 ta kam", yaxlitlangan sonlar (muallif talabi, 18-dek).
+   Hook radikal: aniq guruhga qaratilgan ("Nega toshkentliklar …?").
+5. Skript: hook "Nega …?" (ikki viloyat yoki aniq raqam), keyin "Xullas, …". 35–50 s. Raqamlar so'z bilan, "ming" ("bir ming" emas).
    Oxiri: savol + "Izohda yozing" + "Saqlab qo'ying va do'stingizga yuboring".
-5. Ovoz: ElevenLabs `creative_generate_speech`, voice **Davronbek – Journalist** `agoC45V78njTIxYzwmSb`, model `eleven_v4`,
+6. Ovoz: ElevenLabs `creative_generate_speech`, voice **Davronbek – Journalist** `agoC45V78njTIxYzwmSb`, model `eleven_v4`,
    `generations_count: 1`, prompt `[serious] …`. Bir marta; qayta urinma. `creative_get_flow_run_status` → mp3 yuklab ol,
    `media.words` ni `words.json` ga yoz → `python3 pipeline/words2wt.py words.json out/wt.json`; `ffmpeg -i voice.mp3 -ar 48000 -ac 1 out/voice2.wav`.
-6. Ish papkasi: `bash pipeline/setup.sh WORK`; mozaikalar `pipeline/fetch.py` `mosaic(name, z, lon0, lon1, lat0, lat1)` (TILES=/tmp/tiles).
+7. Ish papkasi: `bash pipeline/setup.sh WORK`; mozaikalar `pipeline/fetch.py` `mosaic(name, z, lon0, lon1, lat0, lat1)` (TILES=/tmp/tiles).
    Vertikal kadr uchun mozaika balandligi yetarli bo'lsin (qora chiziq chiqmasin).
-7. Shablonni nusxala, faqat SPEC/kalit so'zlar/koordinatalarni moslashtir. **Stills** (6–10 kadr) tekshir: matn ustma-ust tushmasin,
+8. Shablonni nusxala, faqat SPEC/kalit so'zlar/koordinatalarni moslashtir. **Stills** (6–10 kadr) tekshir: matn ustma-ust tushmasin,
    yorliqlar kadr ichida, raqamlar ovoz bilan bir xil. Keyin render: `python3 film.py vid 0 N | ffmpeg … out/v.mp4`
    (xotira uchun BITTA jarayon). SFX (`templates/sfx_example.py` uslubida) → `bash pipeline/mix.sh WORK DUR` (−14 LUFS).
-8. `episodes/<sana>-<slug>/video.mp4` + `script.txt` + `caption.txt` → commit + push (`git -c push.negotiate=true push origin main`).
+9. `episodes/<sana>-<slug>/video.mp4` + `script.txt` + `caption.txt` → commit + push (`git -c push.negotiate=true push origin main`).
    Ochiq havola: `https://khafiz13.github.io/xu11as_v/episodes/<sana>-<slug>/video.mp4` (200 + video/mp4 qaytguncha `curl -sI`, 3 daqiqagacha).
 
 ## Tavsif (caption)

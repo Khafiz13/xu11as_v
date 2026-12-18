@@ -36,13 +36,12 @@ def heart():
     n = int(.9 * SR); t = np.arange(n) / SR
     b = lambda t0: np.sin(2 * np.pi * 48 * (t - t0)) * np.exp(-np.clip(t - t0, 0, None) * 18) * (t >= t0)
     return b(0) + .7 * b(.28)
-for t0 in (0.1, 1.1, K['butun'] - .9, K['faqat'] - .9, K['siz'] - .6): add(t0, heart(), .7)
-add(0.02, hit(), .7); add(0.3, stamp(), .5); add(3.6, stamp(), .5); add(K['xul'] - .4, whoosh(.9), .4); add(K['xul'], pop(), .45)
-add(K['butun'] - .3, whoosh(1.3), .45); add(K['butun'] + .3, hit(), .45)
-add(K['eng'], stamp(), .6); add(K['q'], pop(), .5); add(K['x'], pop(), .5)
-for i in range(10): add(K['on'] + i * .12, pop(), .22)
-add(K['faqat'] - .2, whoosh(.7), .35); add(K['tv'], ding(), .35); add(K['tv'], stamp(), .5)
-add(K['sh'] - .3, whoosh(1.3), .45); add(K['siz'], pop(), .5); add(K['yosh'], pop(), .45); add(K['izoh'], pop(), .45); add(K['saq'] - .1, pop(), .5); add(END0, ding(), .35)
+for t0 in (0.1, 1.1, K['butun'] - .9, K['eng'] - .9, K['siz'] - .6): add(t0, heart(), .7)
+add(0.02, hit(), .7); add(0.3, stamp(), .6); add(K['har'] - .1, hit(), .45); add(K['xul'] - .3, whoosh(.8), .4)
+add(K['qirq'], pop(), .5); add(K['otgan'], pop(), .5); add(K['olti'] - .1, stamp(), .8); add(K['olti'] - .1, hit(), .5)
+add(K['butun'] - .2, whoosh(1.4), .45); add(K['butun'] + .7, pop(), .3); add(K['har25'] - .1, hit(), .4)
+add(K['eng'], stamp(), .5); add(K['tv'] - .3, whoosh(1.2), .45); add(K['tv'], ding(), .35); add(K['tort'], stamp(), .6)
+add(K['siz'], whoosh(.8), .35); add(K['izoh'], pop(), .5); add(K['buni'], pop(), .5); add(END0, ding(), .35)
 out = out / max(1e-9, abs(out).max()) * .8
 with wave.open('out/sfx.wav', 'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes())
