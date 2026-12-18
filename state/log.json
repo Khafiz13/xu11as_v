@@ -1,0 +1,11 @@
+{
+ "posts": [
+  {"slug": "2026-12-18-tugilish", "slot": "sample", "topic": "Tug'ilish: Toshkent sh. -13,8% vs Toshkent vil. +8,0% (yanvar-sentabr 2025 vs 2026)",
+   "version": "ho_stat", "status": "sample_pending_approval", "media_id": null, "posted_at": null, "stats": null,
+   "variants": ["A: har 1000 kishiga tug'ilish viloyatlar bo'yicha", "B: egizaklar soni", "C (tanlandi): Toshkent shahri -6 576 vs Toshkent viloyati +3 910 — yagona o'sgan hudud, eng radikal kontrast"],
+   "sources": ["stat.uz 65820 (yanvar-sentabr 2025)", "anhor.uz/ru/news/uzbekistan-rodilos-638-tysyach-detei (yanvar-sentabr 2026, Milliy statistika)"]}
+ ],
+ "stories": [{"file": "stories/2026-12-18-sample.jpg", "fact": "2025-yilda 879 599 tug'ilish = kuniga ~2 410", "status": "sample_pending_approval"}],
+ "errors": [],
+ "notes": "status: sample_pending_approval / ready / posted / failed"
+}
