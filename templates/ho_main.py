@@ -137,6 +137,10 @@ def title(d, t, t0, t1, a1, a2):
     while d.textlength(a1, font=f1) > W - 50: f1 = FB(f1.size - 2)
     ctext(d, 255, a1, f1, WHITE, a, 4)
     if a2:
+        if t0 == 0:  # hook: 2-qator ham katta tilla (Kuyovlar kabi)
+            f2 = FB(50)
+            while d.textlength(a2, font=f2) > W - 60: f2 = FB(f2.size - 2)
+            ctext(d, 255 + f1.size + 14, a2, f2, GOLDT, a, 4); return
         f2 = FB(30); s2 = ' '.join(a2)  # letter-spaced
         if d.textlength(s2, font=f2) > W - 60: s2 = a2
         ctext(d, 255 + f1.size + 18, s2 if len(a2) < 22 else a2, f2, GOLD, a, 3)
