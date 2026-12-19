@@ -66,9 +66,9 @@
    "topic": "1 qozon osh narxi: Toshkent sh. 134 ming, Qoraqalpog'iston 113 ming (noyabr 2026); Toshkentda dekabr 2025 da 115 ming edi",
    "topic_type": "Viloyat va hayot",
    "version": "ho_main",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "18122721911518118",
+   "posted_at": "2026-12-19T20:00+05:00",
    "stats": null,
    "variants": [
     "A (tanlandi): osh narxi viloyatlar bo'yicha",
@@ -104,9 +104,9 @@
   {
    "file": "stories/2026-12-19-pm.jpg",
    "fact": "Toshkentda 2 xonali kvartira ijarasi 650 $ (mediana, noyabr 2026); Mirobod/Yakkasaroy 800 $, Yangihayot 450 $ — spot.uz 03.12.2026",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null
+   "status": "posted",
+   "media_id": "18028983920951762",
+   "posted_at": "2026-12-19T20:00+05:00"
   }
  ],
  "errors": [],
