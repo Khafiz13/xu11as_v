@@ -99,7 +99,8 @@
     "spot.uz/ru/2026/10/27/median-salary (Milliy statistika, yanvar-avgust 2026)",
     "anhor.uz uzbekistonda-ortacha-ish-haqi-7-3-million (bog'cha o'rtacha 2 846 ming)"
    ],
-   "youtube": "FAILED: connection read-only"
+   "youtube": "posted",
+   "youtube_video_id": "pqmyT5sr1bE"
   }
  ],
  "stories": [
@@ -130,7 +131,8 @@
    "date": "2026-12-19",
    "step": "youtube upload_video",
    "error": "YouTube ulanishi read-only",
-   "next": "muallif Windsor'da YouTube'ni barcha ruxsatlar bilan qayta ulaguncha YouTube yuklash o'tkazib yuboriladi; ulangach 2026-12-19-mediana-oylik ni ham yukla"
+   "next": "muallif Windsor'da YouTube'ni barcha ruxsatlar bilan qayta ulaguncha YouTube yuklash o'tkazib yuboriladi; ulangach 2026-12-19-mediana-oylik ni ham yukla",
+   "resolved": "2026-12-19: qayta ulandi, yuklash ishladi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
