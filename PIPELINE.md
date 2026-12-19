@@ -18,13 +18,22 @@ Geopolitika haftasiga 1–2 marta.
 ## Versiyalar (mavzu turi → uslub, oldindan kelishilgan)
 | Mavzu turi | Uslub | Shablon |
 |---|---|---|
-| Viloyat va hayot (statistika) | **Hidden Origins ASOSIY DIZAYN — O'ZGARTIRILMAYDI** (Daromad/To'ylar videolari bilan bir xil: qorong'i relyefli sun'iy yo'ldosh, teal→sariq→to'q sariq→qizil viloyatlar, ko'tarilgan viloyat + krem yorliq, tilla chip, oq sarlavha + tilla qator, rangli reyting raqami, qora panel ustunlar, qora mushuk, markaz subtitr) | `templates/ho_main.py` (+`pipeline/dem.py NAME` relyef uchun) |
+| Viloyat va hayot (statistika) | **Hidden Origins = "KUYOVLAR" (Kuyov yoshi, 198k) FORMATI VA DIZAYNI — O'ZGARTIRILMAYDI** (muallif, 19-dek). Qorong'i relyefli sun'iy yo'ldosh; viloyatlar ISSIQ palitra: past qiymat sariq → to'q sariq → yuqori to'q qizil (`WARM`); ko'tarilgan viloyat + krem yorliq, raqam XARITA USTIDA katta; payoff yozuvi tilla (`GOLDT`) qora konturli; reyting raqami chapda tilla; oq sarlavha + tilla qator; markaz subtitr; MUSHUK YO'Q (`CAT=False`); xaritani yopadigan qora panel ISHLATILMAYDI | `templates/ho_main.py` (dizayn), `templates/ref_kelin_kuyov.py` (tuzilish namunasi: 1-qism Kelinlar, Kuyovlar shu koddan) |
 | G'alati geografiya | V1 klassik sun'iy yo'ldosh | `templates/v1_classic_sox.py` (+`fetch_sox.py`) |
 | Geopolitika | V2 yorqin sun'iy yo'ldosh + navy/tilla kartochkalar | `templates/v2_satellite.py` |
 | A vs B / masofa / daryo | V3 sokin Map Story | `templates/v3.py` (+`v2_base.py`) |
 | Yillar bo'yicha o'zgarish | V4 sun'iy yo'ldosh brifingi (EOX 2016/2020/2024) | `templates/v4_v5_styles.py` → `Aral` |
 | Chegaralar / qo'shnilar | V5 qorong'i data xarita | `templates/v4_v5_styles.py` → `DarkMap` |
 Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI.
+
+## Hidden Origins tuzilishi — "Kuyovlar" kabi (majburiy, 19-dek)
+1. Hook ≤4–5 s: "Nega …?" — IKKI viloyat taqqoslanadi, 0-kadrdan ikkalasi ham bo'yalgan, raqamlari xaritada; bitta katta tilla payoff ("1,8 YIL ERTAROQ", "×4 KO'P").
+2. Keyingi gap "Xullas, …" bilan boshlanadi.
+3. SANAB TUSHISH: 14 hududning hammasi, eng pastdan eng yuqoriga, guruhlab: "Bir: …, Ikki: …, Uch: …". Har guruhda kamera o'sha viloyatga zoom, viloyat ko'tariladi, aniq raqam xaritada katta, chapda reyting chip (#12–13, #9–10 … #2). Hook'dagi eng yuqori hudud — oxirida yolg'iz klimaks.
+4. Xarita hech qachon panel bilan yopilmaydi; ro'yxat/ustun kerak bo'lsa — kichik chip qatorlar, xaritaning bo'sh joyida.
+5. Javob aytilmaydi: oxirida farq ekranda ("15 BARAVAR FARQ!") + "Sizningcha, sababi nima?" yoki "Sizning viloyatingiz nechanchi o'rinda? Izohda yozing va do'stingizga yuboring." Oxirgi kadr — butun mamlakat, hamma viloyat rangda, sarlavha "SIZNING VILOYATINGIZDA?" + "IZOHDA YOZING ↓".
+6. Mavzu testi: eng yuqori va eng past hudud kamida ~30% farq qilsin (hitlarda 2–4×). Farq kichik bo'lsa (masalan osh narxi 113 vs 134 ming = 18%) — shaxsiy nisbatga o'gir ("oylikka necha qozon osh?") yoki boshqa mavzu ol.
+7. 40–55 s.
 
 ## Har bir run tartibi
 0. `state/log.json` o'qi: oxirgi postlar, mavzular, xatolar (`errors`). Oxirgi 7 kunda bo'lgan mavzuni takrorlama.

@@ -17,6 +17,8 @@ def ease(u): u = min(1, max(0, u)); return u * u * (3 - 2 * u)
 def back(u): u = min(1, max(0, u)); c = 1.7; return 1 + (c + 1) * (u - 1) ** 3 + c * (u - 1) ** 2
 def clip(u): return min(1, max(0, u))
 WHITE = (255, 255, 255); CREAM = (250, 241, 226); GOLD = (246, 176, 82); CHIP = (246, 206, 92); LAV = (176, 184, 214)
+WARM = [(255, 214, 90), (246, 168, 64), (232, 112, 56), (210, 72, 62), (176, 46, 72)]; GOLDT = (255, 224, 138)
+CAT = False  # Kuyovlar videosida mushuk yo'q
 TEAL = (92, 204, 178); LIME = (176, 204, 96); YEL = (234, 204, 96); ORA = (236, 150, 64); RED = (224, 76, 76); SALMON = (244, 112, 104)
 
 # ============================== SPEC ==============================
@@ -87,7 +89,7 @@ def view(t):
 def scr(Tx, M, coords):
     x, y = Tx.px(coords[:, 0], coords[:, 1]); return np.stack([M[0, 0] * x + M[0, 2], M[1, 1] * y + M[1, 2]], 1)
 def palette(v):
-    vs = sorted(VAL.values()); i = vs.index(v) / (len(vs) - 1); stops = [TEAL, LIME, YEL, ORA, RED]
+    vs = sorted(VAL.values()); i = vs.index(v) / (len(vs) - 1); stops = WARM  # Kuyovlar palitrasi: past=sariq -> yuqori=to'q qizil
     x = i * (len(stops) - 1); j = min(int(x), len(stops) - 2); u = x - j
     return tuple(int(stops[j][c] + (stops[j + 1][c] - stops[j][c]) * u) for c in range(3))
 
@@ -144,7 +146,7 @@ def tag(d, x, y, s, a, f=None, bg=CREAM, fg=(28, 24, 20)):
 def chip(d, x, y, s, a, f=None, bg=CHIP): tag(d, x, y, s, a, f or FB(30), bg, (30, 24, 16))
 def bignum(d, x, y, s, a, col=WHITE, size=96):
     f = FB(size); d.text((x - d.textlength(s, font=f) / 2, y - size / 2), s, font=f, fill=col + (a,), stroke_width=6, stroke_fill=(10, 8, 6, int(a * .8)))
-def rank(d, s, a, col=TEAL): d.text((70, 1290), s, font=FB(130), fill=col + (a,), stroke_width=5, stroke_fill=(10, 8, 6, int(a * .7)))
+def rank(d, s, a, col=GOLDT): d.text((70, 1290), s, font=FB(130), fill=col + (a,), stroke_width=5, stroke_fill=(10, 8, 6, int(a * .7)))
 def panel(d, t, t0, t1, title_s, bars, note=None):
     a = int(255 * clip((t - t0) / .3) * clip((t1 - t) / .3))
     if a <= 0: return
@@ -163,7 +165,7 @@ def panel(d, t, t0, t1, title_s, bars, note=None):
 
 # ---------- black cat mascot ----------
 def cat(d, t, x0=150, y0=1700, a=255):
-    if a <= 0: return
+    if a <= 0 or not CAT: return
     bob = 3 * math.sin(t * 2.1); x, y = x0, y0 + bob; k = (10, 10, 12, a)
     d.ellipse([x - 52, y - 20, x + 40, y + 70], fill=k)                     # body
     d.ellipse([x - 34, y - 78, x + 30, y - 12], fill=k)                     # head
