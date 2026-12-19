@@ -18,7 +18,7 @@ def back(u): u = min(1, max(0, u)); c = 1.7; return 1 + (c + 1) * (u - 1) ** 3 +
 def clip(u): return min(1, max(0, u))
 WHITE = (255, 255, 255); CREAM = (250, 241, 226); GOLD = (246, 176, 82); CHIP = (246, 206, 92); LAV = (176, 184, 214)
 WARM = [(255, 214, 90), (246, 168, 64), (232, 112, 56), (210, 72, 62), (176, 46, 72)]; GOLDT = (255, 224, 138)
-CAT = False  # Kuyovlar videosida mushuk yo'q
+CAT = True  # mushuk qoladi (muallif, 19-dek)
 TEAL = (92, 204, 178); LIME = (176, 204, 96); YEL = (234, 204, 96); ORA = (236, 150, 64); RED = (224, 76, 76); SALMON = (244, 112, 104)
 
 # ============================== SPEC ==============================
