@@ -59,11 +59,15 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI.
 2–3 qisqa paragraf: hook savol + emoji, asosiy raqamlar, seriya qatori ("Hidden Origins — raqamlar ortidagi O'zbekiston" yoki "G'alati geografiya"/"Geopolitika"),
 savol + "Izohda yozing 👇", "📌 Saqlab qo'ying va do'stingizga yuboring", manba qatori, oxirida 5 ta heshteg.
 
-## Joylash (Windsor `execute_action`, connector `instagram`, account `17841473637311085`)
+## Joylash (Windsor `execute_action`: Instagram `17841473637311085` + YouTube `229675`)
 - Reel: `create_video_post`, `video_url`, `caption`, `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`, `thumb_offset` (hook kadri, ~2000 ms).
 - Storis: `python3 pipeline/make_story.py stories/<sana>-<am|pm>.jpg <mozaika.png|-> "<kicker>" "<KATTA RAQAM>" "<qator>" … --src "Manba: …"`
   → push → `create_story` `image_url` = Pages havola. Storis = "kun fakti", profil mavzusiga oid, tekshirilgan, har kuni boshqacha.
-- Natija (media_id, vaqt, slug, mavzu, versiya, caption) → `state/log.json`, commit + push.
+- **YouTube Shorts (har bir Reel'dan keyin, xuddi shu video):** Windsor `execute_action`, connector `youtube`, account `229675` (kanal "Xu11as", @xu11as1, UCC70O_WQ23mr1GLTPA2XAZw), action `upload_video`:
+  `video_url` = o'sha Pages havola, `title` = hook savoli (≤90 belgi) + " #shorts", `description` = Instagram caption (≤5000), `tags` = caption'dagi hashtaglar (# siz),
+  `made_for_kids: false`, `privacy_status: "public"`, `category_id: "27"` (Education). Storis YouTube'ga joylanmaydi. HECH QACHON boshqa YouTube kanalga emas.
+  YouTube xato bersa Instagram posti o'chirilmaydi: xatoni `errors` ga yoz, keyingi run boshida o'sha videoni YouTube'ga qayta yukla (bir marta).
+- Natija (media_id, youtube_video_id, vaqt, slug, mavzu, versiya, caption) → `state/log.json`, commit + push.
 
 ## Xatolar
 - Biror qadam xato bersa (ovoz, render, havola 200 emas, Windsor xatosi): **joylama**. Sababini `state/log.json` → `errors` ga yoz
