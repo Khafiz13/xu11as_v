@@ -33,9 +33,9 @@
    "topic": "Migratsiya: chet eldan 9 oyda 2 114 kishi ko'chib keldi (2025: 1 133), eng ko'pi Rossiyadan 728; ketganlar 6 398 (2023: 14 666)",
    "topic_type": "Chegaralar / qo'shnilar",
    "version": "V5 DarkMap",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "18130235014903258",
+   "posted_at": "2026-12-19T08:48+05:00",
    "stats": null,
    "variants": [
     "A (tanlandi): Rossiyadan O'zbekistonga ko'chib kelayotganlar",
@@ -63,9 +63,9 @@
   {
    "file": "stories/2026-12-19-am.jpg",
    "fact": "O'rtacha oylik: Toshkent sh. 12,3 mln, Qashqadaryo 5,0 mln (yanvar-sentabr 2026, spot.uz)",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null
+   "status": "posted",
+   "media_id": "18124403378008184",
+   "posted_at": "2026-12-19T08:49+05:00"
   }
  ],
  "errors": [],
