@@ -9,12 +9,13 @@
    "media_id": "17961036915315751",
    "posted_at": "2026-12-18T20:50+05:00",
    "stats": {
-    "taken_at": "2026-12-19T08:45+05:00",
-    "views": 1372,
-    "shares": 7,
-    "comments": 4,
-    "likes": 19,
-    "skip_rate_pct": 32.5
+    "taken_at": "2026-12-19T19:45+05:00",
+    "views": 3825,
+    "shares": 10,
+    "comments": 8,
+    "likes": 46,
+    "saved": 2,
+    "skip_rate_pct": 29.5
    },
    "variants": [
     "A: har 1000 kishiga tug'ilish viloyatlar bo'yicha",
@@ -36,7 +37,15 @@
    "status": "posted",
    "media_id": "18130235014903258",
    "posted_at": "2026-12-19T08:48+05:00",
-   "stats": null,
+   "stats": {
+    "taken_at": "2026-12-19T19:45+05:00",
+    "views": 451,
+    "shares": 0,
+    "comments": 1,
+    "likes": 9,
+    "saved": 0,
+    "skip_rate_pct": 21.7
+   },
    "variants": [
     "A (tanlandi): Rossiyadan O'zbekistonga ko'chib kelayotganlar",
     "B: oylik Toshkent 12 mln vs Qashqadaryo 5 mln",
@@ -48,6 +57,31 @@
     "uzdaily.uz 2026-12-03",
     "anhor.uz chislo-uezzhayushchih-uzbekistana-pmzh-sokratilos",
     "zamon.uz 2026-09-07"
+   ],
+   "trial": "SS_PERFORMANCE"
+  },
+  {
+   "slug": "2026-12-19-osh-narxi",
+   "slot": "pm",
+   "topic": "1 qozon osh narxi: Toshkent sh. 134 ming, Qoraqalpog'iston 113 ming (noyabr 2026); Toshkentda dekabr 2025 da 115 ming edi",
+   "topic_type": "Viloyat va hayot",
+   "version": "ho_main",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null,
+   "stats": null,
+   "variants": [
+    "A (tanlandi): osh narxi viloyatlar bo'yicha",
+    "B: ajrimlar — kuniga 137 ta",
+    "C: Toshkentda ijara narxi tumanlar bo'yicha"
+   ],
+   "choice_reason": "Pul + hududlar raqobati eng ko'p ulashiladigan format (uy narxi); 14 hudud bo'yicha to'liq yangi raqam, 2 mustaqil nashrda bir xil; B da 9 oylik raqam eski sud ajrimlari bilan aralash, C faqat e'lonlar asosida",
+   "sources": [
+    "kun.uz 2026-12-08",
+    "zamin.uz 229285 (noyabr 2026)",
+    "uz.kursiv.media 2026-01-01 (dekabr 2025)",
+    "12news.uz (dekabr 2025)",
+    "gazeta.uz va spot.uz 2026-12-07 (masalliqlar narxi)"
    ],
    "trial": "SS_PERFORMANCE"
   }
@@ -66,6 +100,13 @@
    "status": "posted",
    "media_id": "18124403378008184",
    "posted_at": "2026-12-19T08:49+05:00"
+  },
+  {
+   "file": "stories/2026-12-19-pm.jpg",
+   "fact": "Toshkentda 2 xonali kvartira ijarasi 650 $ (mediana, noyabr 2026); Mirobod/Yakkasaroy 800 $, Yangihayot 450 $ — spot.uz 03.12.2026",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null
   }
  ],
  "errors": [],
@@ -209,6 +250,159 @@
    "insights": [
     "Eng kuchli: uy narxi (80 ming ko'rish, 4 285 ulashish) — kundalik pul mavzusi eng ko'p ulashiladi",
     "Qo'shni davlat/geopolitika xaritalari (Qo'shtepa, uran) 33–78 ming ko'rish, izoh ko'p, tomosha 26–31 s"
+   ]
+  },
+  {
+   "taken_at": "2026-12-19T19:45+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-06",
+     "topic": "Toshkentda 1 kv.m uy narxi",
+     "views": 80550,
+     "reach": 67517,
+     "saved": 501,
+     "shares": 4286,
+     "comments": 84,
+     "likes": 1815,
+     "avg_watch_s": 23.3,
+     "skip_rate_pct": 31.2,
+     "shares_per_views_pct": 5.32
+    },
+    {
+     "date": "2026-12-08",
+     "topic": "To'ylar Samarqand/Sirdaryo",
+     "views": 18171,
+     "reach": 16000,
+     "saved": 18,
+     "shares": 146,
+     "comments": 7,
+     "likes": 422,
+     "avg_watch_s": 25.6,
+     "skip_rate_pct": 24.0,
+     "shares_per_views_pct": 0.8
+    },
+    {
+     "date": "2026-12-09",
+     "topic": "Uy qurilishi Toshkent vil./Sirdaryo",
+     "views": 1441,
+     "reach": 1243,
+     "saved": 0,
+     "shares": 1,
+     "comments": 2,
+     "likes": 21,
+     "avg_watch_s": 17.4,
+     "skip_rate_pct": 33.1,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-12",
+     "topic": "Kredit va daromad",
+     "views": 1065,
+     "reach": 939,
+     "saved": 1,
+     "shares": 1,
+     "comments": 0,
+     "likes": 10,
+     "avg_watch_s": 12.7,
+     "skip_rate_pct": 46.9,
+     "shares_per_views_pct": 0.09
+    },
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "views": 83695,
+     "reach": 66303,
+     "saved": 92,
+     "shares": 274,
+     "comments": 198,
+     "likes": 1831,
+     "avg_watch_s": 30.4,
+     "skip_rate_pct": 23.6,
+     "shares_per_views_pct": 0.33
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "views": 9239,
+     "reach": 8098,
+     "saved": 18,
+     "shares": 71,
+     "comments": 2,
+     "likes": 197,
+     "avg_watch_s": 29.4,
+     "skip_rate_pct": 25.8,
+     "shares_per_views_pct": 0.77
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Orol dengizi",
+     "views": 660,
+     "reach": 609,
+     "saved": 1,
+     "shares": 0,
+     "comments": 2,
+     "likes": 7,
+     "avg_watch_s": 12.5,
+     "skip_rate_pct": 37.0,
+     "shares_per_views_pct": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "views": 33566,
+     "reach": 28947,
+     "saved": 42,
+     "shares": 151,
+     "comments": 17,
+     "likes": 554,
+     "avg_watch_s": 26.4,
+     "skip_rate_pct": 24.7,
+     "shares_per_views_pct": 0.45
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "views": 17225,
+     "reach": 14567,
+     "saved": 17,
+     "shares": 14,
+     "comments": 7,
+     "likes": 308,
+     "avg_watch_s": 27.8,
+     "skip_rate_pct": 19.5,
+     "shares_per_views_pct": 0.08
+    },
+    {
+     "date": "2026-12-18",
+     "topic": "Tug'ilish Toshkent",
+     "views": 3825,
+     "reach": 3240,
+     "saved": 2,
+     "shares": 10,
+     "comments": 8,
+     "likes": 46,
+     "avg_watch_s": 17.7,
+     "skip_rate_pct": 29.5,
+     "shares_per_views_pct": 0.26
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Migratsiya (Rossiyadan qaytish)",
+     "views": 451,
+     "reach": 391,
+     "saved": 0,
+     "shares": 0,
+     "comments": 1,
+     "likes": 9,
+     "avg_watch_s": 24.2,
+     "skip_rate_pct": 21.7,
+     "shares_per_views_pct": 0.0
+    }
+   ],
+   "insights": [
+    "Uy narxi (pul + hudud taqqosi) hali ham eng ko'p ulashilgan: 4 286 ulashish, 501 saqlash — shu formatda osh narxi tanlandi",
+    "Qo'shtepa bir kunda yana ~6 000 ko'rish oldi (83,7 ming, 198 izoh); tug'ilish videosi 1 372 dan 3 825 ga chiqdi"
    ]
   }
  ]
