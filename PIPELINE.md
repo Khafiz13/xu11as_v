@@ -8,12 +8,29 @@ Javob va hisobotlar o'zbekcha, qisqa.
 ## Kunlik jadval (Asia/Tashkent)
 | Vaqt | Nima |
 |---|---|
-| 08:00–10:00 | 1 ta Trial Reel + 1 ta "kun fakti" storisi |
-| 19:00–20:00 | 1 ta Trial Reel + 1 ta "kun fakti" storisi |
+| 08:00–10:00 | 1 ta Reel (TRIAL yoki ODDIY — pastdagi test qoidasi) + 1 ta interaktiv storis |
+| 19:00–20:00 | 1 ta Reel (ertalabkisining TESKARISI) + 1 ta interaktiv storis |
 **Mavzular ARALASH** (muallif, 18-dek): ertalab/kechqurun qat'iy bo'linmaydi; ketma-ket ikki post bir xil mavzu turida bo'lmasin.
 Har run Windsor statistikasidan profilda **eng ko'p uchgan** (ko'rish + ulashish/ko'rish %) videolarni topadi va keyingi videoni
 o'shalarning mavzu turi, formati va dizayniga asoslab qiladi (hozir: kuyov/kelin yoshi, ko'chish, uy narxi, oylik, ajrim, Qo'shtepa).
 Geopolitika haftasiga 1–2 marta.
+
+## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
+- Har kuni 2 Reel: **biri Trial** (`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`), **biri Oddiy** (trial_params BERILMAYDI). Qaysi biri qaysi — run o'zi tanlaydi:
+  ertalabki run tanlaydi va `state/log.json` ga `reel_type` yozadi; kechki run ertalabkisining teskarisini qiladi (ertalab joylanmagan bo'lsa — oddiy).
+  Tanlash qoidasi: viloyat/odam guruhiga tegadigan, ulashiladigan mavzu → ODDIY (obunachilar birinchi ko'radi va ulashadi); tajriba/yangi uslub/geopolitika → TRIAL.
+- Har postda `reel_type` (trial|regular) log'ga yoziladi; haftalik review ikkalasini 24 soat/72 soatdagi ko'rish, ulashish/ko'rish, skip rate bo'yicha solishtiradi.
+
+## MAVZU TANLASH — ENG MUHIMI (muallif, 19-dek)
+Mavzular o'sha kelishilgan turlardan (pastdagi jadval), versiya mavzuga mos. Lekin mavzu **yetarlicha radikal va emotsional** bo'lishi SHART.
+3 variantning har birini 5 savol bilan bahola (har "ha" = 1 ball), eng yuqori ballisi olinadi, 4 dan kam bo'lsa — yangi variant qidir:
+1. Shaxsan tegadimi? (pul, oylik, uy, to'y/oila, bola, ko'chish/ish uchun ketish, adolatsizlik, chegara/suv/urush xavfi)
+2. Tomoshabin O'Z viloyati/guruhini qidiradimi? (14 hudud yoki "biz vs ular")
+3. Hook'da aniq odamlar guruhi va zarba bormi? ("Nega sirdaryoliklarning yarmi…", "Nega afg'onlar suvimizni…")
+4. Farq kattami? (eng yuqori va eng past kamida 2 baravar; 18% kabi kichik farq — RAD)
+5. Do'stiga "qara!" deb yuboradimi? (g'azab, hayrat, faxr yoki "bizniki yaxshiroq" hissi)
+Namuna sifatida uchgan videolar: Kuyov yoshi 198k (7% ulashish), Qashqadaryodan ketish 133k, Kelin 102k, Qo'shtepa 85k, Uy narxi 81k, Oylik 55k, Ajrim 53k.
+RAD etilgan namunalar: osh narxi (farq 18%), tug'ilish (faqat Toshkent), chet eldan ko'chib kelganlar (begona, kichik sonlar), kredit, uy qurilishi, Orol.
 
 ## Versiyalar (mavzu turi → uslub, oldindan kelishilgan)
 | Mavzu turi | Uslub | Shablon |
@@ -60,10 +77,17 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI.
 savol + "Izohda yozing 👇", "📌 Saqlab qo'ying va do'stingizga yuboring", manba qatori, oxirida 5 ta heshteg.
 
 ## Joylash (Windsor `execute_action`: Instagram `17841473637311085` + YouTube `229675`)
-- Reel: `create_video_post`, `video_url`, `caption`, `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`, `thumb_offset` (hook kadri, ~2000 ms).
-- Storis: `python3 pipeline/make_story.py stories/<sana>-<am|pm>.jpg <mozaika.png|-> "<kicker>" "<KATTA RAQAM>" "<qator>" … --src "Manba: …"`
-  → push → `create_story` `image_url` = Pages havola. Storis = "kun fakti", profil mavzusiga oid, tekshirilgan, har kuni boshqacha.
-- **YouTube Shorts (har bir Reel'dan keyin, xuddi shu video):** Windsor `execute_action`, connector `youtube`, account `229675` (kanal "Xu11as", @xu11as1, UCC70O_WQ23mr1GLTPA2XAZw), action `upload_video`:
+- Reel: `create_video_post`, `video_url`, `caption`, `thumb_offset` (hook kadri, ~2000 ms); `trial_params` faqat Trial navbatida.
+- Reel: Trial yoki Oddiy — yuqoridagi test qoidasi bo'yicha (Oddiyda `trial_params` umuman berilmaydi).
+- **Storis — INTERAKTIV (muallif, 19-dek; "bemani kun fakti" EMAS).** API so'rovnoma/quiz stikerini qo'ya olmaydi, shuning uchun interaktivlik rasmning o'zida:
+  har run 2 ta storisni KETMA-KET joylaydi (bosib o'tish = javob):
+  1) SAVOL kartasi: "QAYSI VILOYATDA …?" / "SIZNINGCHA …?" + 2–3 variant (A / B / C), pastda "Javobni DM'ga yozing 👇 · javob keyingi storisda →";
+  2) JAVOB kartasi: to'g'ri variant katta raqam bilan + "Siz topdingizmi? 🔥" + "To'liq video — profilda".
+  Savol bugungi Reel mavzusiga yoki profilga oid (viloyatlar, pul, oila, chegara), tekshirilgan raqam, har safar boshqacha. Yasash:
+  `python3 pipeline/make_story.py stories/<sana>-<am|pm>-q.jpg - "SAVOL" "<QISQA SAVOL>" "A) …" "B) …" "C) …" "Javobni DM'ga yozing 👇" --src "Javob keyingi storisda →"`
+  `python3 pipeline/make_story.py stories/<sana>-<am|pm>-a.jpg - "JAVOB" "<TO'G'RI JAVOB + RAQAM>" "<izoh qatori>" "To'liq video — profilda" --src "Manba: …"`
+  → push → `create_story` (avval savol, keyin javob). Storis YouTube'ga joylanmaydi.
+- **YouTube Shorts (har bir Reel'dan keyin, xuddi shu video; 19-dek holati: ulanish READ-ONLY — muallif qayta ulamaguncha yuklash xato beradi, xatoni log'ga yozib o'tib ket):** Windsor `execute_action`, connector `youtube`, account `229675` (kanal "Xu11as", @xu11as1, UCC70O_WQ23mr1GLTPA2XAZw), action `upload_video`:
   `video_url` = o'sha Pages havola, `title` = hook savoli (≤90 belgi) + " #shorts", `description` = Instagram caption (≤5000), `tags` = caption'dagi hashtaglar (# siz),
   `made_for_kids: false`, `privacy_status: "public"`, `category_id: "27"` (Education). Storis YouTube'ga joylanmaydi. HECH QACHON boshqa YouTube kanalga emas.
   YouTube xato bersa Instagram posti o'chirilmaydi: xatoni `errors` ga yoz, keyingi run boshida o'sha videoni YouTube'ga qayta yukla (bir marta).
