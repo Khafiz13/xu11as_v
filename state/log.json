@@ -8,7 +8,14 @@
    "status": "posted",
    "media_id": "17961036915315751",
    "posted_at": "2026-12-18T20:50+05:00",
-   "stats": null,
+   "stats": {
+    "taken_at": "2026-12-19T08:45+05:00",
+    "views": 1372,
+    "shares": 7,
+    "comments": 4,
+    "likes": 19,
+    "skip_rate_pct": 32.5
+   },
    "variants": [
     "A: har 1000 kishiga tug'ilish viloyatlar bo'yicha",
     "B: egizaklar soni",
@@ -17,6 +24,30 @@
    "sources": [
     "stat.uz 65820 (yanvar-sentabr 2025)",
     "anhor.uz/ru/news/uzbekistan-rodilos-638-tysyach-detei (yanvar-sentabr 2026, Milliy statistika)"
+   ],
+   "trial": "SS_PERFORMANCE"
+  },
+  {
+   "slug": "2026-12-19-kochib-kelish",
+   "slot": "am",
+   "topic": "Migratsiya: chet eldan 9 oyda 2 114 kishi ko'chib keldi (2025: 1 133), eng ko'pi Rossiyadan 728; ketganlar 6 398 (2023: 14 666)",
+   "topic_type": "Chegaralar / qo'shnilar",
+   "version": "V5 DarkMap",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null,
+   "stats": null,
+   "variants": [
+    "A (tanlandi): Rossiyadan O'zbekistonga ko'chib kelayotganlar",
+    "B: oylik Toshkent 12 mln vs Qashqadaryo 5 mln",
+    "C: ichki ko'chish — Toshkentga +26 ming"
+   ],
+   "choice_reason": "Eng emotsional; qo'shni davlatlar + ko'chish mavzusi; B va C oldingi post bilan bir turda (viloyat statistikasi)",
+   "sources": [
+    "kun.uz 2026-12-03",
+    "uzdaily.uz 2026-12-03",
+    "anhor.uz chislo-uezzhayushchih-uzbekistana-pmzh-sokratilos",
+    "zamon.uz 2026-09-07"
    ],
    "trial": "SS_PERFORMANCE"
   }
@@ -28,8 +59,157 @@
    "status": "posted",
    "media_id": "17963067564321880",
    "posted_at": "2026-12-18T20:51+05:00"
+  },
+  {
+   "file": "stories/2026-12-19-am.jpg",
+   "fact": "O'rtacha oylik: Toshkent sh. 12,3 mln, Qashqadaryo 5,0 mln (yanvar-sentabr 2026, spot.uz)",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null
   }
  ],
  "errors": [],
- "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan."
+ "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
+ "stats": [
+  {
+   "taken_at": "2026-12-19T08:45+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-06",
+     "topic": "Toshkentda 1 kv.m uy narxi",
+     "views": 80476,
+     "reach": 67446,
+     "saved": 501,
+     "shares": 4285,
+     "comments": 84,
+     "likes": 1815,
+     "avg_watch_s": 23.3,
+     "skip_rate_pct": 31.2,
+     "shares_per_views_pct": 5.32
+    },
+    {
+     "date": "2026-12-08",
+     "topic": "To'ylar Samarqand/Sirdaryo",
+     "views": 18153,
+     "reach": 15994,
+     "saved": 18,
+     "shares": 146,
+     "comments": 7,
+     "likes": 422,
+     "avg_watch_s": 25.7,
+     "skip_rate_pct": 24.0,
+     "shares_per_views_pct": 0.8
+    },
+    {
+     "date": "2026-12-09",
+     "topic": "Uy qurilishi Toshkent vil./Sirdaryo",
+     "views": 1430,
+     "reach": 1231,
+     "saved": 0,
+     "shares": 1,
+     "comments": 2,
+     "likes": 21,
+     "avg_watch_s": 17.5,
+     "skip_rate_pct": 33.1,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-12",
+     "topic": "Kredit va daromad",
+     "views": 1047,
+     "reach": 920,
+     "saved": 1,
+     "shares": 1,
+     "comments": 0,
+     "likes": 10,
+     "avg_watch_s": 12.7,
+     "skip_rate_pct": 47.0,
+     "shares_per_views_pct": 0.1
+    },
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "views": 77685,
+     "reach": 61785,
+     "saved": 86,
+     "shares": 261,
+     "comments": 184,
+     "likes": 1782,
+     "avg_watch_s": 30.6,
+     "skip_rate_pct": 23.8,
+     "shares_per_views_pct": 0.34
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Orol dengizi",
+     "views": 660,
+     "reach": 609,
+     "saved": 1,
+     "shares": 0,
+     "comments": 2,
+     "likes": 7,
+     "avg_watch_s": 12.5,
+     "skip_rate_pct": 37.0,
+     "shares_per_views_pct": 0.0
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "views": 9047,
+     "reach": 7942,
+     "saved": 18,
+     "shares": 71,
+     "comments": 2,
+     "likes": 193,
+     "avg_watch_s": 29.5,
+     "skip_rate_pct": 26.0,
+     "shares_per_views_pct": 0.78
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "views": 33283,
+     "reach": 28735,
+     "saved": 43,
+     "shares": 151,
+     "comments": 16,
+     "likes": 552,
+     "avg_watch_s": 26.5,
+     "skip_rate_pct": 24.7,
+     "shares_per_views_pct": 0.45
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "views": 15857,
+     "reach": 13528,
+     "saved": 15,
+     "shares": 10,
+     "comments": 6,
+     "likes": 288,
+     "avg_watch_s": 28.1,
+     "skip_rate_pct": 19.3,
+     "shares_per_views_pct": 0.06
+    },
+    {
+     "date": "2026-12-18",
+     "topic": "Tug'ilish Toshkent",
+     "views": 1372,
+     "reach": 1179,
+     "saved": 1,
+     "shares": 7,
+     "comments": 4,
+     "likes": 19,
+     "avg_watch_s": 20.4,
+     "skip_rate_pct": 32.5,
+     "shares_per_views_pct": 0.51
+    }
+   ],
+   "insights": [
+    "Eng kuchli: uy narxi (80 ming ko'rish, 4 285 ulashish) — kundalik pul mavzusi eng ko'p ulashiladi",
+    "Qo'shni davlat/geopolitika xaritalari (Qo'shtepa, uran) 33–78 ming ko'rish, izoh ko'p, tomosha 26–31 s"
+   ]
+  }
+ ]
 }
