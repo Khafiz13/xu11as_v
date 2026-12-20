@@ -30,7 +30,7 @@ Geopolitika haftasiga 1–2 marta.
 - Talqin va tartib `templates/v8_cartoon.py` boshida (o'zgartirilmaydi). Faktlar tekshiriladi; afsonani "MIF/AFSONA" muhri bilan fosh qilish faqat ishonchli manba bilan.
 - Rasm: ElevenLabs gpt-image-2.5-sunburst — 1) qahramon (chibi, oddiy och fon, matnsiz) generate; 2) 7–8 sahna shu rasmdan creative_edit_image (connect_from qahramon node, "Keep exactly the same cartoon character...", 9:16, tepada bo'sh joy, matnsiz);
   3) `python3 pipeline/cutout.py img/char.png img/char_rgba.png` (bayroq intro siluetlari uchun). Real foto emas — caption'da "Rasmlar: AI multfilm (real surat emas)".
-- Intro bayroqlari: oxirgi bayroq — qism davlatining bayrog'i (flag() ga qo'sh yoki Wikimedia Commons'dan PD bayroq PNG). Xarita: o'sha davlat uchun `pipeline/fetch.py` mozaika (z5–6) + MAPCFG.
+- Intro (20-dek yangilandi): bayroqlar → kosmosdan GLOBUS aylanib davlatga keladi (davlat oltin) → sun'iy yo'ldosh xaritasi: davlat oltin porlovchi chegara, tashqarisi xira, tepada HILPIRAYOTGAN BAYROQ + katta qizil davlat nomi → tug'ilgan joy pin'i. Kerak: `world.png/.geo` (fetch.py mosaic('world',3,-180,179.9,-85,85)), davlat mozaikasi (fetch.py, z6–7) MAPCFG'da, bayroq `img/flag.png` = Wikimedia Commons PD bayroq: upload.wikimedia.org/wikipedia/commons/thumb/<h>/<hh>/Flag_of_<Davlat>.svg/960px-Flag_of_<Davlat>.svg.png (User-Agent bilan), MAPCFG iso/globe_lon/globe_lat/center0/center1. Intro bayroqlar ketma-ketligining oxirgisi ham shu davlat.
 - Namuna: `episodes/samples/v8-temur/` (film.py, sfx.py, rasmlar). Reel turi: TRIAL/ODDIY test qoidasi bo'yicha.
 
 ## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
