@@ -54,7 +54,7 @@ K = dict(ozb=T("O'zbekistondan."), kuch=T('Kuch'), men=T('Men'), lekin=T('Lekin'
 SERIES = ("HAR XALQ TARIXIDAGI", "ENG ZO'R ODAM")
 NAME = "TEMUR"
 # sahnalar: (boshlanish, rasm yoki maxsus tur, zoom boshl, zoom oxir, fokus y 0..1)
-SCENES = [(0, 'flags'), (K['ozb'] - .15, 'map'), (K['men'] - .1, 'img/hero.png'), (K['lekin'] - .1, 'img/mock.png'), (K['ottiz'] - .1, 'img/throne.png'),
+SCENES = [(0, 'flags'), (K['ozb'] - 1.2, 'map'), (K['men'] - .1, 'img/hero.png'), (K['lekin'] - .1, 'img/mock.png'), (K['ottiz'] - .1, 'img/throne.png'),
           (K['samq'] - .1, 'img/samarqand.png'), (K['b1402'] - .1, 'img/ankara.png'), (K['b1405'] - .1, 'img/winter.png'), (K['b1941'] - .1, 'img/tomb.png'),
           (K['lekin2'] - .1, 'img/lab.png'), (K['shoh'] - .1, 'img/throne.png'), (K['tarix'] - .1, 'img/hero.png'), (K['keyin'] - .1, 'stars')]
 # yozuv-mashinka teglari: (t0, t1, 1-qator, 2-qator)
@@ -69,7 +69,8 @@ TITLES = [(K['men'] - .05, K['lekin'] - .1, NAME, GOLD, 250), (K['ottiz'] + .3, 
           (K['tarix'] + .1, K['keyin'] - .1, "AFSONA", GOLD, 250)]
 STAMP = (K['bu'] - .05, K['lekin2'] - .1, "AFSONA")          # qizil MIF muhri
 LABELS = [(K['bagd'], "BAG'DOD", .40, .50), (K['dam'], "DAMASHQ", .55, .74), (K['misr'], "MISR", .80, .64)]   # rasm ustidagi kichik yorliqlar
-MAPCFG = dict(country="O'ZBEKISTON", pin=(66.83, 39.06), center0=(64.5, 41.5, 3200), center1=(66.6, 39.6, 700))
+MAPCFG = dict(country="O'ZBEKISTON", iso="UZB", flag="img/flag.png", pin=(66.83, 39.06), globe_lon=(15, 64), globe_lat=(25, 41),
+              center0=(64.5, 41.0, 1900), center1=(66.6, 39.6, 900))   # flag: Wikimedia Commons PD bayroq PNG (960px)
 YELW = {'zo\'r', 'temurman', 'cho\'loq', 'temurlang', 'movarounnahrni', 'kichik', 'boyazidni', 'vafot', 'urush', 'la\'nati', 'afsona', 'yarador',
         'qo\'rqdi', 'to\'xtata', 'afsonaviy', 'davlat', 'adolatdadir', 'bag\'dod', 'damashq', 'misr'}
 SOURCE = "Rasmlar: AI multfilm (real foto emas) · Xarita: Sentinel-2 © EOX"
@@ -117,28 +118,99 @@ def silhouette(img, a=1.0, glow=GOLD):
     roi = np.clip(roi + g * np.array(glow[::-1]) * .9 * a, 0, 255); roi = roi * (1 - al * a) + 8 * al * a
     img[y0:y0 + h, x0:x0 + w] = roi.astype(np.uint8)
 def flags_scene(t):
-    seq = ['uk', 'jp', 'fr', 'tr', 'uz']; i = min(len(seq) - 1, int(t / .5)); n = seq[i]
+    seq = ['uk', 'jp', 'fr', 'tr', 'uz']; i = min(len(seq) - 1, int(t / .33)); n = seq[i]
     if n not in _FL: _FL[n] = flag(n)
     img = _FL[n].copy(); silhouette(img, 1.0); return img
-# --- map ---
+# --- map: globus -> mamlakat (oltin chegara, tashqarisi xira) + bayroq ---
+import shapefile
 MAPT = cv2.imread(D + 'uz.png'); mz, mX0, mY0 = map(int, open(D + 'uz.geo').read().split())
+WORLD = cv2.imread(D + 'world.png')                           # pipeline/fetch.py mosaic('world', 3, -180, 179.9, -85, 85)
+_r = shapefile.Reader(D + 'ne/ne_10m_admin_0_countries.shp'); _fl = [f.name for f in _r.fields[1:]]
+CRINGS = []
+for _sr in _r.iterShapeRecords():
+    if dict(zip(_fl, _sr.record))['ADM0_A3'] == MAPCFG['iso']:
+        _p = np.array(_sr.shape.points); _pp = list(_sr.shape.parts) + [len(_p)]
+        CRINGS = [_p[a_:b_] for a_, b_ in zip(_pp, _pp[1:]) if b_ - a_ > 3]
+FLAG = cv2.imread(D + MAPCFG['flag']) if os.path.exists(D + MAPCFG['flag']) else None
 def merc_px(lon, lat):
-    n = 2 ** mz * 256; la = math.radians(lat)
-    return (lon + 180) / 360 * n - mX0 * 256, (1 - math.log(math.tan(la) + 1 / math.cos(la)) / math.pi) / 2 * n - mY0 * 256
+    n = 2 ** mz * 256; la = np.radians(np.asarray(lat, dtype=np.float64))
+    return (np.asarray(lon) + 180) / 360 * n - mX0 * 256, (1 - np.log(np.tan(la) + 1 / np.cos(la)) / math.pi) / 2 * n - mY0 * 256
+GYs, GXs = np.mgrid[0:H // 2, 0:W // 2].astype(np.float32) * 2
+def globe(lon0, lat0, R, cy=H * .5):
+    """ortografik globus: sun'iy yo'ldosh teksturasi, atmosfera, mamlakat oltin"""
+    x = (GXs - W / 2) / R; y = -(GYs - cy) / R; rr = x * x + y * y; inside = rr <= 1; z = np.sqrt(np.clip(1 - rr, 0, 1))
+    la0, lo0 = math.radians(lat0), math.radians(lon0)
+    lat = np.arcsin(np.clip(z * math.sin(la0) + y * math.cos(la0), -1, 1)); lon = lo0 + np.arctan2(x, z * math.cos(la0) - y * math.sin(la0))
+    n = WORLD.shape[1]; tx = ((np.degrees(lon) + 180) % 360) / 360 * n
+    ty = (1 - np.log(np.tan(np.clip(lat, -1.45, 1.45)) + 1 / np.cos(np.clip(lat, -1.45, 1.45))) / math.pi) / 2 * n
+    tex = cv2.remap(WORLD, tx.astype(np.float32), ty.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+    shade = (.35 + .75 * np.clip(z * .8 + x * -.25 + y * .2, 0, 1))[..., None]
+    g = np.where(inside[..., None], np.clip(tex * shade, 0, 255), 0).astype(np.uint8)
+    img = cv2.resize(g, (W, H)); m = cv2.resize(inside.astype(np.uint8) * 255, (W, H)).astype(np.float32)[..., None] / 255
+    img = (img * m + STARS * (1 - m)).astype(np.uint8)
+    halo = np.zeros((H // 4, W // 4), np.uint8); cv2.circle(halo, (W // 8, int(cy / 4)), int(R / 4), 255, 2)
+    halo = cv2.resize(cv2.GaussianBlur(halo, (0, 0), 3), (W, H)).astype(np.float32)[..., None] / 255
+    img = np.clip(img + halo * np.array([255, 200, 120]) * 1.3, 0, 255).astype(np.uint8)
+    def proj(P):
+        la = np.radians(P[:, 1]); lo = np.radians(P[:, 0]) - lo0
+        xx = np.cos(la) * np.sin(lo); yy = math.cos(la0) * np.sin(la) - math.sin(la0) * np.cos(la) * np.cos(lo)
+        vis = (math.sin(la0) * np.sin(la) + math.cos(la0) * np.cos(la) * np.cos(lo)) > 0
+        return np.stack([W / 2 + xx * R, cy - yy * R], 1), vis
+    return img, proj
+def stars_bg():
+    rng = np.random.default_rng(3); img = np.zeros((H, W, 3), np.uint8); img[:] = (24, 10, 6)
+    for _ in range(420):
+        x, y = rng.integers(0, W), rng.integers(0, H); b = int(rng.integers(90, 255)); cv2.circle(img, (int(x), int(y)), int(rng.integers(1, 3)), (b, b, b), -1, cv2.LINE_AA)
+    return img
+STARS = stars_bg()
+def gold_country(img, polys, fill_a):
+    lay = img.copy()
+    for P in polys: cv2.fillPoly(lay, [np.int32(P * 8)], (40, 175, 245), cv2.LINE_AA, 3)
+    img = cv2.addWeighted(img, 1 - fill_a, lay, fill_a, 0)
+    sm = np.zeros((H // 4, W // 4), np.uint8); cv2.polylines(sm, [np.int32(P / 4 * 8) for P in polys], True, 255, 3, cv2.LINE_AA, 3)
+    gl = cv2.resize(cv2.GaussianBlur(sm, (0, 0), 5), (W, H)).astype(np.float32)[..., None] / 255
+    img = np.clip(img + gl * np.array([60, 190, 255]) * .6, 0, 255).astype(np.uint8)
+    cv2.polylines(img, [np.int32(P * 8) for P in polys], True, (70, 215, 255), 3, cv2.LINE_AA, 3)
+    return img
+T_GLOBE = 1.25                                                   # globus qismi davomiyligi (s)
 def map_scene(tl):
-    c0, c1 = MAPCFG['center0'], MAPCFG['center1']; u = ease(tl / 2.2)
+    if tl < T_GLOBE:  # 1) kosmosdan globus aylanib mamlakatga keladi
+        u = ease(tl / T_GLOBE); lo = MAPCFG['globe_lon'][0] + (MAPCFG['globe_lon'][1] - MAPCFG['globe_lon'][0]) * u
+        la = MAPCFG['globe_lat'][0] + (MAPCFG['globe_lat'][1] - MAPCFG['globe_lat'][0]) * u; R = 400 + 260 * u + 900 * ease((tl - T_GLOBE + .35) / .35)
+        img, proj = globe(lo, la, R)
+        polys = []
+        for Rg in CRINGS:
+            P, vis = proj(Rg)
+            if vis.mean() > .5: polys.append(P)
+        img = gold_country(img, polys, .55 + .25 * math.sin(tl * 8))
+        if tl > T_GLOBE - .2: img = cv2.addWeighted(img, clip((T_GLOBE - tl) / .2), np.full_like(img, 255), 1 - clip((T_GLOBE - tl) / .2), 0)
+        return img, None
+    t2 = tl - T_GLOBE; c0, c1 = MAPCFG['center0'], MAPCFG['center1']; u = ease(t2 / 2.4)  # 2) sun'iy yo'ldosh xaritasi
     lon = c0[0] + (c1[0] - c0[0]) * u; lat = c0[1] + (c1[1] - c0[1]) * u; wkm = math.exp(math.log(c0[2]) + (math.log(c1[2]) - math.log(c0[2])) * u)
     cx, cy = merc_px(lon, lat); mpp = 40075016 * math.cos(math.radians(lat)) / (2 ** mz * 256); s = W / (wkm * 1000 / mpp)
     M = np.float32([[s, 0, W / 2 - s * cx], [0, s, H / 2 - s * cy]])
     img = cv2.warpAffine(MAPT, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-    img = cv2.convertScaleAbs(img, alpha=.85, beta=-8)
+    polys = [np.stack([s * merc_px(Rg[:, 0], Rg[:, 1])[0] + M[0, 2], s * merc_px(Rg[:, 0], Rg[:, 1])[1] + M[1, 2]], 1) for Rg in CRINGS]
+    inside = np.zeros((H, W), np.uint8)
+    for P in polys: cv2.fillPoly(inside, [np.int32(P)], 255)
+    inside = cv2.GaussianBlur(inside, (0, 0), 3).astype(np.float32)[..., None] / 255
+    img = (img * (.38 + .62 * inside)).astype(np.uint8)            # tashqarisi xira
+    img = gold_country(img, polys, .05)
     px, py = merc_px(*MAPCFG['pin']); return img, (s * px + M[0, 2], s * py + M[1, 2])
+def wave_flag(im, t, x0, y0, w):
+    """hilpirab turgan bayroq kartochkasi (soyali)"""
+    if FLAG is None: return
+    h = int(w * FLAG.shape[0] / FLAG.shape[1]); f = cv2.resize(FLAG, (w, h), interpolation=cv2.INTER_AREA)
+    yy, xx = np.mgrid[0:h + 40, 0:w].astype(np.float32); ph = xx / w * 2 * math.pi * 1.2 - t * 6
+    dy = (10 * np.sin(ph) * (xx / w)).astype(np.float32); sh = (1 + .22 * np.cos(ph) * (xx / w))[..., None]
+    out = cv2.remap(f, xx, yy - 20 - dy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0))
+    a = cv2.remap(np.full((h, w), 255, np.uint8), xx, yy - 20 - dy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=0)
+    out = np.clip(out * sh, 0, 255).astype(np.uint8)
+    rgba = Image.fromarray(np.dstack([cv2.cvtColor(out, cv2.COLOR_BGR2RGB), a]))
+    shadow = Image.new('RGBA', rgba.size, (0, 0, 0, 0)); shadow.putalpha(Image.fromarray((a * .45).astype(np.uint8)))
+    im.alpha_composite(shadow, (int(x0 + 10), int(y0 + 14))); im.alpha_composite(rgba, (int(x0), int(y0)))
 def stars_scene(tl):
-    rng = np.random.default_rng(3); img = np.zeros((H, W, 3), np.uint8); img[:] = (24, 10, 6)
-    for _ in range(420):
-        x, y = rng.integers(0, W), rng.integers(0, H); b = int(rng.integers(90, 255) * (.7 + .3 * math.sin(tl * 3 + x)))
-        cv2.circle(img, (int(x), int(y)), int(rng.integers(1, 3)), (b, b, b), -1, cv2.LINE_AA)
-    return img
+    return STARS.copy()
 
 # --- text ---
 def ctext(d, y, s, f, col, a=255, sw=8, x=W / 2):
@@ -203,9 +275,11 @@ def frame(t):
     im = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)).convert('RGBA'); d = ImageDraw.Draw(im, 'RGBA')
     if kind == 'flags':
         ctext(d, 230, SERIES[0], FA(70), WHITE, 255, 7); ctext(d, 320, SERIES[1], FA(150), GOLD, 255, 9)
-    if kind == 'map':
-        a = int(255 * clip(tl / .2)); sc = 1 + .4 * (1 - back(tl / .35)); ctext(d, 300 - 40 * (sc - 1), MAPCFG['country'], FA(int(140 * sc)), (230, 40, 40), a, 9)
-        if pin and tl > 1.0:
+    if kind == 'map' and tl >= T_GLOBE - .05:
+        t2 = tl - T_GLOBE; a = int(255 * clip(t2 / .2)); sc = 1 + .4 * (1 - back(t2 / .35))
+        wave_flag(im, t, W / 2 - 170, 230 - 30 * (1 - back(t2 / .4)), 340); d = ImageDraw.Draw(im, 'RGBA')
+        ctext(d, 420 - 40 * (sc - 1), MAPCFG['country'], FA(int(130 * sc)), (230, 40, 40), a, 9)
+        if pin and t2 > 1.0:
             x, y = pin; r = 14 + 6 * math.sin(tl * 6); d.ellipse([x - r, y - r, x + r, y + r], fill=(230, 40, 40, 255), outline=WHITE + (255,), width=4)
     for t0, t1, l1, l2 in TAGS: typetag(d, t, t0, t1, l1, l2)
     for t0, t1, s, col, y in TITLES:
@@ -221,7 +295,7 @@ def frame(t):
     if kind == 'stars':
         a = int(255 * clip(tl / .2)); ctext(d, 640, "KEYINGI QAYSI", FA(110), WHITE, a, 9); k = back(tl / .4); ctext(d, 780, "DAVLAT?", FA(int(220 * (1.2 - .2 * k))), GOLD, a, 11)
         if tl > 1.0: ctext(d, 1080, "IZOHDA YOZING  ·  @xu11as", FA(52), WHITE, int(255 * clip((tl - 1) / .3)), 6)
-    elif kind != 'flags' or t > K['ozb'] - .2: caption(d, t)
+    elif kind not in ('flags',) and not (kind == 'map' and tl < T_GLOBE): caption(d, t)
     d.text((W - 170, H - 96), "@xu11as", font=FA(34), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=(0, 0, 0, 160))
     f = FMo(15); tw = d.textlength(SOURCE, font=f); d.text(((W - tw) / 2, H - 40), SOURCE, font=f, fill=(255, 255, 255, 150))
     return cv2.cvtColor(np.asarray(im.convert('RGB')), cv2.COLOR_RGB2BGR)
