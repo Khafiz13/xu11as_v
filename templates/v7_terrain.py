@@ -8,7 +8,7 @@ gravyura/rasm xarita ustiga "multiply" bo'lib tushadi yoki polaroid kartochka, q
 Ishlatish: mavzuga oid SPEC'ni o'zgartiring. Kerak: <MOS>.png/.geo (pipeline/fetch.py mosaic, z11–13) + <MOS>_dem.npy (pipeline/dem.py),
 ne/ne_10m_admin_0_countries, out/wt.json (DEMO=1 bo'lsa wt.json shart emas).
 Eslatma: Poppins'da '→' belgisi yo'q — matnda ishlatma (pill'lar orasidagi strelka arrow() bilan chiziladi).
-Rasmlar FAQAT ochiq manbadan (Wikimedia Commons PD/CC, LoC): upload.wikimedia.org/wikipedia/commons/<h>/<hh>/<Fayl> (h = md5(fayl nomi)), User-Agent bilan; kredit+litsenziya kartochkada."""
+Rasmlar FAQAT rasmiy manbadan (gov.uz, president.uz, vazirliklar, UzA, stat.uz, LoC — shartlari manba bilan foydalanishga ruxsat bersa) yoki ochiq litsenziyadan (Wikimedia Commons PD/CC): upload.wikimedia.org/wikipedia/commons/<h>/<hh>/<Fayl> (h = md5(fayl nomi)), User-Agent bilan; kredit+litsenziya kartochkada."""
 import math, sys, json, os, cv2, numpy as np, shapefile
 from PIL import Image, ImageDraw, ImageFont
 

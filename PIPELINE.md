@@ -15,6 +15,13 @@ Har run Windsor statistikasidan profilda **eng ko'p uchgan** (ko'rish + ulashish
 o'shalarning mavzu turi, formati va dizayniga asoslab qiladi (hozir: kuyov/kelin yoshi, ko'chish, uy narxi, oylik, ajrim, Qo'shtepa).
 Geopolitika haftasiga 1–2 marta.
 
+## Rasmlar (barcha versiyalar; muallif, 20-dek)
+- Faqat **rasmiy manbalar**dan: davlat saytlari (gov.uz, president.uz, vazirliklar, hokimliklar, UzA, stat.uz), BMT/Jahon banki kabi xalqaro tashkilotlar,
+  muzey/arxiv (LoC, milliy kutubxona). Sayt shartlari "manba ko'rsatilsa foydalanish mumkin" bo'lishi kerak; bo'lmasa — ochiq litsenziya (Wikimedia Commons PD/CC).
+- Har rasmda kredit: "Foto: <tashkilot/sayt> · <yil>" (kartochkada yoki burchakda) va caption oxiridagi Manba qatorida.
+- Taniqli shaxslar (rahbarlar, siyosatchilar) fotosi QO'YILMAYDI; joy, bino, xarita, hujjat, arxiv suratlari mumkin.
+- Rasm topilmasa yoki ruxsati aniq bo'lmasa — rasmsiz qilinadi (o'ylab topilgan/AI rasm "haqiqiy" deb ko'rsatilmaydi).
+
 ## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
 - Har kuni 2 Reel: **biri Trial** (`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`), **biri Oddiy** (trial_params BERILMAYDI). Qaysi biri qaysi — run o'zi tanlaydi:
   ertalabki run tanlaydi va `state/log.json` ga `reel_type` yozadi; kechki run ertalabkisining teskarisini qiladi (ertalab joylanmagan bo'lsa — oddiy).
@@ -42,7 +49,7 @@ RAD etilgan namunalar: osh narxi (farq 18%), tug'ilish (faqat Toshkent), chet el
 | Yillar bo'yicha o'zgarish | V4 sun'iy yo'ldosh brifingi (EOX 2016/2020/2024) | `templates/v4_v5_styles.py` → `Aral` |
 | Chegaralar / qo'shnilar | V5 qorong'i data xarita | `templates/v4_v5_styles.py` → `DarkMap` |
 | Dunyo bilan solishtirish (O'zbekiston vs boshqa davlatlar: oylik, narx, soliq, benzin…) | **V6 "Dunyo"** — qora tekis dunyo xaritasi, davlat to'q sariq + porlash, O'zbekiston kulrang-oq; tepada kartochka (nom, qatorlar, "bizdan ×N" pill), hook katta "×N", pastda O'zbekiston vs davlat ustunlari, mushuk, markaz subtitr. 40–55 s, 4–6 davlat (qo'shnilardan boshlab eng kattasiga). Raqamni hayotga o'gir ("oyiga 300 kg go'sht"), valyutani so'm/dollarga keltir, manba va yilni yoz | `templates/v6_world.py` (faqat SPEC; `ne/ne_10m_admin_0_countries`) |
-| Yaqin joy hikoyasi: anklav, chegara yo'li, qishloq, dara, daryo bo'yi (kichik hudud, relyef muhim) | **V7 "Relyef"** (muallif, 20-dek; namunadan FAQAT dizayn) — qiya 3D relyef (DEM parallax), iliq to'q sariq-yashil grade, krem chegara + porlash, firuza hudud, qora yorliq-kartochka (firuza nuqta + ko'rsatkich chiziq), tepada seriya + rang legendasi, yo'nalish pill'lari, katta tilla yil kartochkasi, ARXIV RASMLAR faqat ochiq manbadan (Commons PD/CC, LoC; kredit+litsenziya), qora qutili subtitr | `templates/v7_terrain.py` (SPEC; `pipeline/fetch.py` z12 + `pipeline/dem.py`) |
+| Yaqin joy hikoyasi: anklav, chegara yo'li, qishloq, dara, daryo bo'yi (kichik hudud, relyef muhim) | **V7 "Relyef"** (muallif, 20-dek; namunadan FAQAT dizayn) — qiya 3D relyef (DEM parallax), iliq to'q sariq-yashil grade, krem chegara + porlash, firuza hudud, qora yorliq-kartochka (firuza nuqta + ko'rsatkich chiziq), tepada seriya + rang legendasi, yo'nalish pill'lari, katta tilla yil kartochkasi, RASMLAR faqat RASMIY yoki ochiq manbadan (pastdagi "Rasmlar" qoidasi), qora qutili subtitr | `templates/v7_terrain.py` (SPEC; `pipeline/fetch.py` z12 + `pipeline/dem.py`) |
 Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI.
 
 ## Har bir run tartibi
