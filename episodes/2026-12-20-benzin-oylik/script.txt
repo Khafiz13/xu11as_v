@@ -1,0 +1,18 @@
+TANLANGAN (A, 5/5) — Dunyo bilan solishtirish, V6
+Nega Qozog'istonda bir oylikka bizdan uch baravar ko'p benzin quysa bo'ladi? Xullas, o'rtacha oylikni benzinga aylantirdik. O'zbekistonda bitta oylikka besh yuz ellik litr benzin olasiz. Qirg'izistonda olti yuz o'ttiz litr. Rossiyada ming to'rt yuz litr. Qozog'istonda esa ming sakkiz yuz litr! Ya'ni biz bakni o'n bir marta to'ldirsak, qozoqlar o'ttiz olti marta to'ldiradi. Amerikada esa olti ming uch yuz litr: bizdan o'n bir baravar ko'p! Sababi oddiy: Qozog'istonda oylik ko'proq, benzin esa deyarli ikki baravar arzon. Litri yetti ming so'mga yaqin. Bizda esa iyulda o'n bir ming sakkiz yuz so'm edi, dekabrda o'n uch ming ikki yuz so'm bo'ldi! Sizda bir oylikka necha litr benzin chiqadi? Izohda yozing. Buni saqlab qo'ying va haydovchi do'stingizga yuboring!
+
+Hisob (o'rtacha nominal oylik, soliqqacha ÷ AI-92 narxi):
+- O'zbekiston: 7,27 mln (yan-sen 2026, Milliy statistika, uzdaily.uz) ÷ 13 182 (NarxStat, 2-dek, gazeta.uz 11.12.2026 / anhor.uz) = 551 l; 8-iyul narxi 11 838
+- Qirg'iziston: 55 525 som (yan-sen 2026, banks.kg) ÷ 87,9 som (16-dek, kaktus.media) = 632 l
+- Rossiya: 103 014 rubl (avgust 2026, rbc.ru) ÷ 72,33 (Rosstat 14-dek, ptoday.ru) = 1 424 l
+- Qozog'iston: 463 834 tenge (III chorak 2026, kapital.kz) ÷ ~258 tenge (Ostona 17-dek, kz.kursiv.media; 255-265) = ~1 800 l. the-tenge.kz (18.12.2026) 247 tenge bilan 1 878 l chiqargan
+- AQSH: haftasiga 1 310,64 $ (BLS, noyabr 2026) × 52 ÷ 12 = 5 679 $; 3,41 $/gallon (AAA, 14-dek) = 0,90 $/l -> 6 300 l
+- Qozog'iston so'mda: kurs the-tenge.kz dagi dollar qiymatlaridan (~26,6 so'm = 1 tenge): litri ~6 850 so'm, oylik ~12,3 mln so'm. 1 bak = 50 l.
+
+VARIANT B (4/5) — Geopolitika: gaz (manba: gazeta.uz 18.12.2026, yanvar–oktabr 2026)
+Nega gaz sotadigan O'zbekiston endi gazni o'zi sotib olyapti? Xullas, ikki ming o'n to'qqizinchi yili oltmish milliard kub gaz qazib olgan edik. O'tgan yili esa qirq ikki milliard. Noyabr va dekabrda Xitoyga gaz sotish umuman to'xtatildi: gaz o'zimizga kerak. Bu yil o'n oyda gaz sotib to'rt yuz million dollar oldik. Sotib olishga esa bir milliard sakkiz yuz million dollar ketdi! Ya'ni to'rt baravardan ko'p. Asosan Rossiya va Turkmanistondan. Sizda gaz bosimi qanday? Izohda yozing. Saqlab qo'ying va do'stingizga yuboring!
+Ball: 1 ha, 2 yo'q (viloyat/guruh izlanmaydi), 3 ha, 4 ha, 5 ha.
+
+VARIANT C (4/5) — Dunyo bilan solishtirish: pensiya (manba: digitalbusiness.kz 17.03.2026)
+Nega qozoq pensioneri biznikidan ikki baravar ko'p pensiya oladi? Xullas, O'zbekistonda o'rtacha pensiya bir million olti yuz ellik ming so'm. Qirg'izistonda ham shu atrofda. Qozog'istonda esa uch million uch yuz ming so'mdan oshadi. Rossiyada to'rt million so'mdan ko'p: bizdan ikki yarim baravar! Ota-onangizning pensiyasi nimaga yetadi? Izohda yozing. Saqlab qo'ying va do'stingizga yuboring!
+Ball: 1 ha, 2 ha, 3 ha, 4 ha, 5 yo'q; raqamlar ham eskiroq (2025 oxiri – mart 2026).
