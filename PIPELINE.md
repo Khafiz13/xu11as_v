@@ -42,6 +42,7 @@ RAD etilgan namunalar: osh narxi (farq 18%), tug'ilish (faqat Toshkent), chet el
 | Yillar bo'yicha o'zgarish | V4 sun'iy yo'ldosh brifingi (EOX 2016/2020/2024) | `templates/v4_v5_styles.py` → `Aral` |
 | Chegaralar / qo'shnilar | V5 qorong'i data xarita | `templates/v4_v5_styles.py` → `DarkMap` |
 | Dunyo bilan solishtirish (O'zbekiston vs boshqa davlatlar: oylik, narx, soliq, benzin…) | **V6 "Dunyo"** — qora tekis dunyo xaritasi, davlat to'q sariq + porlash, O'zbekiston kulrang-oq; tepada kartochka (nom, qatorlar, "bizdan ×N" pill), hook katta "×N", pastda O'zbekiston vs davlat ustunlari, mushuk, markaz subtitr. 40–55 s, 4–6 davlat (qo'shnilardan boshlab eng kattasiga). Raqamni hayotga o'gir ("oyiga 300 kg go'sht"), valyutani so'm/dollarga keltir, manba va yilni yoz | `templates/v6_world.py` (faqat SPEC; `ne/ne_10m_admin_0_countries`) |
+| Yaqin joy hikoyasi: anklav, chegara yo'li, qishloq, dara, daryo bo'yi (kichik hudud, relyef muhim) | **V7 "Relyef"** (muallif, 20-dek; namunadan FAQAT dizayn) — qiya 3D relyef (DEM parallax), iliq to'q sariq-yashil grade, krem chegara + porlash, firuza hudud, qora yorliq-kartochka (firuza nuqta + ko'rsatkich chiziq), tepada seriya + rang legendasi, yo'nalish pill'lari, katta tilla yil kartochkasi, ARXIV RASMLAR faqat ochiq manbadan (Commons PD/CC, LoC; kredit+litsenziya), qora qutili subtitr | `templates/v7_terrain.py` (SPEC; `pipeline/fetch.py` z12 + `pipeline/dem.py`) |
 Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI.
 
 ## Har bir run tartibi
