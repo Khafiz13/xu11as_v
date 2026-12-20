@@ -9,13 +9,13 @@
    "media_id": "17961036915315751",
    "posted_at": "2026-12-18T20:50+05:00",
    "stats": {
-    "taken_at": "2026-12-20T08:46+05:00",
-    "views": 4723,
+    "taken_at": "2026-12-20T19:46+05:00",
+    "views": 5041,
     "shares": 10,
     "comments": 8,
-    "likes": 60,
+    "likes": 62,
     "saved": 3,
-    "skip_rate_pct": 30.2
+    "skip_rate_pct": 30.1
    },
    "variants": [
     "A: har 1000 kishiga tug'ilish viloyatlar bo'yicha",
@@ -38,8 +38,8 @@
    "media_id": "18130235014903258",
    "posted_at": "2026-12-19T08:48+05:00",
    "stats": {
-    "taken_at": "2026-12-20T08:46+05:00",
-    "views": 455,
+    "taken_at": "2026-12-20T19:46+05:00",
+    "views": 456,
     "shares": 0,
     "comments": 1,
     "likes": 9,
@@ -102,13 +102,13 @@
    "youtube": "posted",
    "youtube_video_id": "pqmyT5sr1bE",
    "stats": {
-    "taken_at": "2026-12-20T08:46+05:00",
-    "views": 1369,
-    "shares": 2,
-    "comments": 0,
-    "likes": 18,
+    "taken_at": "2026-12-20T19:46+05:00",
+    "views": 2703,
+    "shares": 9,
+    "comments": 2,
+    "likes": 34,
     "saved": 2,
-    "skip_rate_pct": 23.0
+    "skip_rate_pct": 22.3
    }
   },
   {
@@ -122,7 +122,15 @@
    "posted_at": "2026-12-20T09:00+05:00",
    "reel_type": "trial",
    "trial": "SS_PERFORMANCE",
-   "stats": null,
+   "stats": {
+    "taken_at": "2026-12-20T19:46+05:00",
+    "views": 4827,
+    "shares": 15,
+    "comments": 5,
+    "likes": 81,
+    "saved": 5,
+    "skip_rate_pct": 27.2
+   },
    "variants": [
     "A (tanlandi, 5/5): bir oylikka necha litr benzin — biz vs qo'shnilar",
     "B (4/5): gaz sotardik, endi sotib olyapmiz (Xitoyga eksport to'xtadi)",
@@ -638,6 +646,171 @@
     "Qo'shtepa ('qo'shnilar vs biz') o'sishda davom etyapti: 83,7 -> 89,7 ming ko'rish, 209 izoh — eng ko'p izohli mavzu; shu sabab 'biz vs qo'shnilar' + pul tanlandi",
     "Mediana oylik (oddiy) 11 soatda 1 369 ko'rish, skip 23 — hook yaxshi ushladi, lekin ulashish atigi 2",
     "Osh narxi (18122721911518118) Windsor javobida yo'q; uy narxi 14 kunlik oynadan chiqdi"
+   ]
+  },
+  {
+   "taken_at": "2026-12-20T19:46+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-08",
+     "topic": "To'ylar Samarqand/Sirdaryo",
+     "media_id": "18100354220666569",
+     "views": 18188,
+     "reach": 16065,
+     "saved": 18,
+     "shares": 146,
+     "comments": 7,
+     "likes": 422,
+     "avg_watch_s": 25.6,
+     "skip_rate_pct": 24.1,
+     "shares_per_views_pct": 0.8
+    },
+    {
+     "date": "2026-12-09",
+     "topic": "Uy qurilishi Toshkent vil./Sirdaryo",
+     "media_id": "18126102325959486",
+     "views": 1462,
+     "reach": 1262,
+     "saved": 0,
+     "shares": 1,
+     "comments": 2,
+     "likes": 22,
+     "avg_watch_s": 17.3,
+     "skip_rate_pct": 33.4,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-12",
+     "topic": "Kredit va daromad",
+     "media_id": "17934711042429741",
+     "views": 1089,
+     "reach": 956,
+     "saved": 1,
+     "shares": 1,
+     "comments": 0,
+     "likes": 11,
+     "avg_watch_s": 12.6,
+     "skip_rate_pct": 47.3,
+     "shares_per_views_pct": 0.09
+    },
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "media_id": "17920863870555874",
+     "views": 94893,
+     "reach": 74140,
+     "saved": 100,
+     "shares": 280,
+     "comments": 220,
+     "likes": 1889,
+     "avg_watch_s": 29.9,
+     "skip_rate_pct": 23.4,
+     "shares_per_views_pct": 0.3
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "media_id": "17976463899075591",
+     "views": 9571,
+     "reach": 8387,
+     "saved": 22,
+     "shares": 71,
+     "comments": 2,
+     "likes": 202,
+     "avg_watch_s": 29.2,
+     "skip_rate_pct": 25.8,
+     "shares_per_views_pct": 0.74
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "media_id": "17962438440279146",
+     "views": 34100,
+     "reach": 29653,
+     "saved": 44,
+     "shares": 152,
+     "comments": 17,
+     "likes": 557,
+     "avg_watch_s": 26.4,
+     "skip_rate_pct": 24.7,
+     "shares_per_views_pct": 0.45
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "media_id": "18422452444080614",
+     "views": 18741,
+     "reach": 15836,
+     "saved": 20,
+     "shares": 14,
+     "comments": 7,
+     "likes": 318,
+     "avg_watch_s": 27.9,
+     "skip_rate_pct": 19.4,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-18",
+     "topic": "Tug'ilish Toshkent",
+     "media_id": "17961036915315751",
+     "views": 5041,
+     "reach": 4332,
+     "saved": 3,
+     "shares": 10,
+     "comments": 8,
+     "likes": 62,
+     "avg_watch_s": 17.1,
+     "skip_rate_pct": 30.1,
+     "shares_per_views_pct": 0.2
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Migratsiya (trial)",
+     "media_id": "18130235014903258",
+     "views": 456,
+     "reach": 398,
+     "saved": 0,
+     "shares": 0,
+     "comments": 1,
+     "likes": 9,
+     "avg_watch_s": 24.2,
+     "skip_rate_pct": 21.4,
+     "shares_per_views_pct": 0.0
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Mediana oylik (oddiy)",
+     "media_id": "18136574059753889",
+     "views": 2703,
+     "reach": 2077,
+     "saved": 2,
+     "shares": 9,
+     "comments": 2,
+     "likes": 34,
+     "avg_watch_s": 20.7,
+     "skip_rate_pct": 22.3,
+     "shares_per_views_pct": 0.33
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Benzin/oylik (trial)",
+     "media_id": "18123894592954600",
+     "views": 4827,
+     "reach": 3989,
+     "saved": 5,
+     "shares": 15,
+     "comments": 5,
+     "likes": 81,
+     "avg_watch_s": 17.8,
+     "skip_rate_pct": 27.2,
+     "shares_per_views_pct": 0.31
+    }
+   ],
+   "insights": [
+    "Qo'shtepa 94,9 ming ko'rish va 220 izoh — 'biz vs qo'shnilar + resurs' eng kuchli tur; shu sabab gaz tanlandi",
+    "Benzin/oylik (trial) 11 soatda 4 827 ko'rish; mediana oylik (oddiy) 22 soatda 2 703",
+    "Osh narxi (18122721911518118) Windsor javobida hali ham yo'q"
    ]
   }
  ]
