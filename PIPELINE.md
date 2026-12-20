@@ -108,7 +108,7 @@ savol + "Izohda yozing 👇", "📌 Saqlab qo'ying va do'stingizga yuboring", ma
   `python3 pipeline/make_quiz_story.py a stories/<sana>-<am|pm>-a.jpg - "SAVOL?" "A" "B" ["C"] --ok B --big "3,0 MLN" --note "izoh" --src "Manba: …"`
   (namuna: stories/2026-12-19-extra-q.jpg / -a.jpg). Matnda emoji ishlatilmaydi (shrift chiqarmaydi).
   → push → `create_story` (avval savol, keyin javob). Storis YouTube'ga joylanmaydi.
-- **YouTube Shorts — Windsor limiti KUNIGA 1 ta video (20-dek aniqlandi):** kunning BIRINCHI muvaffaqiyatli Reel'i yuklanadi; ikkinchisi yuklanmaydi (backlog yig'ilmasin). Ertalab yuklanmagan bo'lsa (xato/limit) — kechki run o'zinikini yuklaydi. Tafsilot: Windsor `execute_action`, connector `youtube`, account `229675` (kanal "Xu11as", @xu11as1, UCC70O_WQ23mr1GLTPA2XAZw), action `upload_video`:
+- **YouTube Shorts — Windsor limiti: har 13:00 (Toshkent) dan keyingi 24 soatda 1 ta video (20-dek aniqlandi):** shuning uchun YouTube'ga FAQAT KECHKI run o'z Reel'ini yuklaydi; ertalabki run YouTube'ga yuklamaydi (limit oynasi kechagi kechki post bilan band). Backlog yig'ilmaydi. Tafsilot: Windsor `execute_action`, connector `youtube`, account `229675` (kanal "Xu11as", @xu11as1, UCC70O_WQ23mr1GLTPA2XAZw), action `upload_video`:
   `video_url` = o'sha Pages havola, `title` = hook savoli (≤90 belgi) + " #shorts", `description` = Instagram caption (≤5000), `tags` = caption'dagi hashtaglar (# siz),
   `made_for_kids: false`, `privacy_status: "public"`, `category_id: "27"` (Education). Storis YouTube'ga joylanmaydi. HECH QACHON boshqa YouTube kanalga emas.
   YouTube xato bersa Instagram posti o'chirilmaydi: xatoni `errors` ga yoz, keyingi run boshida o'sha videoni YouTube'ga qayta yukla (bir marta).
