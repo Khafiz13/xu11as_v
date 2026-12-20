@@ -150,6 +150,35 @@
     "finance.yahoo.com / AAA 2026-12-14",
     "the-tenge.kz 2026-12-18"
    ],
+   "youtube": "posted",
+   "youtube_video_id": "2uL5JN7rErI"
+  },
+  {
+   "slug": "2026-12-20-gaz-import",
+   "slot": "pm",
+   "topic": "Gaz: 2019 60 mlrd -> 2025 42 mlrd kub m; yan-okt 2026 eksport 400 mln $, import 1,8 mlrd $; Xitoy shartnomasi 2036-yilgacha, eksport noyabrdan to'xtagan; Toshkent vil. 32 ming+ xonadonga gaz cheklangan",
+   "topic_type": "Geopolitika",
+   "version": "V2 sun'iy yo'ldosh",
+   "status": "posted",
+   "media_id": "18105517304416210",
+   "posted_at": "2026-12-20T19:58+05:00",
+   "reel_type": "regular",
+   "trial": null,
+   "stats": null,
+   "variants": [
+    "A (tanlandi, 5/5): gaz sotardik, endi sotib olyapmiz",
+    "B (4/5): avariyalar — Samarqand 471 vs Sirdaryo 77",
+    "C (3/5): kvartira yoki hovli — Toshkent vs Namangan"
+   ],
+   "choice_reason": "Eng dolzarb (dekabr gaz tanqisligi), shaxsan tegadi, farq 4 baravardan ko'p; Qo'shtepa kabi 'biz vs qo'shnilar' turi 94,9 ming ko'rish olgan. Ertalab trial -> ODDIY",
+   "sources": [
+    "gazeta.uz 2026-12-15 (gas-deficit; toshkent-viloyati-gaz)",
+    "gazeta.uz 2026-12-18 (gas-uzb-china)",
+    "kun.uz 2026-12-18",
+    "interfax.ru/business/1132475",
+    "spot.uz 2026-08-28",
+    "kz.kursiv.media 2026-12-20"
+   ],
    "youtube": "failed",
    "youtube_video_id": null
   }
@@ -189,6 +218,20 @@
    "status": "posted",
    "media_id": "18151429570605171",
    "posted_at": "2026-12-20T09:01+05:00"
+  },
+  {
+   "file": "stories/2026-12-20-pm-q.jpg",
+   "fact": "SAVOL: Xitoyga gaz sotish shartnomasi qaysi yilgacha? (2026/2030/2036)",
+   "status": "posted",
+   "media_id": "18082963985726056",
+   "posted_at": "2026-12-20T19:58+05:00"
+  },
+  {
+   "file": "stories/2026-12-20-pm-a.jpg",
+   "fact": "JAVOB: 2036 (kun.uz, gazeta.uz 18.12.2026)",
+   "status": "posted",
+   "media_id": "18141525931659843",
+   "posted_at": "2026-12-20T19:58+05:00"
   }
  ],
  "errors": [
@@ -203,13 +246,26 @@
    "date": "2026-12-20",
    "step": "youtube upload_video",
    "error": "Windsor bepul tarif limiti: YouTube'ga kuniga 1 ta yuklash; bugungi limit kechagi (Toshkent 22:00 atrofidagi) yuklash bilan tugagan. Limit 13:00 Toshkentda yangilanadi",
-   "next": "kechki run 13:00 dan keyin bitta yuklay oladi: avval 2026-12-20-benzin-oylik ni yukla (bir marta), kechki video limitga tushsa errors ga yoz. Kuniga 2 ta uchun muallif Windsor tarifini oshirishi kerak"
+   "next": "kechki run 13:00 dan keyin bitta yuklay oladi: avval 2026-12-20-benzin-oylik ni yukla (bir marta), kechki video limitga tushsa errors ga yoz. Kuniga 2 ta uchun muallif Windsor tarifini oshirishi kerak",
+   "resolved": "2026-12-20 kechqurun: benzin-oylik yuklandi (2uL5JN7rErI)"
   },
   {
    "date": "2026-12-20",
    "step": "mix.sh",
    "error": "final.mp4 ovozi 96 kHz chiqadi (loudnorm); Instagram tavsiyasi 48 kHz gacha",
    "next": "mix.sh dan keyin ffmpeg -c:v copy -c:a aac -ar 48000 bilan qayta o'rash (bu run shunday qildi)"
+  },
+  {
+   "date": "2026-12-20",
+   "step": "youtube upload_video",
+   "error": "Windsor limiti kuniga 1 ta: benzin-oylik yuklandi, gaz-import limitga tushdi",
+   "next": "limit 13:00 Toshkentda yangilanadi: 21-dek 13:00 dan keyingi run avval 2026-12-20-gaz-import ni yuklasin (bir marta)"
+  },
+  {
+   "date": "2026-12-20",
+   "step": "havola tekshiruvi",
+   "error": "curl -sI chiqishida proksi 'HTTP/1.1 200 Connection Established' qatori 200 deb o'qildi (sahifa hali 404 edi; joylashdan oldin tuzatildi)",
+   "next": "curl -s -o /dev/null -I -w '%{http_code} %{content_type}' bilan tekshir"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
