@@ -22,6 +22,17 @@ Geopolitika haftasiga 1–2 marta.
 - Taniqli shaxslar (rahbarlar, siyosatchilar) fotosi QO'YILMAYDI; joy, bino, xarita, hujjat, arxiv suratlari mumkin.
 - Rasm topilmasa yoki ruxsati aniq bo'lmasa — rasmsiz qilinadi (o'ylab topilgan/AI rasm "haqiqiy" deb ko'rsatilmaydi).
 
+## V8 "Afsona" navbati (muallif, 20-dek): KUN ORA 1 ta, kunlik 2 post ICHIDA
+- n = (bugungi sana − 2026-12-20) kunlarda. n juft bo'lsa — bugun V8 kuni: (n/2) toq → ERTALABKI slot, (n/2) juft → KECHKI slot (22-dek ertalab, 24-dek kechqurun, 26-dek ertalab...).
+  V8 slotida boshqa mavzu qilinmaydi; ikkinchi slot odatdagi mavzular (MAVZU TANLASH qoidasi bilan). n toq kunlari V8 yo'q.
+- Seriya: "HAR XALQ TARIXIDAGI ENG ZO'R ODAM", har qism boshqa davlat. Davlat tanlash: avval oxirgi V8 postlar izohlarida eng ko'p so'ralgan davlat (Windsor comments),
+  bo'lmasa O'zbekiston auditoriyasiga qiziq davlat. Qahramon — kamida 100 yil oldin vafot etgan tarixiy shaxs (hozirgi siyosatchi/rahbar YO'Q). Raqamli qism nomi: "N-qism: <Davlat>".
+- Talqin va tartib `templates/v8_cartoon.py` boshida (o'zgartirilmaydi). Faktlar tekshiriladi; afsonani "MIF/AFSONA" muhri bilan fosh qilish faqat ishonchli manba bilan.
+- Rasm: ElevenLabs gpt-image-2.5-sunburst — 1) qahramon (chibi, oddiy och fon, matnsiz) generate; 2) 7–8 sahna shu rasmdan creative_edit_image (connect_from qahramon node, "Keep exactly the same cartoon character...", 9:16, tepada bo'sh joy, matnsiz);
+  3) `python3 pipeline/cutout.py img/char.png img/char_rgba.png` (bayroq intro siluetlari uchun). Real foto emas — caption'da "Rasmlar: AI multfilm (real surat emas)".
+- Intro bayroqlari: oxirgi bayroq — qism davlatining bayrog'i (flag() ga qo'sh yoki Wikimedia Commons'dan PD bayroq PNG). Xarita: o'sha davlat uchun `pipeline/fetch.py` mozaika (z5–6) + MAPCFG.
+- Namuna: `episodes/samples/v8-temur/` (film.py, sfx.py, rasmlar). Reel turi: TRIAL/ODDIY test qoidasi bo'yicha.
+
 ## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
 - Har kuni 2 Reel: **biri Trial** (`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`), **biri Oddiy** (trial_params BERILMAYDI). Qaysi biri qaysi — run o'zi tanlaydi:
   ertalabki run tanlaydi va `state/log.json` ga `reel_type` yozadi; kechki run ertalabkisining teskarisini qiladi (ertalab joylanmagan bo'lsa — oddiy).
@@ -97,7 +108,7 @@ savol + "Izohda yozing 👇", "📌 Saqlab qo'ying va do'stingizga yuboring", ma
   `python3 pipeline/make_quiz_story.py a stories/<sana>-<am|pm>-a.jpg - "SAVOL?" "A" "B" ["C"] --ok B --big "3,0 MLN" --note "izoh" --src "Manba: …"`
   (namuna: stories/2026-12-19-extra-q.jpg / -a.jpg). Matnda emoji ishlatilmaydi (shrift chiqarmaydi).
   → push → `create_story` (avval savol, keyin javob). Storis YouTube'ga joylanmaydi.
-- **YouTube Shorts (har bir Reel'dan keyin, xuddi shu video):** Windsor `execute_action`, connector `youtube`, account `229675` (kanal "Xu11as", @xu11as1, UCC70O_WQ23mr1GLTPA2XAZw), action `upload_video`:
+- **YouTube Shorts — Windsor limiti KUNIGA 1 ta video (20-dek aniqlandi):** kunning BIRINCHI muvaffaqiyatli Reel'i yuklanadi; ikkinchisi yuklanmaydi (backlog yig'ilmasin). Ertalab yuklanmagan bo'lsa (xato/limit) — kechki run o'zinikini yuklaydi. Tafsilot: Windsor `execute_action`, connector `youtube`, account `229675` (kanal "Xu11as", @xu11as1, UCC70O_WQ23mr1GLTPA2XAZw), action `upload_video`:
   `video_url` = o'sha Pages havola, `title` = hook savoli (≤90 belgi) + " #shorts", `description` = Instagram caption (≤5000), `tags` = caption'dagi hashtaglar (# siz),
   `made_for_kids: false`, `privacy_status: "public"`, `category_id: "27"` (Education). Storis YouTube'ga joylanmaydi. HECH QACHON boshqa YouTube kanalga emas.
   YouTube xato bersa Instagram posti o'chirilmaydi: xatoni `errors` ga yoz, keyingi run boshida o'sha videoni YouTube'ga qayta yukla (bir marta).
