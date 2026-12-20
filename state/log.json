@@ -9,13 +9,13 @@
    "media_id": "17961036915315751",
    "posted_at": "2026-12-18T20:50+05:00",
    "stats": {
-    "taken_at": "2026-12-19T19:45+05:00",
-    "views": 3825,
+    "taken_at": "2026-12-20T08:46+05:00",
+    "views": 4723,
     "shares": 10,
     "comments": 8,
-    "likes": 46,
-    "saved": 2,
-    "skip_rate_pct": 29.5
+    "likes": 60,
+    "saved": 3,
+    "skip_rate_pct": 30.2
    },
    "variants": [
     "A: har 1000 kishiga tug'ilish viloyatlar bo'yicha",
@@ -38,13 +38,13 @@
    "media_id": "18130235014903258",
    "posted_at": "2026-12-19T08:48+05:00",
    "stats": {
-    "taken_at": "2026-12-19T19:45+05:00",
-    "views": 451,
+    "taken_at": "2026-12-20T08:46+05:00",
+    "views": 455,
     "shares": 0,
     "comments": 1,
     "likes": 9,
     "saved": 0,
-    "skip_rate_pct": 21.7
+    "skip_rate_pct": 21.4
    },
    "variants": [
     "A (tanlandi): Rossiyadan O'zbekistonga ko'chib kelayotganlar",
@@ -100,7 +100,50 @@
     "anhor.uz uzbekistonda-ortacha-ish-haqi-7-3-million (bog'cha o'rtacha 2 846 ming)"
    ],
    "youtube": "posted",
-   "youtube_video_id": "pqmyT5sr1bE"
+   "youtube_video_id": "pqmyT5sr1bE",
+   "stats": {
+    "taken_at": "2026-12-20T08:46+05:00",
+    "views": 1369,
+    "shares": 2,
+    "comments": 0,
+    "likes": 18,
+    "saved": 2,
+    "skip_rate_pct": 23.0
+   }
+  },
+  {
+   "slug": "2026-12-20-benzin-oylik",
+   "slot": "am",
+   "topic": "Bir o'rtacha oylikka necha litr benzin: O'zbekiston 550, Qirg'iziston 630, Rossiya 1 400, Qozog'iston 1 800, AQSH 6 300; AI-92 iyul 11 800 -> dekabr 13 200 so'm",
+   "topic_type": "Dunyo bilan solishtirish",
+   "version": "V6 Dunyo",
+   "status": "posted",
+   "media_id": "18123894592954600",
+   "posted_at": "2026-12-20T09:00+05:00",
+   "reel_type": "trial",
+   "trial": "SS_PERFORMANCE",
+   "stats": null,
+   "variants": [
+    "A (tanlandi, 5/5): bir oylikka necha litr benzin — biz vs qo'shnilar",
+    "B (4/5): gaz sotardik, endi sotib olyapmiz (Xitoyga eksport to'xtadi)",
+    "C (4/5): pensiya — O'zbekiston vs Qozog'iston/Rossiya"
+   ],
+   "choice_reason": "Dekabrdagi benzin muammosi eng dolzarb, shaxsan tegadi, farq 3 va 11 baravar; V6 yangi uslub -> TRIAL (kechki run ODDIY qiladi)",
+   "sources": [
+    "uzdaily.uz (oylik 7,27 mln)",
+    "gazeta.uz 2026-12-11 va anhor.uz (NarxStat AI-92)",
+    "kapital.kz 2026-12-09",
+    "kz.kursiv.media 2026-12-17",
+    "rbc.ru (avgust 2026)",
+    "ptoday.ru / Rosstat 2026-12-16",
+    "banks.kg 2026-11-20",
+    "kaktus.media 2026-12-16",
+    "bls.gov (noyabr 2026)",
+    "finance.yahoo.com / AAA 2026-12-14",
+    "the-tenge.kz 2026-12-18"
+   ],
+   "youtube": "failed",
+   "youtube_video_id": null
   }
  ],
  "stories": [
@@ -124,6 +167,20 @@
    "status": "posted",
    "media_id": "18028983920951762",
    "posted_at": "2026-12-19T20:00+05:00"
+  },
+  {
+   "file": "stories/2026-12-20-am-q.jpg",
+   "fact": "SAVOL: Qo'shtepa kanali uzunligi qancha? (85/185/285 km)",
+   "status": "posted",
+   "media_id": "18365535229217809",
+   "posted_at": "2026-12-20T09:01+05:00"
+  },
+  {
+   "file": "stories/2026-12-20-am-a.jpg",
+   "fact": "JAVOB: 285 km (kun.uz 26.11.2026)",
+   "status": "posted",
+   "media_id": "18151429570605171",
+   "posted_at": "2026-12-20T09:01+05:00"
   }
  ],
  "errors": [
@@ -133,6 +190,18 @@
    "error": "YouTube ulanishi read-only",
    "next": "muallif Windsor'da YouTube'ni barcha ruxsatlar bilan qayta ulaguncha YouTube yuklash o'tkazib yuboriladi; ulangach 2026-12-19-mediana-oylik ni ham yukla",
    "resolved": "2026-12-19: qayta ulandi, yuklash ishladi"
+  },
+  {
+   "date": "2026-12-20",
+   "step": "youtube upload_video",
+   "error": "Windsor bepul tarif limiti: YouTube'ga kuniga 1 ta yuklash; bugungi limit kechagi (Toshkent 22:00 atrofidagi) yuklash bilan tugagan. Limit 13:00 Toshkentda yangilanadi",
+   "next": "kechki run 13:00 dan keyin bitta yuklay oladi: avval 2026-12-20-benzin-oylik ni yukla (bir marta), kechki video limitga tushsa errors ga yoz. Kuniga 2 ta uchun muallif Windsor tarifini oshirishi kerak"
+  },
+  {
+   "date": "2026-12-20",
+   "step": "mix.sh",
+   "error": "final.mp4 ovozi 96 kHz chiqadi (loudnorm); Instagram tavsiyasi 48 kHz gacha",
+   "next": "mix.sh dan keyin ffmpeg -c:v copy -c:a aac -ar 48000 bilan qayta o'rash (bu run shunday qildi)"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -428,6 +497,147 @@
    "insights": [
     "Uy narxi (pul + hudud taqqosi) hali ham eng ko'p ulashilgan: 4 286 ulashish, 501 saqlash — shu formatda osh narxi tanlandi",
     "Qo'shtepa bir kunda yana ~6 000 ko'rish oldi (83,7 ming, 198 izoh); tug'ilish videosi 1 372 dan 3 825 ga chiqdi"
+   ]
+  },
+  {
+   "taken_at": "2026-12-20T08:46+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-08",
+     "topic": "To'ylar Samarqand/Sirdaryo",
+     "views": 18177,
+     "reach": 16036,
+     "saved": 18,
+     "shares": 146,
+     "comments": 7,
+     "likes": 422,
+     "avg_watch_s": 25.6,
+     "skip_rate_pct": 24.0,
+     "shares_per_views_pct": 0.8
+    },
+    {
+     "date": "2026-12-09",
+     "topic": "Uy qurilishi Toshkent vil./Sirdaryo",
+     "views": 1450,
+     "reach": 1253,
+     "saved": 0,
+     "shares": 1,
+     "comments": 2,
+     "likes": 21,
+     "avg_watch_s": 17.4,
+     "skip_rate_pct": 33.3,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-12",
+     "topic": "Kredit va daromad",
+     "views": 1076,
+     "reach": 948,
+     "saved": 1,
+     "shares": 1,
+     "comments": 0,
+     "likes": 10,
+     "avg_watch_s": 12.7,
+     "skip_rate_pct": 47.1,
+     "shares_per_views_pct": 0.09
+    },
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "views": 89683,
+     "reach": 70445,
+     "saved": 94,
+     "shares": 277,
+     "comments": 209,
+     "likes": 1864,
+     "avg_watch_s": 30.1,
+     "skip_rate_pct": 23.5,
+     "shares_per_views_pct": 0.31
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "views": 9414,
+     "reach": 8242,
+     "saved": 21,
+     "shares": 71,
+     "comments": 2,
+     "likes": 201,
+     "avg_watch_s": 29.3,
+     "skip_rate_pct": 25.8,
+     "shares_per_views_pct": 0.75
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "views": 33833,
+     "reach": 29334,
+     "saved": 43,
+     "shares": 151,
+     "comments": 17,
+     "likes": 555,
+     "avg_watch_s": 26.4,
+     "skip_rate_pct": 24.6,
+     "shares_per_views_pct": 0.45
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "views": 18171,
+     "reach": 15442,
+     "saved": 20,
+     "shares": 14,
+     "comments": 7,
+     "likes": 314,
+     "avg_watch_s": 28.0,
+     "skip_rate_pct": 19.4,
+     "shares_per_views_pct": 0.08
+    },
+    {
+     "date": "2026-12-18",
+     "topic": "Tug'ilish Toshkent",
+     "views": 4723,
+     "reach": 4046,
+     "saved": 3,
+     "shares": 10,
+     "comments": 8,
+     "likes": 60,
+     "avg_watch_s": 17.3,
+     "skip_rate_pct": 30.2,
+     "shares_per_views_pct": 0.21
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Mediana oylik (oddiy reel)",
+     "views": 1369,
+     "reach": 1127,
+     "saved": 2,
+     "shares": 2,
+     "comments": 0,
+     "likes": 18,
+     "avg_watch_s": 19.8,
+     "skip_rate_pct": 23.0,
+     "shares_per_views_pct": 0.15
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Migratsiya (Rossiyadan qaytish)",
+     "views": 455,
+     "reach": 397,
+     "saved": 0,
+     "shares": 0,
+     "comments": 1,
+     "likes": 9,
+     "avg_watch_s": 24.2,
+     "skip_rate_pct": 21.4,
+     "shares_per_views_pct": 0.0
+    }
+   ],
+   "insights": [
+    "Qo'shtepa ('qo'shnilar vs biz') o'sishda davom etyapti: 83,7 -> 89,7 ming ko'rish, 209 izoh — eng ko'p izohli mavzu; shu sabab 'biz vs qo'shnilar' + pul tanlandi",
+    "Mediana oylik (oddiy) 11 soatda 1 369 ko'rish, skip 23 — hook yaxshi ushladi, lekin ulashish atigi 2",
+    "Osh narxi (18122721911518118) Windsor javobida yo'q; uy narxi 14 kunlik oynadan chiqdi"
    ]
   }
  ]
