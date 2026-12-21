@@ -117,6 +117,9 @@ savol + "Izohda yozing 👇", "📌 Saqlab qo'ying va do'stingizga yuboring", ma
 ## Xatolar
 - Biror qadam xato bersa (ovoz, render, havola 200 emas, Windsor xatosi): **joylama**. Sababini `state/log.json` → `errors` ga yoz
   (sana, qadam, xato, keyingi safar nima qilinadi). Keyingi run avval shu ro'yxatni o'qib, xatoni takrorlamaydi.
+- **ISTISNO — Instagram videoni qayta ishlay olmasa** (muallif, 21-dek): faqat `create_video_post` "Instagram could not process the video" / "container status: ERROR" xatosini bersa,
+  avval Windsor `get_action_history` (connector `instagram`, account `17841473637311085`) bilan video chiqmaganini tekshir, keyin AYNAN shu parametrlar bilan (reel turi ham o'zgarmaydi) **BIR MARTA** qayta urin.
+  O'tsa — odatdagidek davom et (storis, log) va xatoni `errors` ga "resolved" bilan yoz. Ikkinchi marta ham xato bersa — to'xta. Chiqqan-chiqmagani noaniq bo'lsa yoki xato boshqa bo'lsa — qayta urinma.
 - Ertalabki run joylay olmasa, kechki run ikkita postni ketma-ket joylamaydi — faqat o'zinikini.
 
 ## Haftalik review (yakshanba kechqurun)
