@@ -252,9 +252,9 @@
    "topic": "Svet puli (200 kVt·soat): Qirg'iziston 45 ming, Tojikiston 108, O'zbekiston 130, Rossiya/Olmaota ~200, Germaniya 960 ming; Qirg'izistonda 3 kVt cheklov; bizda 295 -> 650 so'm",
    "topic_type": "Dunyo bilan solishtirish",
    "version": "V6 Dunyo",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null,
+   "status": "posted",
+   "media_id": "18662267866040604",
+   "posted_at": "2026-12-21T19:55+05:00",
    "reel_type": "regular",
    "trial": null,
    "stats": null,
@@ -276,8 +276,8 @@
     "BDEW Strompreisanalyse 10/2026",
     "uz.kursiv.media 2026-12-21 (kurs)"
    ],
-   "youtube": null,
-   "youtube_video_id": null
+   "youtube": "posted",
+   "youtube_video_id": "-88rb_smqv8"
   }
  ],
  "stories": [
@@ -343,6 +343,20 @@
    "status": "posted",
    "media_id": "18120083996590592",
    "posted_at": "2026-12-21T08:54+05:00"
+  },
+  {
+   "file": "stories/2026-12-21-pm-q.jpg",
+   "fact": "SAVOL: 2023-yilda 1 kilovatt svet necha so'm edi? (195/295/450)",
+   "status": "posted",
+   "media_id": "18140642438503752",
+   "posted_at": "2026-12-21T19:55+05:00"
+  },
+  {
+   "file": "stories/2026-12-21-pm-a.jpg",
+   "fact": "JAVOB: 295 so'm, hozir 650 (spot.uz, gazeta.uz)",
+   "status": "posted",
+   "media_id": "18177701524405457",
+   "posted_at": "2026-12-21T19:55+05:00"
   }
  ],
  "errors": [
