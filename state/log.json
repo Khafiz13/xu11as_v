@@ -9,13 +9,13 @@
    "media_id": "17961036915315751",
    "posted_at": "2026-12-18T20:50+05:00",
    "stats": {
-    "taken_at": "2026-12-20T19:46+05:00",
-    "views": 5041,
+    "taken_at": "2026-12-21T08:45+05:00",
+    "views": 5292,
     "shares": 10,
     "comments": 8,
-    "likes": 62,
+    "likes": 63,
     "saved": 3,
-    "skip_rate_pct": 30.1
+    "skip_rate_pct": 30.3
    },
    "variants": [
     "A: har 1000 kishiga tug'ilish viloyatlar bo'yicha",
@@ -102,13 +102,13 @@
    "youtube": "posted",
    "youtube_video_id": "pqmyT5sr1bE",
    "stats": {
-    "taken_at": "2026-12-20T19:46+05:00",
-    "views": 2703,
+    "taken_at": "2026-12-21T08:45+05:00",
+    "views": 3776,
     "shares": 9,
-    "comments": 2,
-    "likes": 34,
+    "comments": 3,
+    "likes": 41,
     "saved": 2,
-    "skip_rate_pct": 22.3
+    "skip_rate_pct": 23.4
    }
   },
   {
@@ -123,13 +123,13 @@
    "reel_type": "trial",
    "trial": "SS_PERFORMANCE",
    "stats": {
-    "taken_at": "2026-12-20T19:46+05:00",
-    "views": 4827,
-    "shares": 15,
-    "comments": 5,
-    "likes": 81,
-    "saved": 5,
-    "skip_rate_pct": 27.2
+    "taken_at": "2026-12-21T08:45+05:00",
+    "views": 9362,
+    "shares": 45,
+    "comments": 9,
+    "likes": 167,
+    "saved": 10,
+    "skip_rate_pct": 27.8
    },
    "variants": [
     "A (tanlandi, 5/5): bir oylikka necha litr benzin — biz vs qo'shnilar",
@@ -164,7 +164,15 @@
    "posted_at": "2026-12-20T19:58+05:00",
    "reel_type": "regular",
    "trial": null,
-   "stats": null,
+   "stats": {
+    "taken_at": "2026-12-21T08:45+05:00",
+    "views": 147877,
+    "shares": 3274,
+    "comments": 381,
+    "likes": 1946,
+    "saved": 186,
+    "skip_rate_pct": 23.7
+   },
    "variants": [
     "A (tanlandi, 5/5): gaz sotardik, endi sotib olyapmiz",
     "B (4/5): avariyalar — Samarqand 471 vs Sirdaryo 77",
@@ -191,7 +199,44 @@
    "media_id": "18119783972119409",
    "posted_at": "2026-12-20T20:05+05:00",
    "reel_type": "trial",
-   "youtube": "yuklanmaydi (YouTube faqat kechki Reel; muallif xohlasa qo'lda)"
+   "youtube": "yuklanmaydi (YouTube faqat kechki Reel; muallif xohlasa qo'lda)",
+   "stats": {
+    "taken_at": "2026-12-21T08:45+05:00",
+    "views": 1861,
+    "shares": 2,
+    "comments": 3,
+    "likes": 36,
+    "saved": 4,
+    "skip_rate_pct": 40.7
+   }
+  },
+  {
+   "slug": "2026-12-21-uy-necha-yil",
+   "slot": "am",
+   "topic": "50 m² kvartira uchun necha yil ishlash kerak (narx ÷ mediana oylik): Navoiy 5, Nukus 7, Urganch 8,5, Qarshi/Qo'qon/Chirchiq 9, Buxoro/Termiz 10, Samarqand 14, Shayxontohur 15,5",
+   "topic_type": "Viloyat va hayot",
+   "version": "ho_main",
+   "status": "failed",
+   "media_id": null,
+   "posted_at": null,
+   "reel_type": "regular",
+   "trial": null,
+   "stats": null,
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-21-uy-necha-yil/video.mp4",
+   "variants": [
+    "A (tanlandi, 5/5): uy olish uchun necha yil ishlash kerak — viloyatlar",
+    "B (4/5): migrantlar uyga yuborgan pul — Farg'ona 1 850 $ vs Sirdaryo 500 $",
+    "C (3/5): So'x anklavi (V7), raqamlari tekshirilmagan"
+   ],
+   "choice_reason": "Pul + uy + viloyat taqqosi (uy narxi 5,3% ulashilgan format); farq 2,8 baravar; oldingi post geopolitika/tarix edi. Viloyat mavzusi -> ODDIY",
+   "sources": [
+    "gazeta.uz 2026-09-16 (real-estate-prices-uzb)",
+    "uzdaily.uz va ishonch.uz 2026-09-17",
+    "vaqt.uz 2026-09-18",
+    "anhor.uz 2026-09-19",
+    "spot.uz 2026-10-27 (median-salary)"
+   ],
+   "youtube": "ertalab yuklanmaydi (qoida)"
   }
  ],
  "stories": [
@@ -243,6 +288,20 @@
    "status": "posted",
    "media_id": "18141525931659843",
    "posted_at": "2026-12-20T19:58+05:00"
+  },
+  {
+   "file": "stories/2026-12-21-am-q.jpg",
+   "fact": "SAVOL: Samarqandda 1 kv.m uy necha oylik turadi? (1/2/3 oydan ko'p)",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null
+  },
+  {
+   "file": "stories/2026-12-21-am-a.jpg",
+   "fact": "JAVOB: 3 oydan ko'p (11,8 mln ÷ 3,5 mln)",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null
   }
  ],
  "errors": [
@@ -277,6 +336,12 @@
    "step": "havola tekshiruvi",
    "error": "curl -sI chiqishida proksi 'HTTP/1.1 200 Connection Established' qatori 200 deb o'qildi (sahifa hali 404 edi; joylashdan oldin tuzatildi)",
    "next": "curl -s -o /dev/null -I -w '%{http_code} %{content_type}' bilan tekshir"
+  },
+  {
+   "date": "2026-12-21",
+   "step": "Instagram create_video_post (2026-12-21-uy-necha-yil)",
+   "error": "Windsor: 'Instagram could not process the video (container status: ERROR)'. Fayl tekshirildi: h264 High 4.0, 1080x1920, 30 fps, aac 48 kHz, 49 s, 16 MB; havola 200 video/mp4, sha256 mos, to'liq dekodlanadi, formati joylangan gaz-import bilan bir xil. Sababi noma'lum",
+   "next": "Qoida bo'yicha qayta urinilmadi, storis ham joylanmadi (u videoga yo'naltiradi). Video va storislar tayyor: muallif ruxsat bersa qayta joylanadi. Kechki run faqat o'z postini ODDIY qiladi; undan oldin Windsor action history'da bu video chiqmaganini tekshir"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -878,6 +943,185 @@
     "Qo'shtepa 94,9 ming ko'rish va 220 izoh — 'biz vs qo'shnilar + resurs' eng kuchli tur; shu sabab gaz tanlandi",
     "Benzin/oylik (trial) 11 soatda 4 827 ko'rish; mediana oylik (oddiy) 22 soatda 2 703",
     "Osh narxi (18122721911518118) Windsor javobida hali ham yo'q"
+   ]
+  },
+  {
+   "taken_at": "2026-12-21T08:45+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-08",
+     "topic": "To'ylar Samarqand/Sirdaryo",
+     "media_id": "18100354220666569",
+     "views": 18217,
+     "reach": 16078,
+     "saved": 18,
+     "shares": 146,
+     "comments": 7,
+     "likes": 422,
+     "avg_watch_s": 25.6,
+     "skip_rate_pct": 24.1,
+     "shares_per_views_pct": 0.8
+    },
+    {
+     "date": "2026-12-09",
+     "topic": "Uy qurilishi Toshkent vil./Sirdaryo",
+     "media_id": "18126102325959486",
+     "views": 1492,
+     "reach": 1292,
+     "saved": 0,
+     "shares": 1,
+     "comments": 2,
+     "likes": 22,
+     "avg_watch_s": 17.1,
+     "skip_rate_pct": 33.4,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-12",
+     "topic": "Kredit va daromad",
+     "media_id": "17934711042429741",
+     "views": 1126,
+     "reach": 985,
+     "saved": 1,
+     "shares": 1,
+     "comments": 0,
+     "likes": 11,
+     "avg_watch_s": 12.7,
+     "skip_rate_pct": 46.8,
+     "shares_per_views_pct": 0.09
+    },
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "media_id": "17920863870555874",
+     "views": 98330,
+     "reach": 76777,
+     "saved": 101,
+     "shares": 284,
+     "comments": 226,
+     "likes": 1908,
+     "avg_watch_s": 29.8,
+     "skip_rate_pct": 23.4,
+     "shares_per_views_pct": 0.29
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "media_id": "17976463899075591",
+     "views": 9795,
+     "reach": 8558,
+     "saved": 23,
+     "shares": 71,
+     "comments": 2,
+     "likes": 204,
+     "avg_watch_s": 29.0,
+     "skip_rate_pct": 25.9,
+     "shares_per_views_pct": 0.72
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "media_id": "17962438440279146",
+     "views": 34659,
+     "reach": 29919,
+     "saved": 44,
+     "shares": 153,
+     "comments": 18,
+     "likes": 559,
+     "avg_watch_s": 26.3,
+     "skip_rate_pct": 24.7,
+     "shares_per_views_pct": 0.44
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "media_id": "18422452444080614",
+     "views": 19921,
+     "reach": 16848,
+     "saved": 19,
+     "shares": 14,
+     "comments": 7,
+     "likes": 327,
+     "avg_watch_s": 27.5,
+     "skip_rate_pct": 19.6,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-18",
+     "topic": "Tug'ilish Toshkent (trial)",
+     "media_id": "17961036915315751",
+     "views": 5292,
+     "reach": 4505,
+     "saved": 3,
+     "shares": 10,
+     "comments": 8,
+     "likes": 63,
+     "avg_watch_s": 18.6,
+     "skip_rate_pct": 30.3,
+     "shares_per_views_pct": 0.19
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Mediana oylik (oddiy)",
+     "media_id": "18136574059753889",
+     "views": 3776,
+     "reach": 2912,
+     "saved": 2,
+     "shares": 9,
+     "comments": 3,
+     "likes": 41,
+     "avg_watch_s": 20.0,
+     "skip_rate_pct": 23.4,
+     "shares_per_views_pct": 0.24
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Benzin/oylik (trial)",
+     "media_id": "18123894592954600",
+     "views": 9362,
+     "reach": 7967,
+     "saved": 10,
+     "shares": 45,
+     "comments": 9,
+     "likes": 167,
+     "avg_watch_s": 17.6,
+     "skip_rate_pct": 27.8,
+     "shares_per_views_pct": 0.48
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Gaz import (oddiy)",
+     "media_id": "18105517304416210",
+     "views": 147877,
+     "reach": 114652,
+     "saved": 186,
+     "shares": 3274,
+     "comments": 381,
+     "likes": 1946,
+     "avg_watch_s": 25.9,
+     "skip_rate_pct": 23.7,
+     "shares_per_views_pct": 2.21
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "V8 Temur (trial)",
+     "media_id": "18119783972119409",
+     "views": 1861,
+     "reach": 1630,
+     "saved": 4,
+     "shares": 2,
+     "comments": 3,
+     "likes": 36,
+     "avg_watch_s": 21.4,
+     "skip_rate_pct": 40.7,
+     "shares_per_views_pct": 0.11
+    }
+   ],
+   "insights": [
+    "Gaz import (oddiy) taxminan 13 soatda 147,9 ming ko'rish, 3 274 ulashish (2,21%), 381 izoh — 14 kundagi eng kuchli video: 'yo'qotish/burilish' hook + hozirgi muammo",
+    "Benzin/oylik (trial) 9,4 mingga chiqdi; V8 Temur 1,9 ming, skip 40,7 — oxirgi videolar ichida eng yuqori skip",
+    "Osh narxi, Orol va Migratsiya Windsor javobida yo'q"
    ]
   }
  ]
