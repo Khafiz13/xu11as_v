@@ -8,8 +8,8 @@ Javob va hisobotlar o'zbekcha, qisqa.
 ## Kunlik jadval (Asia/Tashkent)
 | Vaqt | Nima |
 |---|---|
-| 08:00–10:00 | 1 ta Reel (TRIAL yoki ODDIY — pastdagi test qoidasi) + 1 ta interaktiv storis |
-| 19:00–20:00 | 1 ta Reel (ertalabkisining TESKARISI) + 1 ta interaktiv storis |
+| 08:00–10:00 | 1 ta ODDIY Reel + 1 ta interaktiv storis |
+| 19:00–20:00 | 1 ta TRIAL Reel + 1 ta interaktiv storis |
 **Mavzular ARALASH** (muallif, 18-dek): ertalab/kechqurun qat'iy bo'linmaydi; ketma-ket ikki post bir xil mavzu turida bo'lmasin.
 Har run Windsor statistikasidan profilda **eng ko'p uchgan** (ko'rish + ulashish/ko'rish %) videolarni topadi va keyingi videoni
 o'shalarning mavzu turi, formati va dizayniga asoslab qiladi (hozir: kuyov/kelin yoshi, ko'chish, uy narxi, oylik, ajrim, Qo'shtepa).
@@ -34,9 +34,8 @@ Geopolitika haftasiga 1–2 marta.
 - Namuna: `episodes/samples/v8-temur/` (film.py, sfx.py, rasmlar). Reel turi: TRIAL/ODDIY test qoidasi bo'yicha.
 
 ## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
-- Har kuni 2 Reel: **biri Trial** (`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`), **biri Oddiy** (trial_params BERILMAYDI). Qaysi biri qaysi — run o'zi tanlaydi:
-  ertalabki run tanlaydi va `state/log.json` ga `reel_type` yozadi; kechki run ertalabkisining teskarisini qiladi (ertalab joylanmagan bo'lsa — oddiy).
-  Tanlash qoidasi: viloyat/odam guruhiga tegadigan, ulashiladigan mavzu → ODDIY (obunachilar birinchi ko'radi va ulashadi); tajriba/yangi uslub/geopolitika → TRIAL.
+- Har kuni 2 Reel (muallif, 22-dek QAT'IY): **ERTALAB — ODDIY** (trial_params BERILMAYDI), **KECHQURUN — TRIAL** (`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`).
+  Mavzu turidan qat'i nazar shunday (V8 kunlari ham). Ertalab joylanmagan bo'lsa ham kechki — trial.
 - Har postda `reel_type` (trial|regular) log'ga yoziladi; haftalik review ikkalasini 24 soat/72 soatdagi ko'rish, ulashish/ko'rish, skip rate bo'yicha solishtiradi.
 
 ## MAVZU TANLASH — ENG MUHIMI (muallif, 19-dek)
