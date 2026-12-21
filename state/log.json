@@ -9,11 +9,11 @@
    "media_id": "17961036915315751",
    "posted_at": "2026-12-18T20:50+05:00",
    "stats": {
-    "taken_at": "2026-12-21T08:45+05:00",
-    "views": 5292,
-    "shares": 10,
-    "comments": 8,
-    "likes": 63,
+    "taken_at": "2026-12-21T19:50+05:00",
+    "views": 5515,
+    "shares": 15,
+    "comments": 9,
+    "likes": 65,
     "saved": 3,
     "skip_rate_pct": 30.3
    },
@@ -102,13 +102,13 @@
    "youtube": "posted",
    "youtube_video_id": "pqmyT5sr1bE",
    "stats": {
-    "taken_at": "2026-12-21T08:45+05:00",
-    "views": 3776,
-    "shares": 9,
+    "taken_at": "2026-12-21T19:50+05:00",
+    "views": 4442,
+    "shares": 22,
     "comments": 3,
-    "likes": 41,
-    "saved": 2,
-    "skip_rate_pct": 23.4
+    "likes": 52,
+    "saved": 3,
+    "skip_rate_pct": 24.3
    }
   },
   {
@@ -123,13 +123,13 @@
    "reel_type": "trial",
    "trial": "SS_PERFORMANCE",
    "stats": {
-    "taken_at": "2026-12-21T08:45+05:00",
-    "views": 9362,
-    "shares": 45,
-    "comments": 9,
-    "likes": 167,
-    "saved": 10,
-    "skip_rate_pct": 27.8
+    "taken_at": "2026-12-21T19:50+05:00",
+    "views": 15382,
+    "shares": 131,
+    "comments": 22,
+    "likes": 314,
+    "saved": 18,
+    "skip_rate_pct": 28.5
    },
    "variants": [
     "A (tanlandi, 5/5): bir oylikka necha litr benzin — biz vs qo'shnilar",
@@ -165,13 +165,13 @@
    "reel_type": "regular",
    "trial": null,
    "stats": {
-    "taken_at": "2026-12-21T08:45+05:00",
-    "views": 147877,
-    "shares": 3274,
-    "comments": 381,
-    "likes": 1946,
-    "saved": 186,
-    "skip_rate_pct": 23.7
+    "taken_at": "2026-12-21T19:50+05:00",
+    "views": 451420,
+    "shares": 13300,
+    "comments": 1325,
+    "likes": 6966,
+    "saved": 685,
+    "skip_rate_pct": 24.1
    },
    "variants": [
     "A (tanlandi, 5/5): gaz sotardik, endi sotib olyapmiz",
@@ -201,13 +201,13 @@
    "reel_type": "trial",
    "youtube": "yuklanmaydi (YouTube faqat kechki Reel; muallif xohlasa qo'lda)",
    "stats": {
-    "taken_at": "2026-12-21T08:45+05:00",
-    "views": 1861,
+    "taken_at": "2026-12-21T19:50+05:00",
+    "views": 1989,
     "shares": 2,
     "comments": 3,
-    "likes": 36,
+    "likes": 37,
     "saved": 4,
-    "skip_rate_pct": 40.7
+    "skip_rate_pct": 39.9
    }
   },
   {
@@ -221,7 +221,15 @@
    "posted_at": "2026-12-21T08:54+05:00",
    "reel_type": "trial",
    "trial": "SS_PERFORMANCE",
-   "stats": null,
+   "stats": {
+    "taken_at": "2026-12-21T19:50+05:00",
+    "views": 793,
+    "shares": 9,
+    "comments": 4,
+    "likes": 10,
+    "saved": 0,
+    "skip_rate_pct": 30.7
+   },
    "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-21-uy-necha-yil/video.mp4",
    "variants": [
     "A (tanlandi, 5/5): uy olish uchun necha yil ishlash kerak — viloyatlar",
@@ -237,6 +245,39 @@
     "spot.uz 2026-10-27 (median-salary)"
    ],
    "youtube": "ertalab yuklanmaydi (qoida)"
+  },
+  {
+   "slug": "2026-12-21-svet-puli",
+   "slot": "pm",
+   "topic": "Svet puli (200 kVt·soat): Qirg'iziston 45 ming, Tojikiston 108, O'zbekiston 130, Rossiya/Olmaota ~200, Germaniya 960 ming; Qirg'izistonda 3 kVt cheklov; bizda 295 -> 650 so'm",
+   "topic_type": "Dunyo bilan solishtirish",
+   "version": "V6 Dunyo",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null,
+   "reel_type": "regular",
+   "trial": null,
+   "stats": null,
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-21-svet-puli/video.mp4",
+   "variants": [
+    "A (tanlandi, 5/5): svet puli — biz vs qirg'izlar va qo'shnilar",
+    "B (4/5): Cobalt necha oylik — biz vs Qozog'iston",
+    "C (3/5): Rossiyaga ketayotgan migrantlar 13% kam"
+   ],
+   "choice_reason": "Gaz videosi (451 ming, 13,3 ming ulashish) isbotladi: uydagi energiya + qo'shnilar ishlaydi; farq 2,9 va 7 baravar; mavsumiy. Bugun V8 kuni emas (n=1). Ertalab trial -> ODDIY",
+   "sources": [
+    "gazeta.uz 2026-05-15 va 2026-12-15",
+    "spot.uz 2024-09-11",
+    "economist.kg 2026-04-30, 07-21, 12-14",
+    "ng.ru 2026-12-15",
+    "asiaplus.news 2026-12-06",
+    "inform.kz, forbes.kz",
+    "teleport2001.ru 2026-12-14",
+    "BDEW Strompreisanalyse 10/2026",
+    "uz.kursiv.media 2026-12-21 (kurs)"
+   ],
+   "youtube": null,
+   "youtube_video_id": null
   }
  ],
  "stories": [
@@ -1123,6 +1164,185 @@
     "Gaz import (oddiy) taxminan 13 soatda 147,9 ming ko'rish, 3 274 ulashish (2,21%), 381 izoh — 14 kundagi eng kuchli video: 'yo'qotish/burilish' hook + hozirgi muammo",
     "Benzin/oylik (trial) 9,4 mingga chiqdi; V8 Temur 1,9 ming, skip 40,7 — oxirgi videolar ichida eng yuqori skip",
     "Osh narxi, Orol va Migratsiya Windsor javobida yo'q"
+   ]
+  },
+  {
+   "taken_at": "2026-12-21T19:50+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-08",
+     "topic": "To'ylar Samarqand/Sirdaryo",
+     "views": 18270,
+     "reach": 16096,
+     "saved": 18,
+     "shares": 146,
+     "comments": 7,
+     "likes": 423,
+     "avg_watch_s": 25.6,
+     "skip_rate_pct": 24.1,
+     "shares_per_views_pct": 0.8
+    },
+    {
+     "date": "2026-12-09",
+     "topic": "Uy qurilishi Toshkent vil./Sirdaryo",
+     "views": 1555,
+     "reach": 1347,
+     "saved": 0,
+     "shares": 1,
+     "comments": 2,
+     "likes": 23,
+     "avg_watch_s": 16.9,
+     "skip_rate_pct": 33.3,
+     "shares_per_views_pct": 0.06
+    },
+    {
+     "date": "2026-12-12",
+     "topic": "Kredit va daromad",
+     "views": 1215,
+     "reach": 1061,
+     "saved": 2,
+     "shares": 1,
+     "comments": 0,
+     "likes": 13,
+     "avg_watch_s": 13.0,
+     "skip_rate_pct": 46.1,
+     "shares_per_views_pct": 0.08
+    },
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "views": 102181,
+     "reach": 79835,
+     "saved": 100,
+     "shares": 296,
+     "comments": 229,
+     "likes": 1937,
+     "avg_watch_s": 29.7,
+     "skip_rate_pct": 23.5,
+     "shares_per_views_pct": 0.29
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "views": 10016,
+     "reach": 8751,
+     "saved": 24,
+     "shares": 72,
+     "comments": 2,
+     "likes": 210,
+     "avg_watch_s": 28.9,
+     "skip_rate_pct": 25.9,
+     "shares_per_views_pct": 0.72
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "views": 35137,
+     "reach": 30149,
+     "saved": 43,
+     "shares": 156,
+     "comments": 18,
+     "likes": 565,
+     "avg_watch_s": 26.3,
+     "skip_rate_pct": 24.7,
+     "shares_per_views_pct": 0.44
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "views": 20823,
+     "reach": 17390,
+     "saved": 20,
+     "shares": 15,
+     "comments": 7,
+     "likes": 335,
+     "avg_watch_s": 27.3,
+     "skip_rate_pct": 19.8,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-18",
+     "topic": "Tug'ilish Toshkent",
+     "views": 5515,
+     "reach": 4694,
+     "saved": 3,
+     "shares": 15,
+     "comments": 9,
+     "likes": 65,
+     "avg_watch_s": 18.6,
+     "skip_rate_pct": 30.3,
+     "shares_per_views_pct": 0.27
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Mediana oylik",
+     "views": 4442,
+     "reach": 3444,
+     "saved": 3,
+     "shares": 22,
+     "comments": 3,
+     "likes": 52,
+     "avg_watch_s": 20.1,
+     "skip_rate_pct": 24.3,
+     "shares_per_views_pct": 0.5
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "V8 Amir Temur",
+     "views": 1989,
+     "reach": 1756,
+     "saved": 4,
+     "shares": 2,
+     "comments": 3,
+     "likes": 37,
+     "avg_watch_s": 21.5,
+     "skip_rate_pct": 39.9,
+     "shares_per_views_pct": 0.1
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Gaz import/eksport",
+     "views": 451420,
+     "reach": 336663,
+     "saved": 685,
+     "shares": 13300,
+     "comments": 1325,
+     "likes": 6966,
+     "avg_watch_s": 26.1,
+     "skip_rate_pct": 24.1,
+     "shares_per_views_pct": 2.95
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Benzin / oylik",
+     "views": 15382,
+     "reach": 12966,
+     "saved": 18,
+     "shares": 131,
+     "comments": 22,
+     "likes": 314,
+     "avg_watch_s": 18.0,
+     "skip_rate_pct": 28.5,
+     "shares_per_views_pct": 0.85
+    },
+    {
+     "date": "2026-12-21",
+     "topic": "Uy uchun necha yil",
+     "views": 793,
+     "reach": 687,
+     "saved": 0,
+     "shares": 9,
+     "comments": 4,
+     "likes": 10,
+     "avg_watch_s": 18.4,
+     "skip_rate_pct": 30.7,
+     "shares_per_views_pct": 1.13
+    }
+   ],
+   "insights": [
+    "Gaz (oddiy) 1 kunda 451 ming ko'rish, 13,3 ming ulashish (2,95%), 1 325 izoh — profildagi eng kuchli: uydagi energiya + biz vs qo'shnilar",
+    "Trial: Benzin 15,4 ming (V6), Uy 793 (11 soatda), Temur 2,0 ming"
    ]
   }
  ]
