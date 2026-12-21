@@ -216,11 +216,11 @@
    "topic": "50 m² kvartira uchun necha yil ishlash kerak (narx ÷ mediana oylik): Navoiy 5, Nukus 7, Urganch 8,5, Qarshi/Qo'qon/Chirchiq 9, Buxoro/Termiz 10, Samarqand 14, Shayxontohur 15,5",
    "topic_type": "Viloyat va hayot",
    "version": "ho_main",
-   "status": "failed",
-   "media_id": null,
-   "posted_at": null,
-   "reel_type": "regular",
-   "trial": null,
+   "status": "posted",
+   "media_id": "18655321648052813",
+   "posted_at": "2026-12-21T08:54+05:00",
+   "reel_type": "trial",
+   "trial": "SS_PERFORMANCE",
    "stats": null,
    "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-21-uy-necha-yil/video.mp4",
    "variants": [
@@ -228,7 +228,7 @@
     "B (4/5): migrantlar uyga yuborgan pul — Farg'ona 1 850 $ vs Sirdaryo 500 $",
     "C (3/5): So'x anklavi (V7), raqamlari tekshirilmagan"
    ],
-   "choice_reason": "Pul + uy + viloyat taqqosi (uy narxi 5,3% ulashilgan format); farq 2,8 baravar; oldingi post geopolitika/tarix edi. Viloyat mavzusi -> ODDIY",
+   "choice_reason": "Pul + uy + viloyat taqqosi (uy narxi 5,3% ulashilgan format); farq 2,8 baravar; oldingi post geopolitika/tarix edi. Run ODDIY tanlagan edi; muallif TRIAL qilib qayta joylashni aytdi -> kechki run ODDIY",
    "sources": [
     "gazeta.uz 2026-09-16 (real-estate-prices-uzb)",
     "uzdaily.uz va ishonch.uz 2026-09-17",
@@ -292,16 +292,16 @@
   {
    "file": "stories/2026-12-21-am-q.jpg",
    "fact": "SAVOL: Samarqandda 1 kv.m uy necha oylik turadi? (1/2/3 oydan ko'p)",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null
+   "status": "posted",
+   "media_id": "18583910455075891",
+   "posted_at": "2026-12-21T08:54+05:00"
   },
   {
    "file": "stories/2026-12-21-am-a.jpg",
    "fact": "JAVOB: 3 oydan ko'p (11,8 mln ÷ 3,5 mln)",
-   "status": "ready",
-   "media_id": null,
-   "posted_at": null
+   "status": "posted",
+   "media_id": "18120083996590592",
+   "posted_at": "2026-12-21T08:54+05:00"
   }
  ],
  "errors": [
@@ -341,7 +341,8 @@
    "date": "2026-12-21",
    "step": "Instagram create_video_post (2026-12-21-uy-necha-yil)",
    "error": "Windsor: 'Instagram could not process the video (container status: ERROR)'. Fayl tekshirildi: h264 High 4.0, 1080x1920, 30 fps, aac 48 kHz, 49 s, 16 MB; havola 200 video/mp4, sha256 mos, to'liq dekodlanadi, formati joylangan gaz-import bilan bir xil. Sababi noma'lum",
-   "next": "Qoida bo'yicha qayta urinilmadi, storis ham joylanmadi (u videoga yo'naltiradi). Video va storislar tayyor: muallif ruxsat bersa qayta joylanadi. Kechki run faqat o'z postini ODDIY qiladi; undan oldin Windsor action history'da bu video chiqmaganini tekshir"
+   "next": "Video va storislar joylandi, qayta joylanmaydi. Kechki run ODDIY qiladi",
+   "resolved": "2026-12-21: muallif ruxsati bilan aynan shu fayl TRIAL qilib qayta joylandi va o'tdi. Birinchi xato sababi noma'lum"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
