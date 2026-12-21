@@ -53,7 +53,9 @@ BEATS = [
     (t_ame, t_siz, ['USA'], dict(name="AQSH", rows=[("Oylik (mediana)", "$5 339", WHITE), ("Qo'lga", "$4 471", ORANGE)], pill="bizdan ×15")),
 ]
 HOOK = dict(t1=t_xul, iso='USA', label="AQSH: oylik", big="×15", tag=("go'shtga aylantirsak: ×10", S('go\'shtga')))
-BARS = dict(t0=t_bu, t1=t_siz, rows=[("GO'SHT, kg / oy", 29, 300, "300 kg"), ("BENZIN, litr / oy", 291, 4647, "4 647 L")])
+BARS = dict(t0=t_bu, t1=t_siz, iso='USA', rows=[("GO'SHT, kg / oy", 29, 300, "300 kg"), ("BENZIN, litr / oy", 291, 4647, "4 647 L")])
+# bayroqlar: flags/<ISO>.png (pipeline/get_flag.py "Kazakhstan" flags/KAZ.png) — xaritada davlat ustida hilpiraydi, ustunlarda ikonka
+FLAGDIR = 'flags/'
 QUESTION = ("QAYSI DAVLATDA", "YASHASH YAXSHIROQ?")
 # kamera: (t, lon, lat, kenglik km)
 KEYS = [(0, -98, 39, 5200), (1.6, -98, 39, 5200), (2.6, 10, 35, 26000), (t_xul, 64, 41, 9000), (t_qoz, 67, 47, 4200), (t_ros - .3, 67, 47, 4200),
@@ -152,6 +154,7 @@ def card(d, c, a, pop):
             y += rh - 18; pf = FB(38); tw = d.textlength(c['pill'], font=pf)
             pill(d, x1 - 40 - tw / 2 - 22, y, c['pill'], int(a * clip(pop * 1.5)), pf, ORANGE, WHITE); y += 64 + 18
         else: y += rh
+im_ref = [None]
 def bars(d, t, b):
     a = int(255 * clip((t - b['t0']) / .3) * clip((b['t1'] - t) / .3))
     if a <= 0: return
@@ -160,13 +163,60 @@ def bars(d, t, b):
     y = y0 + 30; full = x1 - x0 - 300
     for i, (lab, uz, v, txt) in enumerate(b['rows']):
         u = ease((t - b['t0'] - .3 - .4 * i) / .9); vmax = max(uz, v)  # har qator o'z masshtabida
-        d.text((x0 + 36, y), lab, font=FB(34), fill=WHITE + (a,))
-        d.rounded_rectangle([x0 + 36, y + 52, x0 + 36 + max(14, full * uz / vmax), y + 70], 9, fill=UZC + (a,))
-        d.text((x0 + 36 + max(14, full * uz / vmax) + 14, y + 44), f"O'zbekiston {uz}", font=FMd(28), fill=GREY + (a,))
-        w_ = full * v / vmax * u
-        if w_ > 4: d.rounded_rectangle([x0 + 36, y + 86, x0 + 36 + w_, y + 116], 15, fill=ORANGE + (a,))
-        if u > .05: d.text((x0 + 36 + w_ + 16, y + 76), txt, font=FB(40), fill=ORANGE + (int(a * clip(u * 2)),))
+        d.text((x0 + 36, y), lab, font=FB(34), fill=WHITE + (a,)); bx = x0 + 106; full_ = full - 70
+        flag_icon(im_ref[0], 'UZB', x0 + 36, y + 46, 52, a); flag_icon(im_ref[0], b.get('iso', ''), x0 + 36, y + 86, 52, a)
+        d.rounded_rectangle([bx, y + 52, bx + max(14, full_ * uz / vmax), y + 70], 9, fill=UZC + (a,))
+        d.text((bx + max(14, full_ * uz / vmax) + 14, y + 44), f"O'zbekiston {uz}", font=FMd(28), fill=GREY + (a,))
+        w_ = full_ * v / vmax * u
+        if w_ > 4: d.rounded_rectangle([bx, y + 86, bx + w_, y + 116], 15, fill=ORANGE + (a,))
+        if u > .05: d.text((bx + w_ + 16, y + 76), txt, font=FB(40), fill=ORANGE + (int(a * clip(u * 2)),))
         y += 150
+
+_FLG = {}
+def flag_img(iso):
+    if iso not in _FLG:
+        pth = D + FLAGDIR + iso + '.png'; _FLG[iso] = cv2.imread(pth) if os.path.exists(pth) else None
+    return _FLG[iso]
+def flag_icon(im, iso, x, y, w=54, a=255):
+    f = flag_img(iso)
+    if f is None or a <= 0: return
+    h = int(w * f.shape[0] / f.shape[1]); f = cv2.resize(f, (w, h), interpolation=cv2.INTER_AREA)
+    pi = Image.fromarray(cv2.cvtColor(f, cv2.COLOR_BGR2RGB)).convert('RGBA'); pi.putalpha(a)
+    d = ImageDraw.Draw(im, 'RGBA'); d.rectangle([x - 2, y - 2, x + w + 1, y + h + 1], fill=(255, 255, 255, int(a * .9))); im.alpha_composite(pi, (int(x), int(y)))
+def flag_wave(im, iso, cx, by, t, w=120, a=255):
+    """xaritada davlat ustida hilpirayotgan kichik bayroq (dastasi bilan); (cx, by) — dasta pastki nuqtasi"""
+    f = flag_img(iso)
+    if f is None or a <= 0: return
+    h = int(w * f.shape[0] / f.shape[1]); f = cv2.resize(f, (w, h), interpolation=cv2.INTER_AREA)
+    yy, xx = np.mgrid[0:h + 16, 0:w].astype(np.float32); ph = xx / w * 2 * math.pi - t * 5
+    dy = (5 * np.sin(ph) * (xx / w)).astype(np.float32)
+    out = cv2.remap(f, xx, yy - 8 - dy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT); al = cv2.remap(np.full((h, w), a, np.uint8), xx, yy - 8 - dy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+    out = np.clip(out * (1 + .2 * np.cos(ph) * (xx / w))[..., None], 0, 255).astype(np.uint8)
+    pole_h = h + 60; d = ImageDraw.Draw(im, 'RGBA'); d.line([(cx, by), (cx, by - pole_h)], fill=(235, 235, 235, a), width=4)
+    d.ellipse([cx - 6, by - 6, cx + 6, by + 6], fill=(255, 255, 255, a))
+    rgba = Image.fromarray(np.dstack([cv2.cvtColor(out, cv2.COLOR_BGR2RGB), al])); im.alpha_composite(rgba, (int(cx + 2), int(by - pole_h - 8)))
+CENT = {}
+def centroid(iso):
+    if iso not in CENT:
+        R = max(CTRY[iso]['lods'][0], key=len) if iso in CTRY else None; CENT[iso] = None if R is None else R.mean(0)
+    return CENT[iso]
+FLAGPOS = {'USA': (-98, 39), 'RUS': (95, 60), 'KAZ': (67, 48), 'UZB': (64, 41), 'KGZ': (74.5, 41.5), 'TJK': (71, 38.7), 'CHN': (103, 35)}
+def map_flags(im, t, v):
+    show = []
+    if t > 2.3: show.append(('UZB', ease((t - 2.3) / .4)))
+    hk = 1 - ease((t - HOOK['t1'] + .3) / .4)
+    if hk > 0 and t > .3: show.append((HOOK['iso'], hk * ease((t - .3) / .4)))
+    for t0, t1, isos, c in BEATS:
+        k = ease((t - t0 - .1) / .4) * (1 - ease((t - t1 + .1) / .35))
+        for iso in isos:
+            if k > 0: show.append((iso, k))
+    for iso, k in show:
+        if iso in FLAGPOS: x, y = merc(*FLAGPOS[iso]); P = to_px(np.array([[x, y]]), v)[0]
+        else:
+            c = centroid(iso)
+            if c is None: continue
+            P = to_px(c[None], v)[0]
+        if -100 < P[0] < W + 100 and 0 < P[1] < H: flag_wave(im, iso, P[0], P[1], t, 118, int(255 * k))
 
 NUMS = [(["o'n", "besh"], "15"), (["o'n", "to'rt"], "14"), (["ikki", "yarim"], "2,5"), (["to'rt", "ming", "to'rt", "yuz", "dollar"], "4 400 dollar"),
         (["uch", "yuz", "kilo"], "300 kilo"), (["o'n"], "10"), (["ikki"], "2"), (["olti"], "6")]
@@ -220,7 +270,8 @@ def frame(t):
         k = ease((t - t0) / .45) * (1 - ease((t - t1 + .1) / .35))
         if k > 0: img = glow_fill(img, isos, v, ORANGE, k)
     img = np.clip(img.astype(np.float32) * VIG, 0, 255).astype(np.uint8)
-    im = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(im, 'RGBA')
+    im = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)).convert('RGBA'); im_ref[0] = im
+    map_flags(im, t, v); d = ImageDraw.Draw(im, 'RGBA')
     if hk > 0:  # hook
         a = int(255 * hk); ctext(d, 270, HOOK['label'], FB(64), WHITE, a, 4)
         u = back((t - 1.6) / .5)
@@ -242,7 +293,7 @@ def frame(t):
         pill(d, W / 2, 760, "DUNYO BILAN SOLISHTIRAMIZ", a, FB(28), ORANGE, WHITE); ctext(d, 830, "@xu11as", FB(100), WHITE, a)
         ctext(d, 975, "SIZNINGCHA-CHI? IZOHDA YOZING", FB(36), GOLD, a); pill(d, W / 2, 1040, "+ OBUNA BO'LING", a, FB(28), RED, WHITE)
         cat(d, t, 540, 1330, a)
-    return cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2BGR)
+    return cv2.cvtColor(np.asarray(im.convert('RGB')), cv2.COLOR_RGB2BGR)
 
 if __name__ == '__main__':
     if sys.argv[1] == '--keys': print(DUR, [round(b[0], 2) for b in BEATS]); sys.exit()
