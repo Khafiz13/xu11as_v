@@ -315,6 +315,39 @@
    },
    "youtube": "ertalab yuklanmaydi (qoida)",
    "media_id_windsor": "18021991982970990"
+  },
+  {
+   "slug": "2026-12-22-migrant-puli",
+   "slot": "pm",
+   "topic": "Xorijda ishlayotgan 1 kishining oylik pul o'tkazmasi: Farg'ona 1 850 $, Xorazm/Surxondaryo <700, Jizzax/Navoiy 600, Sirdaryo 500, Toshkent vil./Qoraqalpog'iston ~400; Farg'ona 154 ming migrant, 35 ming Rossiya neft-gazda; 10 yilda migrantlar 2x kam, pul 4x ko'p",
+   "topic_type": "Viloyat va hayot",
+   "version": "ho_main",
+   "status": "posted",
+   "media_id": "18021331478963778",
+   "posted_at": "2026-12-22T19:58+05:00",
+   "reel_type": "trial",
+   "trial": "SS_PERFORMANCE",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-22-migrant-puli/video.mp4",
+   "duration_s": 53.4,
+   "variants": [
+    "A (tanlandi, 5/5): migrant puli viloyatlar bo'yicha — Farg'ona 1 850 $ vs Qoraqalpog'iston 400 $",
+    "B (4/5, rad): Rog'un GES va Amudaryo — ta'sir bo'yicha manbalar zid",
+    "C (3/5, rad): ajrimlar viloyatlar bo'yicha — yangi raqam topilmadi, mavzu avval qilingan"
+   ],
+   "choice_reason": "n=2 V8 kuni, lekin V8 ertalab joylangan (Qurmonjon) — kun ora 1 ta qoidasi bo'yicha kechqurun odatdagi mavzu; pul + ish uchun ketish + viloyat raqobati, farq 4,6 baravar, rasmiy manba (Prezident matbuot kotibi); ertalabki tarixdan boshqa tur. Kechki -> TRIAL",
+   "sources": [
+    "uz.kursiv.media 2026-11-02 (t.me/Press_Secretary_Uz/8174)",
+    "spot.uz/oz/2026/11/02/labor-migration",
+    "uza.uz 931995 (2026-11-03)"
+   ],
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "uGtZ9gdb866NiywzB5hx",
+    "credits": 445
+   },
+   "youtube": "posted",
+   "youtube_video_id": "ToTbj3JjycI"
   }
  ],
  "stories": [
@@ -408,6 +441,20 @@
    "status": "posted",
    "media_id": "18023047295992708",
    "posted_at": "2026-12-22T08:54+05:00"
+  },
+  {
+   "file": "stories/2026-12-22-pm-q.jpg",
+   "fact": "SAVOL: 10 yilda chet elda ishlaydiganlar qanday o'zgardi? (2x ko'p / 2x kam / o'zgarmadi)",
+   "status": "posted",
+   "media_id": "18114650272927005",
+   "posted_at": "2026-12-22T19:59+05:00"
+  },
+  {
+   "file": "stories/2026-12-22-pm-a.jpg",
+   "fact": "JAVOB: 2 baravar kam, pul 4 baravar ko'p (Prezident matbuot xizmati 2.11.2026)",
+   "status": "posted",
+   "media_id": "18517891378103333",
+   "posted_at": "2026-12-22T19:59+05:00"
   }
  ],
  "errors": [
@@ -456,6 +503,13 @@
    "error": "creative_generate_speech natijasida media.words yo'q edi",
    "next": "creative_transcribe_audio (connect_from speech node, eleven_scribe_v1, 0 kredit) -> words_download_url -> words2wt.py; so'zlar skript bilan to'liq mos chiqdi",
    "resolved": "2026-12-22: shu usul bilan ishladi"
+  },
+  {
+   "date": "2026-12-22",
+   "step": "V8 navbati talqini",
+   "error": "n=2 (V8 kuni), PIPELINE V8 ni kechki slotga qo'ygan, lekin ertalabki run V8 (Qurmonjon) ni allaqachon joylagan edi",
+   "next": "Kun ora 1 ta qoidasi bo'yicha kechki run ikkinchi V8 qilmadi, odatdagi mavzu qildi. 24-dekdan V8 faqat kechqurun",
+   "resolved": "2026-12-22: kechki run odatdagi mavzu (migrant-puli) bilan TRIAL joyladi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
