@@ -313,7 +313,8 @@
     "image_flow": "YhyqGAABADXsTGHG02Vl",
     "word_timing": "creative_transcribe_audio (speech natijasida media.words yo'q edi)"
    },
-   "youtube": "ertalab yuklanmaydi (qoida)"
+   "youtube": "ertalab yuklanmaydi (qoida)",
+   "media_id_windsor": "18021991982970990"
   }
  ],
  "stories": [
@@ -1551,6 +1552,158 @@
     "Gaz (oddiy) 2 kunda 556,8 ming ko'rish, 16,7 ming ulashish (3,0%), 1 650 izoh — hali o'syapti; 'uydagi energiya + biz vs qo'shnilar' eng kuchli tur",
     "Svet puli (kechagi oddiy) 13 soatda atigi 991 ko'rish — gaz formulasi takrorlanganda avtomatik ishlamadi; Temur (V8) 2,0 ming, skip 39,8% — eng yuqori skip",
     "Uy-necha-yil (18655321648052813), osh narxi, migratsiya Windsor javobida yo'q; Temur izohida keyingi davlat so'rovi: Qirg'iziston (1 ta)"
+   ]
+  },
+  {
+   "taken_at": "2026-12-22T19:55+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "media_id": "17920863870555874",
+     "views": 108211,
+     "reach": 83874,
+     "saved": 107,
+     "shares": 304,
+     "comments": 234,
+     "likes": 1981,
+     "avg_watch_s": 29.6,
+     "skip_rate_pct": 23.4,
+     "shares_per_views_pct": 0.28
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "media_id": "17976463899075591",
+     "views": 10179,
+     "reach": 8847,
+     "saved": 25,
+     "shares": 73,
+     "comments": 2,
+     "likes": 212,
+     "avg_watch_s": 28.8,
+     "skip_rate_pct": 25.9,
+     "shares_per_views_pct": 0.72
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "media_id": "17962438440279146",
+     "views": 35494,
+     "reach": 30375,
+     "saved": 43,
+     "shares": 157,
+     "comments": 18,
+     "likes": 569,
+     "avg_watch_s": 26.3,
+     "skip_rate_pct": 24.8,
+     "shares_per_views_pct": 0.44
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "media_id": "18422452444080614",
+     "views": 21763,
+     "reach": 18150,
+     "saved": 21,
+     "shares": 15,
+     "comments": 7,
+     "likes": 345,
+     "avg_watch_s": 27.2,
+     "skip_rate_pct": 19.9,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Mediana oylik",
+     "media_id": "18136574059753889",
+     "views": 5557,
+     "reach": 4235,
+     "saved": 4,
+     "shares": 51,
+     "comments": 4,
+     "likes": 66,
+     "avg_watch_s": 21.0,
+     "skip_rate_pct": 24.8,
+     "shares_per_views_pct": 0.92
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "V8 Amir Temur (trial)",
+     "media_id": "18119783972119409",
+     "views": 2002,
+     "reach": 1770,
+     "saved": 4,
+     "shares": 2,
+     "comments": 3,
+     "likes": 38,
+     "avg_watch_s": 21.5,
+     "skip_rate_pct": 39.8,
+     "shares_per_views_pct": 0.1
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Gaz import/eksport (oddiy)",
+     "media_id": "18105517304416210",
+     "views": 575984,
+     "reach": 432087,
+     "saved": 870,
+     "shares": 17198,
+     "comments": 1687,
+     "likes": 9048,
+     "avg_watch_s": 26.5,
+     "skip_rate_pct": 25.3,
+     "shares_per_views_pct": 2.99
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Benzin / oylik (trial)",
+     "media_id": "18123894592954600",
+     "views": 19374,
+     "reach": 16293,
+     "saved": 29,
+     "shares": 176,
+     "comments": 26,
+     "likes": 401,
+     "avg_watch_s": 18.2,
+     "skip_rate_pct": 28.6,
+     "shares_per_views_pct": 0.91
+    },
+    {
+     "date": "2026-12-21",
+     "topic": "Svet puli (oddiy)",
+     "media_id": "18662267866040604",
+     "views": 1388,
+     "reach": 990,
+     "saved": 3,
+     "shares": 16,
+     "comments": 1,
+     "likes": 31,
+     "avg_watch_s": 23.4,
+     "skip_rate_pct": 27.5,
+     "shares_per_views_pct": 1.15
+    },
+    {
+     "date": "2026-12-22",
+     "topic": "V8 Qurmonjon dodxoh (oddiy, ertalab)",
+     "media_id": "18021991982970990",
+     "views": 588,
+     "reach": 457,
+     "saved": 1,
+     "shares": 2,
+     "comments": 1,
+     "likes": 9,
+     "avg_watch_s": 20.8,
+     "skip_rate_pct": 43.3,
+     "shares_per_views_pct": 0.34
+    }
+   ],
+   "insights": [
+    "Gaz (oddiy) 576 ming ko'rish, 17,2 ming ulashish (3,0%) — o'sish sekinlashdi (ertalab 557 ming edi)",
+    "Qurmonjon (V8, ertalab oddiy) 15 soatda 588 ko'rish, skip 43,3% — V8 seriyasi eng zaif format (Temur ham 2,0 ming, skip 39,8%)",
+    "Svet puli 1,4 ming — 'Dunyo bilan solishtirish' ketma-ket 2-marta ishlamadi; viloyat/pul + 'biz vs ular' qaytarildi",
+    "Windsor javobida uy-necha-yil (18655321648052813) yo'q"
    ]
   }
  ]
