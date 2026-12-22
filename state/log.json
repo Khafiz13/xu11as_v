@@ -165,13 +165,13 @@
    "reel_type": "regular",
    "trial": null,
    "stats": {
-    "taken_at": "2026-12-21T19:50+05:00",
-    "views": 451420,
-    "shares": 13300,
-    "comments": 1325,
-    "likes": 6966,
-    "saved": 685,
-    "skip_rate_pct": 24.1
+    "taken_at": "2026-12-22T08:50+05:00",
+    "views": 556838,
+    "shares": 16696,
+    "comments": 1650,
+    "likes": 8867,
+    "saved": 854,
+    "skip_rate_pct": 25.2
    },
    "variants": [
     "A (tanlandi, 5/5): gaz sotardik, endi sotib olyapmiz",
@@ -257,7 +257,15 @@
    "posted_at": "2026-12-21T19:55+05:00",
    "reel_type": "regular",
    "trial": null,
-   "stats": null,
+   "stats": {
+    "taken_at": "2026-12-22T08:50+05:00",
+    "views": 991,
+    "shares": 15,
+    "comments": 1,
+    "likes": 24,
+    "saved": 3,
+    "skip_rate_pct": 29.0
+   },
    "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-21-svet-puli/video.mp4",
    "variants": [
     "A (tanlandi, 5/5): svet puli — biz vs qirg'izlar va qo'shnilar",
@@ -278,6 +286,34 @@
    ],
    "youtube": "posted",
    "youtube_video_id": "-88rb_smqv8"
+  },
+  {
+   "slug": "2026-12-22-v8-qurmonjon",
+   "slot": "am",
+   "topic": "V8 Afsona 2-qism: Qurmonjon dodxoh (Qirg'iziston) — 18 yoshida to'ydan qochgan, 1862 dodxoh, 1876 urushmay xalqni saqlagan, 1895 o'g'li Qamchibek osilgan, 1907 vafot (95 yosh), 50 somlik pulda; MIF: 'Qirg'iz malikasi' — faqat Alayni boshqargan",
+   "topic_type": "Tarixiy shaxs (V8 seriya)",
+   "version": "V8",
+   "status": "posted",
+   "media_id": "18021991982970990",
+   "posted_at": "2026-12-22T08:54+05:00",
+   "reel_type": "regular",
+   "trial": null,
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-22-v8-qurmonjon/video.mp4",
+   "duration_s": 65.8,
+   "choice_reason": "n=2 -> V8 kuni, ertalabki slot. Davlat: Temur posti izohida 'Kyrgyzstan 🇰🇬' (yagona davlat so'rovi). Qahramon 1907-yilda vafot etgan (>100 yil)",
+   "sources": [
+    "en.wikipedia.org/wiki/Kurmanjan_Datka",
+    "rferl.org qishloq-ovozi-who-was-kurmanjan-datka (2015)",
+    "aramcoworld.com 2016 epic-nation (1895)",
+    "centralasien.org 40-women-of-kyrgyzstan",
+    "kyrgyzjer.com"
+   ],
+   "elevenlabs": {
+    "voice_flow": "sDdzdQf3vlGqUvQ9gT2S",
+    "image_flow": "YhyqGAABADXsTGHG02Vl",
+    "word_timing": "creative_transcribe_audio (speech natijasida media.words yo'q edi)"
+   },
+   "youtube": "ertalab yuklanmaydi (qoida)"
   }
  ],
  "stories": [
@@ -357,6 +393,20 @@
    "status": "posted",
    "media_id": "18177701524405457",
    "posted_at": "2026-12-21T19:55+05:00"
+  },
+  {
+   "file": "stories/2026-12-22-am-q.jpg",
+   "fact": "SAVOL: Qurmonjon dodxoh surati qaysi qirg'iz pulida? (20/50/100 som)",
+   "status": "posted",
+   "media_id": "18158801290547394",
+   "posted_at": "2026-12-22T08:54+05:00"
+  },
+  {
+   "file": "stories/2026-12-22-am-a.jpg",
+   "fact": "JAVOB: 50 som (Wikipedia, RFE/RL)",
+   "status": "posted",
+   "media_id": "18023047295992708",
+   "posted_at": "2026-12-22T08:54+05:00"
   }
  ],
  "errors": [
@@ -398,6 +448,13 @@
    "error": "Windsor: 'Instagram could not process the video (container status: ERROR)'. Fayl tekshirildi: h264 High 4.0, 1080x1920, 30 fps, aac 48 kHz, 49 s, 16 MB; havola 200 video/mp4, sha256 mos, to'liq dekodlanadi, formati joylangan gaz-import bilan bir xil. Sababi noma'lum",
    "next": "Video va storislar joylandi, qayta joylanmaydi. Kechki run ODDIY qiladi",
    "resolved": "2026-12-21: muallif ruxsati bilan aynan shu fayl TRIAL qilib qayta joylandi va o'tdi. Birinchi xato sababi noma'lum"
+  },
+  {
+   "date": "2026-12-22",
+   "step": "ovoz vaqtlari (media.words)",
+   "error": "creative_generate_speech natijasida media.words yo'q edi",
+   "next": "creative_transcribe_audio (connect_from speech node, eleven_scribe_v1, 0 kredit) -> words_download_url -> words2wt.py; so'zlar skript bilan to'liq mos chiqdi",
+   "resolved": "2026-12-22: shu usul bilan ishladi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -1357,6 +1414,143 @@
    "insights": [
     "Gaz (oddiy) 1 kunda 451 ming ko'rish, 13,3 ming ulashish (2,95%), 1 325 izoh — profildagi eng kuchli: uydagi energiya + biz vs qo'shnilar",
     "Trial: Benzin 15,4 ming (V6), Uy 793 (11 soatda), Temur 2,0 ming"
+   ]
+  },
+  {
+   "taken_at": "2026-12-22T08:50+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "media_id": "17920863870555874",
+     "views": 104920,
+     "reach": 81733,
+     "saved": 103,
+     "shares": 301,
+     "comments": 229,
+     "likes": 1960,
+     "avg_watch_s": 29.6,
+     "skip_rate_pct": 23.4,
+     "shares_per_views_pct": 0.29
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "media_id": "17976463899075591",
+     "views": 10116,
+     "reach": 8817,
+     "saved": 24,
+     "shares": 73,
+     "comments": 2,
+     "likes": 211,
+     "avg_watch_s": 28.9,
+     "skip_rate_pct": 25.9,
+     "shares_per_views_pct": 0.72
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "media_id": "17962438440279146",
+     "views": 35330,
+     "reach": 30271,
+     "saved": 43,
+     "shares": 156,
+     "comments": 18,
+     "likes": 566,
+     "avg_watch_s": 26.3,
+     "skip_rate_pct": 24.8,
+     "shares_per_views_pct": 0.44
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "media_id": "18422452444080614",
+     "views": 21332,
+     "reach": 17783,
+     "saved": 20,
+     "shares": 15,
+     "comments": 7,
+     "likes": 340,
+     "avg_watch_s": 27.2,
+     "skip_rate_pct": 19.8,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Mediana oylik",
+     "media_id": "18136574059753889",
+     "views": 4929,
+     "reach": 3808,
+     "saved": 3,
+     "shares": 24,
+     "comments": 3,
+     "likes": 57,
+     "avg_watch_s": 20.4,
+     "skip_rate_pct": 24.5,
+     "shares_per_views_pct": 0.49
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Benzin / oylik (trial)",
+     "media_id": "18123894592954600",
+     "views": 18607,
+     "reach": 15780,
+     "saved": 27,
+     "shares": 159,
+     "comments": 26,
+     "likes": 387,
+     "avg_watch_s": 18.2,
+     "skip_rate_pct": 28.7,
+     "shares_per_views_pct": 0.85
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Gaz import/eksport (oddiy)",
+     "media_id": "18105517304416210",
+     "views": 556838,
+     "reach": 423080,
+     "saved": 854,
+     "shares": 16696,
+     "comments": 1650,
+     "likes": 8867,
+     "avg_watch_s": 26.5,
+     "skip_rate_pct": 25.2,
+     "shares_per_views_pct": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "V8 Amir Temur (trial)",
+     "media_id": "18119783972119409",
+     "views": 1996,
+     "reach": 1763,
+     "saved": 4,
+     "shares": 2,
+     "comments": 3,
+     "likes": 37,
+     "avg_watch_s": 21.5,
+     "skip_rate_pct": 39.8,
+     "shares_per_views_pct": 0.1
+    },
+    {
+     "date": "2026-12-21",
+     "topic": "Svet puli (oddiy)",
+     "media_id": "18662267866040604",
+     "views": 991,
+     "reach": 709,
+     "saved": 3,
+     "shares": 15,
+     "comments": 1,
+     "likes": 24,
+     "avg_watch_s": 23.1,
+     "skip_rate_pct": 29.0,
+     "shares_per_views_pct": 1.51
+    }
+   ],
+   "insights": [
+    "Gaz (oddiy) 2 kunda 556,8 ming ko'rish, 16,7 ming ulashish (3,0%), 1 650 izoh — hali o'syapti; 'uydagi energiya + biz vs qo'shnilar' eng kuchli tur",
+    "Svet puli (kechagi oddiy) 13 soatda atigi 991 ko'rish — gaz formulasi takrorlanganda avtomatik ishlamadi; Temur (V8) 2,0 ming, skip 39,8% — eng yuqori skip",
+    "Uy-necha-yil (18655321648052813), osh narxi, migratsiya Windsor javobida yo'q; Temur izohida keyingi davlat so'rovi: Qirg'iziston (1 ta)"
    ]
   }
  ]
