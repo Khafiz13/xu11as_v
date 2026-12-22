@@ -23,7 +23,7 @@ Geopolitika haftasiga 1–2 marta.
 - Rasm topilmasa yoki ruxsati aniq bo'lmasa — rasmsiz qilinadi (o'ylab topilgan/AI rasm "haqiqiy" deb ko'rsatilmaydi).
 
 ## V8 "Afsona" navbati (muallif, 20-dek): KUN ORA 1 ta, kunlik 2 post ICHIDA
-- n = (bugungi sana − 2026-12-20) kunlarda. n juft bo'lsa — bugun V8 kuni: (n/2) toq → ERTALABKI slot, (n/2) juft → KECHKI slot (22-dek ertalab, 24-dek kechqurun, 26-dek ertalab...).
+- n = (bugungi sana − 2026-12-20) kunlarda. n juft bo'lsa — bugun V8 kuni, V8 HAR DOIM KECHKI slotda va HAR DOIM TRIAL (muallif, 22-dek). Ertalabki run V8 qilmaydi (24-dek, 26-dek, 28-dek... kechqurun).
   V8 slotida boshqa mavzu qilinmaydi; ikkinchi slot odatdagi mavzular (MAVZU TANLASH qoidasi bilan). n toq kunlari V8 yo'q.
 - Seriya: "HAR XALQ TARIXIDAGI ENG ZO'R ODAM", har qism boshqa davlat. Davlat tanlash: avval oxirgi V8 postlar izohlarida eng ko'p so'ralgan davlat (Windsor comments),
   bo'lmasa O'zbekiston auditoriyasiga qiziq davlat. Qahramon — kamida 100 yil oldin vafot etgan tarixiy shaxs (hozirgi siyosatchi/rahbar YO'Q). Raqamli qism nomi: "N-qism: <Davlat>".
