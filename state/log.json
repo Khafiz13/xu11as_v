@@ -102,13 +102,13 @@
    "youtube": "posted",
    "youtube_video_id": "pqmyT5sr1bE",
    "stats": {
-    "taken_at": "2026-12-21T19:50+05:00",
-    "views": 4442,
-    "shares": 22,
-    "comments": 3,
-    "likes": 52,
-    "saved": 3,
-    "skip_rate_pct": 24.3
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 6380,
+    "shares": 70,
+    "comments": 4,
+    "likes": 83,
+    "saved": 7,
+    "skip_rate_pct": 24.0
    }
   },
   {
@@ -123,13 +123,13 @@
    "reel_type": "trial",
    "trial": "SS_PERFORMANCE",
    "stats": {
-    "taken_at": "2026-12-21T19:50+05:00",
-    "views": 15382,
-    "shares": 131,
-    "comments": 22,
-    "likes": 314,
-    "saved": 18,
-    "skip_rate_pct": 28.5
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 19729,
+    "shares": 176,
+    "comments": 28,
+    "likes": 407,
+    "saved": 30,
+    "skip_rate_pct": 28.7
    },
    "variants": [
     "A (tanlandi, 5/5): bir oylikka necha litr benzin — biz vs qo'shnilar",
@@ -165,13 +165,13 @@
    "reel_type": "regular",
    "trial": null,
    "stats": {
-    "taken_at": "2026-12-22T08:50+05:00",
-    "views": 556838,
-    "shares": 16696,
-    "comments": 1650,
-    "likes": 8867,
-    "saved": 854,
-    "skip_rate_pct": 25.2
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 594042,
+    "shares": 17801,
+    "comments": 1710,
+    "likes": 9245,
+    "saved": 887,
+    "skip_rate_pct": 25.4
    },
    "variants": [
     "A (tanlandi, 5/5): gaz sotardik, endi sotib olyapmiz",
@@ -201,11 +201,11 @@
    "reel_type": "trial",
    "youtube": "yuklanmaydi (YouTube faqat kechki Reel; muallif xohlasa qo'lda)",
    "stats": {
-    "taken_at": "2026-12-21T19:50+05:00",
-    "views": 1989,
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 2006,
     "shares": 2,
     "comments": 3,
-    "likes": 37,
+    "likes": 38,
     "saved": 4,
     "skip_rate_pct": 39.9
    }
@@ -258,13 +258,13 @@
    "reel_type": "regular",
    "trial": null,
    "stats": {
-    "taken_at": "2026-12-22T08:50+05:00",
-    "views": 991,
-    "shares": 15,
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 1550,
+    "shares": 17,
     "comments": 1,
-    "likes": 24,
+    "likes": 37,
     "saved": 3,
-    "skip_rate_pct": 29.0
+    "skip_rate_pct": 28.1
    },
    "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-21-svet-puli/video.mp4",
    "variants": [
@@ -314,7 +314,16 @@
     "word_timing": "creative_transcribe_audio (speech natijasida media.words yo'q edi)"
    },
    "youtube": "ertalab yuklanmaydi (qoida)",
-   "media_id_windsor": "18021991982970990"
+   "media_id_windsor": "18021991982970990",
+   "stats": {
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 723,
+    "shares": 3,
+    "comments": 1,
+    "likes": 12,
+    "saved": 1,
+    "skip_rate_pct": 43.1
+   }
   },
   {
    "slug": "2026-12-22-migrant-puli",
@@ -347,7 +356,16 @@
     "credits": 445
    },
    "youtube": "posted",
-   "youtube_video_id": "ToTbj3JjycI"
+   "youtube_video_id": "ToTbj3JjycI",
+   "stats": {
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 776,
+    "shares": 2,
+    "comments": 0,
+    "likes": 10,
+    "saved": 2,
+    "skip_rate_pct": 34.2
+   }
   },
   {
    "slug": "2026-12-23-davlat-qarzi",
@@ -379,7 +397,16 @@
     "flow_id": "PO5qv2EUCsjHKhlfBbTK",
     "credits": 425
    },
-   "youtube": "skipped (ertalab — Windsor limiti, faqat kechki run)"
+   "youtube": "skipped (ertalab — Windsor limiti, faqat kechki run)",
+   "stats": {
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 1301,
+    "shares": 32,
+    "comments": 17,
+    "likes": 19,
+    "saved": 3,
+    "skip_rate_pct": 31.1
+   }
   },
   {
    "slug": "2026-12-23-soz-jangi",
@@ -401,7 +428,55 @@
     "flow_id": "shUl4RuoWu3XSJro17Tb",
     "credits": 500
    },
-   "youtube": "skipped (qo'shimcha post)"
+   "youtube": "skipped (qo'shimcha post)",
+   "stats": {
+    "taken_at": "2026-12-23T20:10+05:00",
+    "views": 1866,
+    "shares": 0,
+    "comments": 0,
+    "likes": 26,
+    "saved": 3,
+    "skip_rate_pct": 32.4
+   }
+  },
+  {
+   "slug": "2026-12-23-eng-kam-oylik",
+   "slot": "pm",
+   "date": "2026-12-23",
+   "topic": "Eng kam oylik so'mda: Qirg'iziston 450 ming, O'zbekiston 1 360 000, Tojikiston 1,7 mln (1 000->1 300 somoniy), Qozog'iston 2,2 mln (2027: 110 ming tenge), Rossiya 4 mln (27 093 rubl); Qirg'iziston 2027 loyihasi 9 800 som",
+   "topic_type": "Dunyo bilan solishtirish",
+   "version": "V6 Dunyo",
+   "status": "posted",
+   "media_id": "17962901421329062",
+   "posted_at": "2026-12-23T20:12+05:00",
+   "reel_type": "trial",
+   "trial": "SS_PERFORMANCE",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-23-eng-kam-oylik/video.mp4",
+   "duration_s": 47.93,
+   "variants": [
+    "A (tanlandi, 5/5): eng kam oylik — biz vs qo'shnilar (Tojikiston bizdan ko'p, Rossiya ~3x)",
+    "B (3/5, rad): nikohlar viloyatlar bo'yicha — farq aholi soniga bog'liq, 2026 hududiy raqam topilmadi",
+    "C (3/5, rad): ishsizlik viloyatlar bo'yicha — faqat foizda, farq kichik"
+   ],
+   "choice_reason": "n=3 (V8 emas). Ertalab va qo'shimcha post Geopolitika -> boshqa tur; benzin (V6, 19,7k) kabi pul + qo'shnilar formati; 'tojiklar bizdan ko'p' hayrat/g'azab, Rossiya 2,9x, Qirg'iziston 3x",
+   "sources": [
+    "uz.kursiv.media 2026-06-23 (1 360 000, 1.09.2026)",
+    "spot.uz 2025-07-25 (1 271 000)",
+    "asiaplus.news 2025-12-16 va 2026-01-15 (1 300 somoniy)",
+    "economist.kg 2026-10-13 va 2026-10-22 (3 280 som; 2027 loyiha 9 800)",
+    "informburo.kz 2026-11-18 (85 000 -> 110 000 tenge 1.01.2027)",
+    "429-FZ / buh.ru (27 093 rubl)",
+    "cbu.uz kurs 23.12.2026"
+   ],
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "9GKsp5dgk8hmiW5DVJku",
+    "credits": 402,
+    "word_timing": "media.words (speech natijasida bor edi)"
+   },
+   "youtube": "posted",
+   "youtube_video_id": "yFzb2IiCfkY"
   }
  ],
  "stories": [
@@ -523,6 +598,20 @@
    "status": "posted",
    "media_id": "17883722253633014",
    "posted_at": "2026-12-23T08:59+05:00"
+  },
+  {
+   "file": "stories/2026-12-23-pm-q.jpg",
+   "fact": "SAVOL: Qaysi qo'shnida eng kam oylik biznikidan ko'p? (Qirg'iziston / Tojikiston / Hech qaysisida)",
+   "status": "posted",
+   "media_id": "18209351125328813",
+   "posted_at": "2026-12-23T20:13+05:00"
+  },
+  {
+   "file": "stories/2026-12-23-pm-a.jpg",
+   "fact": "JAVOB: Tojikiston — 1 300 somoniy = 1,7 mln so'm (bizda 1,36 mln); asiaplus, kursiv, MB kursi 23.12.2026",
+   "status": "posted",
+   "media_id": "18117928991631788",
+   "posted_at": "2026-12-23T20:13+05:00"
   }
  ],
  "errors": [
@@ -578,6 +667,13 @@
    "error": "n=2 (V8 kuni), PIPELINE V8 ni kechki slotga qo'ygan, lekin ertalabki run V8 (Qurmonjon) ni allaqachon joylagan edi",
    "next": "Kun ora 1 ta qoidasi bo'yicha kechki run ikkinchi V8 qilmadi, odatdagi mavzu qildi. 24-dekdan V8 faqat kechqurun",
    "resolved": "2026-12-22: kechki run odatdagi mavzu (migrant-puli) bilan TRIAL joyladi"
+  },
+  {
+   "date": "2026-12-23",
+   "step": "muhit (render)",
+   "error": "pyshp (shapefile) moduli o'rnatilmagan edi — film.py ishga tushmadi",
+   "next": "render oldidan: pip install --break-system-packages pyshp",
+   "resolved": "2026-12-23: o'rnatildi, davom etildi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -1992,6 +2088,156 @@
     "Migrant puli (trial) 18 soatda atigi 770 ko'rish, skip 34% — 21–22-dekabr postlari 1–2 ming atrofida qolmoqda; V8 skip 40–43% bilan eng zaif",
     "Uy-necha-yil (18655321648052813) Windsor javobida yana yo'q"
    ]
+  },
+  {
+   "taken_at": "2026-12-23T20:10+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "media_id": "17920863870555874",
+     "slug": "amudaryo-qoshtepa",
+     "views": 113723,
+     "shares": 308,
+     "comments": 241,
+     "likes": 2009,
+     "saved": 108,
+     "skip_rate_pct": 23.4,
+     "share_per_1000_views": 2.7
+    },
+    {
+     "media_id": "17976463899075591",
+     "slug": "shohimardon",
+     "views": 10234,
+     "shares": 74,
+     "comments": 2,
+     "likes": 213,
+     "saved": 25,
+     "skip_rate_pct": 25.9,
+     "share_per_1000_views": 7.2
+    },
+    {
+     "media_id": "17962438440279146",
+     "slug": "uchquduq-uran",
+     "views": 35721,
+     "shares": 157,
+     "comments": 18,
+     "likes": 571,
+     "saved": 43,
+     "skip_rate_pct": 24.8,
+     "share_per_1000_views": 4.4
+    },
+    {
+     "media_id": "18422452444080614",
+     "slug": "vaxon",
+     "views": 22257,
+     "shares": 15,
+     "comments": 7,
+     "likes": 347,
+     "saved": 21,
+     "skip_rate_pct": 19.9,
+     "share_per_1000_views": 0.7
+    },
+    {
+     "media_id": "18136574059753889",
+     "slug": "2026-12-19-mediana-oylik",
+     "views": 6380,
+     "shares": 70,
+     "comments": 4,
+     "likes": 83,
+     "saved": 7,
+     "skip_rate_pct": 24.0,
+     "share_per_1000_views": 11.0
+    },
+    {
+     "media_id": "18119783972119409",
+     "slug": "2026-12-20-v8-temur",
+     "views": 2006,
+     "shares": 2,
+     "comments": 3,
+     "likes": 38,
+     "saved": 4,
+     "skip_rate_pct": 39.9,
+     "share_per_1000_views": 1.0
+    },
+    {
+     "media_id": "18105517304416210",
+     "slug": "2026-12-20-gaz-import",
+     "views": 594042,
+     "shares": 17801,
+     "comments": 1710,
+     "likes": 9245,
+     "saved": 887,
+     "skip_rate_pct": 25.4,
+     "share_per_1000_views": 30.0
+    },
+    {
+     "media_id": "18123894592954600",
+     "slug": "2026-12-20-benzin-oylik",
+     "views": 19729,
+     "shares": 176,
+     "comments": 28,
+     "likes": 407,
+     "saved": 30,
+     "skip_rate_pct": 28.7,
+     "share_per_1000_views": 8.9
+    },
+    {
+     "media_id": "18662267866040604",
+     "slug": "2026-12-21-svet-puli",
+     "views": 1550,
+     "shares": 17,
+     "comments": 1,
+     "likes": 37,
+     "saved": 3,
+     "skip_rate_pct": 28.1,
+     "share_per_1000_views": 11.0
+    },
+    {
+     "media_id": "18021331478963778",
+     "slug": "2026-12-22-migrant-puli",
+     "views": 776,
+     "shares": 2,
+     "comments": 0,
+     "likes": 10,
+     "saved": 2,
+     "skip_rate_pct": 34.2,
+     "share_per_1000_views": 2.6
+    },
+    {
+     "media_id": "18021991982970990",
+     "slug": "2026-12-22-v8-qurmonjon",
+     "views": 723,
+     "shares": 3,
+     "comments": 1,
+     "likes": 12,
+     "saved": 1,
+     "skip_rate_pct": 43.1,
+     "share_per_1000_views": 4.1
+    },
+    {
+     "media_id": "17892572226485477",
+     "slug": "2026-12-23-soz-jangi",
+     "views": 1866,
+     "shares": 0,
+     "comments": 0,
+     "likes": 26,
+     "saved": 3,
+     "skip_rate_pct": 32.4,
+     "share_per_1000_views": 0.0
+    },
+    {
+     "media_id": "18132167576316847",
+     "slug": "2026-12-23-davlat-qarzi",
+     "views": 1301,
+     "shares": 32,
+     "comments": 17,
+     "likes": 19,
+     "saved": 3,
+     "skip_rate_pct": 31.1,
+     "share_per_1000_views": 24.6
+    }
+   ],
+   "insights": "gaz-import 594k (17,8k ulashish, 3%) hali ham yagona virus; oxirgi 3 kun Reel'lari 0,7–2k ko'rish. Ulashish nisbati eng yuqori: gaz 3%, davlat-qarzi 2,5% (1,3k ko'rishda), mediana-oylik 1,1%. V8 (Temur, Qurmonjon) skip 40–43% — eng yomon. Pul+qo'shnilar (benzin 19,7k) ishlashda davom etyapti."
   }
  ]
 }
