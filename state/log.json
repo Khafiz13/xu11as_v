@@ -380,6 +380,28 @@
     "credits": 425
    },
    "youtube": "skipped (ertalab — Windsor limiti, faqat kechki run)"
+  },
+  {
+   "slug": "2026-12-23-soz-jangi",
+   "slot": "extra",
+   "date": "2026-12-23",
+   "topic": "Lukashenko vs Pashinyan so'z jangi, 5 raund 2024-2026; ODKB, O'zbekiston 2012 da chiqqan",
+   "topic_type": "Geopolitika",
+   "version": "V6 Dunyo (raund formati, portretlar muallif yuborgan)",
+   "status": "posted",
+   "media_id": "17892572226485477",
+   "posted_at": "2026-12-23T17:55+05:00",
+   "reel_type": "trial",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-23-soz-jangi/video.mp4",
+   "duration_s": 60.95,
+   "note": "Muallif qo'lda tasdiqlagan qo'shimcha post; kechki rejadagi trial alohida, odatdagidek chiqadi. YouTube: yo'q (kechki reel uchun limit)",
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "shUl4RuoWu3XSJro17Tb",
+    "credits": 500
+   },
+   "youtube": "skipped (qo'shimcha post)"
   }
  ],
  "stories": [
