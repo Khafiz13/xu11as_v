@@ -22,9 +22,10 @@ Geopolitika haftasiga 1–2 marta.
 - Taniqli shaxslar (rahbarlar, siyosatchilar) fotosi QO'YILMAYDI; joy, bino, xarita, hujjat, arxiv suratlari mumkin.
 - Rasm topilmasa yoki ruxsati aniq bo'lmasa — rasmsiz qilinadi (o'ylab topilgan/AI rasm "haqiqiy" deb ko'rsatilmaydi).
 
-## V8 "Afsona" navbati (muallif, 20-dek): KUN ORA 1 ta, kunlik 2 post ICHIDA
-- n = (bugungi sana − 2026-12-20) kunlarda. n juft bo'lsa — bugun V8 kuni, V8 HAR DOIM KECHKI slotda va HAR DOIM TRIAL (muallif, 22-dek). Ertalabki run V8 qilmaydi (24-dek, 26-dek, 28-dek... kechqurun).
-  V8 slotida boshqa mavzu qilinmaydi; ikkinchi slot odatdagi mavzular (MAVZU TANLASH qoidasi bilan). n toq kunlari V8 yo'q.
+## V8 "Afsona" navbati (muallif, 23-dek yangilandi): HAFTASIGA 1 ta, faqat SHANBA kechqurun
+- Sabab: Temur 2 010, Qurmonjon 733 ko'rish, skip rate 40–43% (boshqalardan yomon). Shuning uchun kun ora EMAS, haftasiga 1 ta.
+- V8 faqat SHANBA kuni, KECHKI slotda va HAR DOIM TRIAL (26-dek, 2-yan, 9-yan...). Boshqa kunlarda va ertalabki runda V8 YO'Q.
+  Shanba ertalabki slot — odatdagi mavzu (MAVZU TANLASH qoidasi bilan).
 - Seriya: "HAR XALQ TARIXIDAGI ENG ZO'R ODAM", har qism boshqa davlat. Davlat tanlash: avval oxirgi V8 postlar izohlarida eng ko'p so'ralgan davlat (Windsor comments),
   bo'lmasa O'zbekiston auditoriyasiga qiziq davlat. Qahramon — kamida 100 yil oldin vafot etgan tarixiy shaxs (hozirgi siyosatchi/rahbar YO'Q). Raqamli qism nomi: "N-qism: <Davlat>".
 - Talqin va tartib `templates/v8_cartoon.py` boshida (o'zgartirilmaydi). Faktlar tekshiriladi; afsonani "MIF/AFSONA" muhri bilan fosh qilish faqat ishonchli manba bilan.
@@ -46,6 +47,9 @@ Mavzular o'sha kelishilgan turlardan (pastdagi jadval), versiya mavzuga mos. Lek
 3. Hook'da aniq odamlar guruhi va zarba bormi? ("Nega sirdaryoliklarning yarmi…", "Nega afg'onlar suvimizni…")
 4. Farq kattami? (eng yuqori va eng past kamida 2 baravar; 18% kabi kichik farq — RAD)
 5. Do'stiga "qara!" deb yuboradimi? (g'azab, hayrat, faxr yoki "bizniki yaxshiroq" hissi)
+6. **Chet el mavzusi bo'lsa — doim O'zbekistonga bog'la (muallif, 23-dek).** Chet davlat/siyosat/dunyo solishtiruvi o'zi yetmaydi: hook va asosiy raqam
+   tomoshabinning cho'ntagi yoki hayotiga tegsin ("bizga nima bo'ladi?"). Dalil: gaz (Xitoy→bizning gaz bosimi) 597k va 17,8k ulashish;
+   So'z jangi (faqat chet siyosat) 31 s tomosha, lekin 10 ulashish; svet 1,6k, eng kam oylik 0,7k. 1-savolga "ha" faqat O'zbekistonga to'g'ridan-to'g'ri ta'sir bo'lsa.
 Namuna sifatida uchgan videolar: Kuyov yoshi 198k (7% ulashish), Qashqadaryodan ketish 133k, Kelin 102k, Qo'shtepa 85k, Uy narxi 81k, Oylik 55k, Ajrim 53k.
 RAD etilgan namunalar: osh narxi (farq 18%), tug'ilish (faqat Toshkent), chet eldan ko'chib kelganlar (begona, kichik sonlar), kredit, uy qurilishi, Orol.
 
