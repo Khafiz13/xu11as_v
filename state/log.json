@@ -348,6 +348,38 @@
    },
    "youtube": "posted",
    "youtube_video_id": "ToTbj3JjycI"
+  },
+  {
+   "slug": "2026-12-23-davlat-qarzi",
+   "slot": "am",
+   "date": "2026-12-23",
+   "topic": "Davlat qarzi: 1.01.2021 23,3 -> 1.10.2026 48,9 mlrd $ (2x+); 1 odamga 1 200 $+, 5 kishilik oilaga 6 000 $+; Jahon banki 9, OTB 8, Xitoy 4, Yaponiya 3 mlrd $; tashqi qarzning yarmidan ko'pi (21 mlrd) byudjetni qo'llab-quvvatlashga",
+   "topic_type": "Geopolitika",
+   "version": "V2 sun'iy yo'ldosh",
+   "status": "posted",
+   "media_id": "18132167576316847",
+   "posted_at": "2026-12-23T08:58+05:00",
+   "reel_type": "regular",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-23-davlat-qarzi/video.mp4",
+   "duration_s": 49.96,
+   "variants": [
+    "A (tanlandi, 4/5): davlat qarzi — har bir odamga 1 200 $+, 5 yilda 2x+",
+    "B (4/5, rad): Qambarota GES-1 va Sirdaryo — quyi oqimga ta'sir bo'yicha tekshirilgan raqam yo'q",
+    "C (4/5, rad): avariyalar Samarqand vs Sirdaryo — oxirgi post ham Viloyat va hayot (ketma-ket bir tur)"
+   ],
+   "choice_reason": "n=3 (V8 emas); eng uchgan gaz-import (V2 Geopolitika, 589k) formatiga mos 'oldin -> hozir' pul mavzusi, oxirgi geopolitika 20-dek; shaxsan tegadi (har oilaga 6 000 $), rasmiy manba",
+   "sources": [
+    "spot.uz/oz/2026/12/02/public-debt (Iqtisodiyot va moliya vazirligi, 1.10.2026)",
+    "kun.uz 2021-03-02 (Moliya vazirligi, 1.01.2021: 23,3 mlrd $)",
+    "afisha.uz 2026-10-19 (stat.uz aholi 39 535 225)"
+   ],
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "PO5qv2EUCsjHKhlfBbTK",
+    "credits": 425
+   },
+   "youtube": "skipped (ertalab — Windsor limiti, faqat kechki run)"
   }
  ],
  "stories": [
@@ -455,6 +487,20 @@
    "status": "posted",
    "media_id": "18517891378103333",
    "posted_at": "2026-12-22T19:59+05:00"
+  },
+  {
+   "file": "stories/2026-12-23-am-q.jpg",
+   "fact": "SAVOL: Qaysi davlat bizga eng ko'p qarz bergan? (Xitoy / Rossiya / Yaponiya)",
+   "status": "posted",
+   "media_id": "17960239593037048",
+   "posted_at": "2026-12-23T08:59+05:00"
+  },
+  {
+   "file": "stories/2026-12-23-am-a.jpg",
+   "fact": "JAVOB: Xitoy 4 mlrd $ (Yaponiya 3; jami 48,9) — Iqtisodiyot va moliya vazirligi 1.10.2026",
+   "status": "posted",
+   "media_id": "17883722253633014",
+   "posted_at": "2026-12-23T08:59+05:00"
   }
  ],
  "errors": [
@@ -1758,6 +1804,171 @@
     "Qurmonjon (V8, ertalab oddiy) 15 soatda 588 ko'rish, skip 43,3% — V8 seriyasi eng zaif format (Temur ham 2,0 ming, skip 39,8%)",
     "Svet puli 1,4 ming — 'Dunyo bilan solishtirish' ketma-ket 2-marta ishlamadi; viloyat/pul + 'biz vs ular' qaytarildi",
     "Windsor javobida uy-necha-yil (18655321648052813) yo'q"
+   ]
+  },
+  {
+   "taken_at": "2026-12-23T08:50+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-14",
+     "topic": "Qo'shtepa / Amudaryo",
+     "media_id": "17920863870555874",
+     "views": 111118,
+     "reach": 86074,
+     "saved": 108,
+     "shares": 307,
+     "comments": 239,
+     "likes": 1994,
+     "avg_watch_s": 29.5,
+     "skip_rate_pct": 23.4,
+     "shares_per_views_pct": 0.28
+    },
+    {
+     "date": "2026-12-15",
+     "topic": "Shohimardon anklavi",
+     "media_id": "17976463899075591",
+     "views": 10203,
+     "reach": 8868,
+     "saved": 25,
+     "shares": 74,
+     "comments": 2,
+     "likes": 212,
+     "avg_watch_s": 28.8,
+     "skip_rate_pct": 25.9,
+     "shares_per_views_pct": 0.73
+    },
+    {
+     "date": "2026-12-16",
+     "topic": "Uchquduq / uran",
+     "media_id": "17962438440279146",
+     "views": 35583,
+     "reach": 30468,
+     "saved": 43,
+     "shares": 157,
+     "comments": 18,
+     "likes": 570,
+     "avg_watch_s": 26.3,
+     "skip_rate_pct": 24.8,
+     "shares_per_views_pct": 0.44
+    },
+    {
+     "date": "2026-12-17",
+     "topic": "Vaxon yo'lagi",
+     "media_id": "18422452444080614",
+     "views": 22044,
+     "reach": 18444,
+     "saved": 21,
+     "shares": 15,
+     "comments": 7,
+     "likes": 345,
+     "avg_watch_s": 27.1,
+     "skip_rate_pct": 19.9,
+     "shares_per_views_pct": 0.07
+    },
+    {
+     "date": "2026-12-19",
+     "topic": "Mediana oylik",
+     "media_id": "18136574059753889",
+     "views": 5948,
+     "reach": 4607,
+     "saved": 5,
+     "shares": 61,
+     "comments": 4,
+     "likes": 73,
+     "avg_watch_s": 21.3,
+     "skip_rate_pct": 24.2,
+     "shares_per_views_pct": 1.03
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "V8 Amir Temur (trial)",
+     "media_id": "18119783972119409",
+     "views": 2005,
+     "reach": 1775,
+     "saved": 4,
+     "shares": 2,
+     "comments": 3,
+     "likes": 38,
+     "avg_watch_s": 21.5,
+     "skip_rate_pct": 39.9,
+     "shares_per_views_pct": 0.1
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Gaz import/eksport (oddiy)",
+     "media_id": "18105517304416210",
+     "views": 589052,
+     "reach": 442693,
+     "saved": 884,
+     "shares": 17705,
+     "comments": 1716,
+     "likes": 9204,
+     "avg_watch_s": 26.4,
+     "skip_rate_pct": 25.4,
+     "shares_per_views_pct": 3.01
+    },
+    {
+     "date": "2026-12-20",
+     "topic": "Benzin / oylik (trial)",
+     "media_id": "18123894592954600",
+     "views": 19566,
+     "reach": 16479,
+     "saved": 29,
+     "shares": 176,
+     "comments": 28,
+     "likes": 402,
+     "avg_watch_s": 18.3,
+     "skip_rate_pct": 28.7,
+     "shares_per_views_pct": 0.9
+    },
+    {
+     "date": "2026-12-21",
+     "topic": "Svet puli (oddiy)",
+     "media_id": "18662267866040604",
+     "views": 1482,
+     "reach": 1074,
+     "saved": 3,
+     "shares": 16,
+     "comments": 1,
+     "likes": 32,
+     "avg_watch_s": 23.5,
+     "skip_rate_pct": 27.8,
+     "shares_per_views_pct": 1.08
+    },
+    {
+     "date": "2026-12-22",
+     "topic": "V8 Qurmonjon (oddiy, ertalab)",
+     "media_id": "18021991982970990",
+     "views": 695,
+     "reach": 561,
+     "saved": 1,
+     "shares": 3,
+     "comments": 1,
+     "likes": 11,
+     "avg_watch_s": 20.9,
+     "skip_rate_pct": 43.4,
+     "shares_per_views_pct": 0.43
+    },
+    {
+     "date": "2026-12-22",
+     "topic": "Migrant puli (trial, kechqurun)",
+     "media_id": "18021331478963778",
+     "views": 770,
+     "reach": 702,
+     "saved": 2,
+     "shares": 2,
+     "comments": 0,
+     "likes": 10,
+     "avg_watch_s": 20.5,
+     "skip_rate_pct": 34.2,
+     "shares_per_views_pct": 0.26
+    }
+   ],
+   "insights": [
+    "Gaz (V2 Geopolitika, oddiy) 589 ming ko'rish, 17,7 ming ulashish (3,0%) — profildagi yagona katta hit; bugungi post shu format va 'oldin -> hozir' pul mavzusida",
+    "Migrant puli (trial) 18 soatda atigi 770 ko'rish, skip 34% — 21–22-dekabr postlari 1–2 ming atrofida qolmoqda; V8 skip 40–43% bilan eng zaif",
+    "Uy-necha-yil (18655321648052813) Windsor javobida yana yo'q"
    ]
   }
  ]
