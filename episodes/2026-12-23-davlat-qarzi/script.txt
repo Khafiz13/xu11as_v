@@ -1,0 +1,12 @@
+TANLANGAN (A, 4/5) — Geopolitika, V2 (gaz-import 589k dizayni)
+Nega har bir o'zbekistonlik boshiga ming ikki yuz dollardan ko'p davlat qarzi to'g'ri keladi? Xullas, ikki ming yigirma birinchi yil boshida davlat qarzi yigirma uch milliard dollar edi. Bu yil birinchi oktabrda esa — qirq sakkiz milliard to'qqiz yuz million! Ikki baravardan ko'p. Shu qarzni hammamizga bo'lsak, har bir odamga ming ikki yuz dollardan ko'p tushadi. Besh kishilik oilaga — olti ming dollardan ortiq! Kimdan olganmiz? Eng ko'pi Jahon bankidan — to'qqiz milliard. Osiyo taraqqiyot bankidan — sakkiz milliard. Davlatlar ichida birinchi — Xitoy: to'rt milliard. Keyin Yaponiya — uch milliard. Eng qizig'i: qarzning yarmidan ko'pi, yigirma bir milliard, byudjetni qo'llab-quvvatlashga olingan. Sizningcha, bu qarz yo'l va zavod bo'lib qaytadimi yoki bolalarimizga qoladimi? Izohda yozing. Saqlab qo'ying va do'stingizga yuboring!
+Ball: 1 ha (har oilaga 6 000 $), 2 yo'q (viloyat yo'q), 3 ha, 4 ha (2,1 baravar), 5 ha.
+
+Manbalar:
+- 1.10.2026: jami 48,86 mlrd $, tashqi 41,76; Jahon banki 9,18; OTB 8,12; Xitoy 4,04; Yaponiya 3,15; byudjetni qo'llab-quvvatlash 21,16 (tashqi qarzning yarmidan ko'pi) — Iqtisodiyot va moliya vazirligi, spot.uz/oz/2026/12/02/public-debt
+- 1.01.2021: jami 23,3 mlrd $ — Moliya vazirligi, kun.uz 2021-03-02
+- Aholi 1.10.2026: 39 535 225 — Milliy statistika qo'mitasi (afisha.uz 19.10.2026). 48,86 / 39,54 = 1 236 $ (o'z hisobimiz); 5 kishiga 6 180 $
+- Izoh: "qarzning yarmidan ko'pi" ovozda — tashqi qarz nazarda tutilgan (kreditorlar kontekstida); ekranda va caption'da "tashqi qarzning" deb aniq yozildi.
+
+VARIANT B (4/5, rad) — Geopolitika: Qambarota GES-1 (Qirg'iziston) va Sirdaryo suvi. Ball: 1 ha, 2 ha, 3 ha, 4 noma'lum, 5 ha. Rad: quyi oqimga ta'siri bo'yicha tekshirilgan raqam yo'q.
+VARIANT C (4/5, rad) — Viloyat va hayot: avariyalar (Samarqand 471 vs Sirdaryo 77, yan-sen 2026). Rad: oxirgi post (migrant-puli) ham Viloyat va hayot — ketma-ket bir tur bo'lmasin.
