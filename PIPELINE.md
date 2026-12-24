@@ -69,6 +69,9 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI. Eski "Plakat" (tekis ex
 
 ## Har bir run tartibi
 0. `state/log.json` o'qi: oxirgi postlar, mavzular, xatolar (`errors`). Oxirgi 7 kunda bo'lgan mavzuni takrorlama.
+   **TAKROR TEKSHIRUVI (24-dek, muallif):** log faqat 18-dekdan boshlanadi, muallif undan oldin o'zi joylagan videolar unda YO'Q. Shuning uchun mavzu tanlashdan oldin
+   Windsor'dan `last_90dT` bo'yicha profildagi BARCHA media_caption'larni ol va variantni ular bilan solishtir. Bir xil ko'rsatkich (masalan ko'chish, kelin/kuyov yoshi, oylik, ajrim, umr,
+   vodoprovod, uy narxi, to'y) yangi raqam bilan bo'lsa ham TAKROR hisoblanadi — rad. Xato misol: 24-dek "ichki ko'chish" = 4-dek "Qashqadaryodan ketishyapti".
 1. Windsor `get_data` (connector `instagram`, account `17841473637311085`, fieldlar: timestamp, media_caption, media_views, media_reach,
    media_saved, media_shares, media_comments_count, media_like_count, media_reel_avg_watch_time, media_reel_skip_rate; `last_14dT`)
    → statistikani `state/log.json` ga yoz. Ulashish/ko'rish nisbati eng yuqori mavzu turlariga og'irlik ber.
