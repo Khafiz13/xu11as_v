@@ -508,6 +508,34 @@
     "credits": 387,
     "word_timing": "media.words (speech natijasida bor edi)"
    },
+   "youtube": "ertalab yuklanmaydi (qoida)",
+   "note": "TAKROR: 4-dek 'Qashqadaryodan ketishyapti' (162k) bilan bir mavzu. 2026-12-24-avariyalar bilan almashtirildi; eskisini arxivlash/o'chirish — muallif qarori"
+  },
+  {
+   "slug": "2026-12-24-avariyalar",
+   "slot": "am-replacement",
+   "date": "2026-12-24",
+   "topic": "Avariyalar viloyatlar bo'yicha, yanvar-sentabr 2026: Samarqand 471, Qashqadaryo 215, Buxoro 82, Sirdaryo 77; 1 569 kishi halok",
+   "topic_type": "Viloyat va hayot (statistika)",
+   "version": "Hidden Origins (ho_main)",
+   "status": "posted",
+   "media_id": "18104049413103817",
+   "posted_at": "2026-12-24T09:07+05:00",
+   "reel_type": "regular",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-24-avariyalar/video.mp4",
+   "duration_s": 48.92,
+   "choice_reason": "Muallif so'rovi: ertalabki mavzu takror edi",
+   "sources": [
+    "siat.stat.uz/data/3251",
+    "gazeta.uz 2026-12-01",
+    "kun.uz 2026-10-19"
+   ],
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "shUl4RuoWu3XSJro17Tb",
+    "credits": 401
+   },
    "youtube": "ertalab yuklanmaydi (qoida)"
   }
  ],
@@ -727,6 +755,13 @@
    "error": "shapely moduli o'rnatilmagan edi (pyshp bilan birga kerak)",
    "next": "render oldidan: pip install --break-system-packages pyshp shapely scipy",
    "resolved": "2026-12-24: o'rnatildi, davom etildi"
+  },
+  {
+   "date": "2026-12-24",
+   "step": "mavzu tanlash",
+   "error": "ertalabki run profilda bor mavzuni (ichki ko'chish, 4-dek) takrorladi — log faqat 18-dekdan",
+   "next": "PIPELINE 'TAKROR TEKSHIRUVI': last_90dT caption'lar bilan solishtir",
+   "resolved": "2026-12-24: avariyalar posti bilan almashtirildi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
