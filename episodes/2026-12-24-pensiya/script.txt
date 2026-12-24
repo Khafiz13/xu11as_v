@@ -1,0 +1,14 @@
+TANLANGAN (A, 5/5) — Dunyo bilan solishtirish, V6
+Nega qozoq pensionerlari biznikidan ikki baravardan ko'p pensiya oladi? Xullas, qo'shnilarning o'rtacha pensiyasini so'mga aylantirdik. O'zbekistonda — bir million yetti yuz ming so'm. Tojikistonda — atigi olti yuz yetmish ming. Bizdan ikki yarim baravar kam. Qirg'izistonda — bir million olti yuz ming. Deyarli biz bilan teng. Rossiyada — uch million yetti yuz ming. Qozog'istonda esa — to'rt million bir yuz ming! Bizdan ikki yarim baravarga yaqin ko'p. Lekin bir farq bor: qozoq erkaklari pensiyaga oltmish uch yoshda chiqadi, bizda — oltmish yoshda. Bizda to'rt million uch yuz ming kishi pensiya oladi. Sizningcha, ota-onangizga pensiya yetadimi? Izohda yozing. Saqlab qo'ying va do'stingizga yuboring!
+Ball: 1 ha (ota-ona puli), 2 ha (biz vs qo'shnilar), 3 ha (qozoq pensionerlari vs biz), 4 ha (Qozog'iston 2,4x, Tojikiston 2,5x kam), 5 ha (hayrat + "biznikidan yaxshi" hissi).
+
+Hisob (kurs MB 24.12.2026: rubl 145,87; tenge 26,14; som 137,92; somoniy 1 307,14 so'm)
+- O'zbekiston: 1 688 061 so'm, 1.07.2026, Pensiya jamg'armasi (uz.kursiv.media 2026-08-09); pensionerlar 4 361 432
+- Tojikiston: 513 somoniy, 2026 boshi (Sputnik Tojikiston 25.07.2026 orqali kaktus.media 2026-08-03) = 670 553 -> 670 ming; 1 688 061/670 553 = 2,5
+- Qirg'iziston: 11 365 som, 2025 (Milliy statistika qo'mitasi, kaktus.media 2026-08-03) = 1 567 461 -> 1,6 mln
+- Rossiya: 25 469 rubl, 1.08.2026 (SFR, RIA Novosti / mentoday.ru 22.09.2026) = 3 715 163 -> 3,7 mln; x2,2
+- Qozog'iston: 157 843 tenge, 1.02.2026 (Mehnat vazirligi, kapital.kz 18.02.2026) = 4 126 016 -> 4,1 mln; x2,44 -> "2,5 baravarga yaqin"
+- Pensiya yoshi erkaklar: Qozog'iston 63, O'zbekiston 60 (qonunchilik)
+
+VARIANT B (4/5, rad) — Chegaralar: Rog'un GES va Amudaryo — ta'sir bo'yicha manbalar zid (22-dek ham rad).
+VARIANT C (3/5, rad) — G'alati geografiya: So'x anklavi — raqamli farq yo'q, Shohimardon (15-dek) bilan yaqin.
