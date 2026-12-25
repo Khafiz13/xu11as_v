@@ -668,7 +668,32 @@
    },
    "youtube": "posted",
    "youtube_video_id": "PMlcIvXpxhw",
-   "caption": "Nega qozoqlar 77 ta davlatga vizasiz boradi-yu, biz faqat 57 taga? 🛂\n\nOldindan viza olmasdan boriladigan davlatlar soni:\n🇹🇯 Tojikiston — 52\n🇺🇿 O'zbekiston — 57\n🇰🇬 Qirg'iziston — 59 (deyarli teng)\n🇰🇿 Qozog'iston — 77 — bizdan 20 ta ko'p\n🇷🇺 Rossiya — 114 — bizdan 2 baravar ko'p!\n\nBir yil oldin bizda 62 ta edi, endi 57 ta. 15-sentabrdan Tailand ham o'zbekistonliklar uchun vizasiz kirishni bekor qildi.\n\nDunyo bilan solishtiramiz — raqamlar ortidagi O'zbekiston\n\nSizningcha, qaysi davlat bizga eshik ochishi kerak? Izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: Henley Passport Index, oktabr 2026 (spot.uz, kun.uz, snob.ru); Tailand — daryo.uz, kun.uz (sentabr–oktabr 2026). Vizasiz, chegarada viza va elektron ruxsat bilan kirish birga hisoblanadi\n\n#pasport #viza #ozbekiston #qozogiston #sayohat\n"
+   "caption": "Nega qozoqlar 77 ta davlatga vizasiz boradi-yu, biz faqat 57 taga? 🛂\n\nOldindan viza olmasdan boriladigan davlatlar soni:\n🇹🇯 Tojikiston — 52\n🇺🇿 O'zbekiston — 57\n🇰🇬 Qirg'iziston — 59 (deyarli teng)\n🇰🇿 Qozog'iston — 77 — bizdan 20 ta ko'p\n🇷🇺 Rossiya — 114 — bizdan 2 baravar ko'p!\n\nBir yil oldin bizda 62 ta edi, endi 57 ta. 15-sentabrdan Tailand ham o'zbekistonliklar uchun vizasiz kirishni bekor qildi.\n\nDunyo bilan solishtiramiz — raqamlar ortidagi O'zbekiston\n\nSizningcha, qaysi davlat bizga eshik ochishi kerak? Izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: Henley Passport Index, oktabr 2026 (spot.uz, kun.uz, snob.ru); Tailand — daryo.uz, kun.uz (sentabr–oktabr 2026). Vizasiz, chegarada viza va elektron ruxsat bilan kirish birga hisoblanadi\n\n#pasport #viza #ozbekiston #qozogiston #sayohat\n",
+   "note": "V2 qayta ishlangan nusxa (2026-12-25-pasport-v2) bilan almashtirildi; buni o'chirish API orqali BO'LMADI (akkaunt Instagram Login bilan ulangan) — muallif ilovadan o'zi o'chiradi"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Pasport kuchi (oldindan vizasiz davlatlar, Henley oktabr 2026): Tojikiston 52, O'zbekiston 57 (sentabr 2025: 62), Qirg'iziston 59, Qozog'iston 77, Rossiya 114 (2x); Tailand 15.09.2026 dan vizasizni bekor qildi",
+   "topic_type": "Dunyo bilan solishtirish",
+   "sources": [
+    "spot.uz/ru/2026/10/22/henley-partners (Henley oktabr 2026: UZ 57, KZ 77, KG 59, TJ 52; sentabr 2025 UZ 62)",
+    "kun.uz/en/news/2026/10/22/uzbekistan-falls-to-82nd-in-global-passport-ranking",
+    "snob.ru 2026-10-21 (Rossiya 114)",
+    "daryo.uz 2026-09-03, kun.uz 2026-10-28 (Tailand 15.09 bekor, bitim imzolanmagan)"
+   ],
+   "caption": "Nega qozoqlar 77 ta davlatga vizasiz boradi-yu, biz faqat 57 taga? 🛂\n\nOldindan viza olmasdan boriladigan davlatlar soni:\n🇹🇯 Tojikiston — 52\n🇺🇿 O'zbekiston — 57\n🇰🇬 Qirg'iziston — 59 (deyarli teng)\n🇰🇿 Qozog'iston — 77 — bizdan 20 ta ko'p\n🇷🇺 Rossiya — 114 — bizdan 2 baravar ko'p!\n\nBir yil oldin bizda 62 ta edi, endi 57 ta. 15-sentabrdan Tailand ham o'zbekistonliklar uchun vizasiz kirishni bekor qildi.\n\nDunyo bilan solishtiramiz — raqamlar ortidagi O'zbekiston\n\nSizningcha, qaysi davlat bizga eshik ochishi kerak? Izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: Henley Passport Index, oktabr 2026 (spot.uz, kun.uz, snob.ru); Tailand — daryo.uz, kun.uz (sentabr–oktabr 2026). Vizasiz, chegarada viza va elektron ruxsat bilan kirish birga hisoblanadi\n\n#pasport #viza #ozbekiston #qozogiston #sayohat\n",
+   "slug": "2026-12-25-pasport-v2",
+   "slot": "pm-replacement",
+   "version": "V2 sun'iy yo'ldosh (v2_compare)",
+   "status": "posted",
+   "media_id": "17977287678194425",
+   "posted_at": "2026-12-25T20:34+05:00",
+   "reel_type": "trial",
+   "trial": "SS_PERFORMANCE",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-25-pasport/v2_qayta/video.mp4",
+   "duration_s": 41.16,
+   "choice_reason": "Muallif so'rovi: gaz videosi dizaynida qayta ishlash va almashtirish",
+   "youtube": "yuklanmadi (kunlik limit; eski V6 nusxa PMlcIvXpxhw turibdi)"
   }
  ],
  "stories": [
@@ -950,6 +975,12 @@
    "error": "add_repo vositasi sessiyada yo'q edi; repo ish papkasida allaqachon klonlangan va push ishladi",
    "next": "add_repo topilmasa mavjud klon bilan davom et",
    "resolved": "2026-12-25: muammosiz davom etildi"
+  },
+  {
+   "date": "2026-12-25",
+   "step": "delete_media",
+   "error": "Windsor: Instagram Login orqali ulangan akkauntda media o'chirib bo'lmaydi",
+   "next": "O'chirish/arxivlashni muallif Instagram ilovasidan qiladi; delete_media chaqirma"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
