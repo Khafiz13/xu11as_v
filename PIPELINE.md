@@ -38,9 +38,9 @@ Geopolitika haftasiga 1–2 marta.
 Namuna: gaz-import (V2) — "bizda bor edi / to'layapmiz, endi yo'q": har uyga tegadi, oldin → hozir, tashqi sabab, viloyatini izohda so'raydi. V2 dizayn, 45–55 s.
 **26-dek (shanba) kechqurun V8 YO'Q — 2-yanvarga suriladi.** Ertalab ODDIY, kechqurun TRIAL (o'zgarmaydi).
 1. 26-dek ertalab — SVET: "Nega svet ko'proq ishlab chiqarilyapti, lekin baribir o'chyapti?" 22-dek 297,9 mln kVt·soat, bir yil oldingidan +10% (uzdaily 23.12); Bekobodda mahallalarda cheklov, 22:00 dan ko'cha chiroqlari o'chadi (daryo 23.12). Narx solishtiruvi EMAS (21-dek "svet puli" bilan takror bo'lmasin).
-2. 26-dek kechqurun — MIGRANT: "Nega bir yilda 321 ming o'zbek Rossiyadagi ishidan ketdi?" 1.11.2026 da 715 ming, −31% (anhor.uz). Jo'natilgan pul miqdori mavzusi EMAS (22-dek takror). Deport 143 ming — BARCHA xorijliklar, faqat o'zbeklar deb yozma.
+2. 26-dek kechqurun — GAZ davomi: "Gaz yana qimmatlaydimi?" 2027 budjetida gaz subsidiyasi −15,3%, tarif oshishi hisobga olingan (gazeta 15.12); aholiga ko'pi bilan 10% (gazeta 22.12). Import raqamlari takrorlanmasin, "2-qism" deb bog'la.
 3. 27-dek ertalab — GO'SHT: "Nega go'shtni Hindistondan olyapmiz-u, narxi baribir oshyapti?" Import 5 yilda 7,2x (spot 24.11); suyaksiz mol go'shti yiliga +17,3%, qo'y +19,4% (spot 10.12). 130 ming so'm — PROGNOZ, haqiqiy narx deb yozma.
-4. 27-dek kechqurun — GAZ davomi: "Gaz yana qimmatlaydimi?" 2027 budjetida gaz subsidiyasi −15,3%, tarif oshishi hisobga olingan (gazeta 15.12); aholiga ko'pi bilan 10% (gazeta 22.12). Import raqamlari takrorlanmasin, "2-qism" deb bog'la.
+4. 27-dek kechqurun — MIGRANT: "Nega bir yilda 321 ming o'zbek Rossiyadagi ishidan ketdi?" 1.11.2026 da 715 ming, −31% (anhor.uz). Jo'natilgan pul miqdori mavzusi EMAS (22-dek takror). Deport 143 ming — BARCHA xorijliklar, faqat o'zbeklar deb yozma.
 Har raqam joylashdan oldin manbada qayta tekshiriladi, TAKROR TEKSHIRUVI amal qiladi. Tasdiqlanmasa — shu ruhdagi boshqa og'riqli mavzu (uyga tegadigan). Sabablarni manbasiz aytma, hech kimni ayblama.
 
 ## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
