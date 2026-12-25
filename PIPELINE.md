@@ -34,6 +34,15 @@ Geopolitika haftasiga 1–2 marta.
 - Intro (20-dek yangilandi): bayroqlar → kosmosdan GLOBUS aylanib davlatga keladi (davlat oltin) → sun'iy yo'ldosh xaritasi: davlat oltin porlovchi chegara, tashqarisi xira, tepada HILPIRAYOTGAN BAYROQ + katta qizil davlat nomi → tug'ilgan joy pin'i. Kerak: `world.png/.geo` (fetch.py mosaic('world',3,-180,179.9,-85,85)), davlat mozaikasi (fetch.py, z6–7) MAPCFG'da, bayroq `img/flag.png` = Wikimedia Commons PD bayroq: upload.wikimedia.org/wikipedia/commons/thumb/<h>/<hh>/Flag_of_<Davlat>.svg/960px-Flag_of_<Davlat>.svg.png (User-Agent bilan), MAPCFG iso/globe_lon/globe_lat/center0/center1. Intro bayroqlar ketma-ketligining oxirgisi ham shu davlat.
 - Namuna: `episodes/samples/v8-temur/` (film.py, sfx.py, rasmlar). Reel turi: TRIAL/ODDIY test qoidasi bo'yicha.
 
+## DAM OLISH REJASI 26–27-dek 2026 (muallif, 25-dek: "gazga o'xshagan OG'RIQLI mavzular") — bu 4 slotda mavzu tanlash o'rniga SHU
+Namuna: gaz-import (V2) — "bizda bor edi / to'layapmiz, endi yo'q": har uyga tegadi, oldin → hozir, tashqi sabab, viloyatini izohda so'raydi. V2 dizayn, 45–55 s.
+**26-dek (shanba) kechqurun V8 YO'Q — 2-yanvarga suriladi.** Ertalab ODDIY, kechqurun TRIAL (o'zgarmaydi).
+1. 26-dek ertalab — SVET: "Nega svet ko'proq ishlab chiqarilyapti, lekin baribir o'chyapti?" 22-dek 297,9 mln kVt·soat, bir yil oldingidan +10% (uzdaily 23.12); Bekobodda mahallalarda cheklov, 22:00 dan ko'cha chiroqlari o'chadi (daryo 23.12). Narx solishtiruvi EMAS (21-dek "svet puli" bilan takror bo'lmasin).
+2. 26-dek kechqurun — MIGRANT: "Nega bir yilda 321 ming o'zbek Rossiyadagi ishidan ketdi?" 1.11.2026 da 715 ming, −31% (anhor.uz). Jo'natilgan pul miqdori mavzusi EMAS (22-dek takror). Deport 143 ming — BARCHA xorijliklar, faqat o'zbeklar deb yozma.
+3. 27-dek ertalab — GO'SHT: "Nega go'shtni Hindistondan olyapmiz-u, narxi baribir oshyapti?" Import 5 yilda 7,2x (spot 24.11); suyaksiz mol go'shti yiliga +17,3%, qo'y +19,4% (spot 10.12). 130 ming so'm — PROGNOZ, haqiqiy narx deb yozma.
+4. 27-dek kechqurun — GAZ davomi: "Gaz yana qimmatlaydimi?" 2027 budjetida gaz subsidiyasi −15,3%, tarif oshishi hisobga olingan (gazeta 15.12); aholiga ko'pi bilan 10% (gazeta 22.12). Import raqamlari takrorlanmasin, "2-qism" deb bog'la.
+Har raqam joylashdan oldin manbada qayta tekshiriladi, TAKROR TEKSHIRUVI amal qiladi. Tasdiqlanmasa — shu ruhdagi boshqa og'riqli mavzu (uyga tegadigan). Sabablarni manbasiz aytma, hech kimni ayblama.
+
 ## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
 - Har kuni 2 Reel (muallif, 22-dek QAT'IY): **ERTALAB — ODDIY** (trial_params BERILMAYDI), **KECHQURUN — TRIAL** (`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`).
   Mavzu turidan qat'i nazar shunday (V8 kunlari ham). Ertalab joylanmagan bo'lsa ham kechki — trial.
