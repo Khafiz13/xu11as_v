@@ -538,13 +538,13 @@
    },
    "youtube": "ertalab yuklanmaydi (qoida)",
    "stats": {
-    "taken_at": "2026-12-24T19:50+05:00",
-    "views": 17781,
-    "shares": 78,
-    "comments": 42,
-    "likes": 164,
-    "saved": 12,
-    "skip_rate_pct": 27.7
+    "taken_at": "2026-12-25T19:50+05:00",
+    "views": 39110,
+    "shares": 210,
+    "comments": 62,
+    "likes": 478,
+    "saved": 22,
+    "skip_rate_pct": 29.7
    }
   },
   {
@@ -582,7 +582,16 @@
     "word_timing": "media.words"
    },
    "youtube": "posted",
-   "youtube_video_id": "GC_Jx2kBAn4"
+   "youtube_video_id": "GC_Jx2kBAn4",
+   "stats": {
+    "taken_at": "2026-12-25T19:50+05:00",
+    "views": 401,
+    "shares": 1,
+    "comments": 0,
+    "likes": 2,
+    "saved": 1,
+    "skip_rate_pct": 27.8
+   }
   },
   {
    "slug": "2026-12-25-shifokorlar",
@@ -613,7 +622,53 @@
     "flow_id": "LtOdtnIW1vhPMEZb3QLQ",
     "credits": 392
    },
-   "youtube": "ertalab yuklanmaydi (qoida)"
+   "youtube": "ertalab yuklanmaydi (qoida)",
+   "stats": {
+    "taken_at": "2026-12-25T19:50+05:00",
+    "views": 1068,
+    "shares": 1,
+    "comments": 0,
+    "likes": 13,
+    "saved": 0,
+    "skip_rate_pct": 33.9
+   }
+  },
+  {
+   "slug": "2026-12-25-pasport",
+   "slot": "pm",
+   "date": "2026-12-25",
+   "topic": "Pasport kuchi (oldindan vizasiz davlatlar, Henley oktabr 2026): Tojikiston 52, O'zbekiston 57 (sentabr 2025: 62), Qirg'iziston 59, Qozog'iston 77, Rossiya 114 (2x); Tailand 15.09.2026 dan vizasizni bekor qildi",
+   "topic_type": "Dunyo bilan solishtirish",
+   "version": "V6 Dunyo",
+   "status": "posted",
+   "media_id": "18206200366381136",
+   "posted_at": "2026-12-25T20:20+05:00",
+   "reel_type": "trial",
+   "trial": "SS_PERFORMANCE",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-25-pasport/video.mp4",
+   "duration_s": "41.56",
+   "variants": [
+    "A (tanlandi, 4/5): pasport kuchi — qozoqlar 77, biz 57, Rossiya 114 (2x)",
+    "B (4/5, rad): non narxi / bug'doy importi — 26–27-dek gaz va go'sht (import + narx) bilan bir xil ruh",
+    "C (3/5, rad): So'x anklavi — raqamli farq yo'q, bir tumanga tegadi"
+   ],
+   "choice_reason": "Juma (V8 emas, V8 faqat shanba; 26-dek V8 2-yanvarga surilgan). Ertalab Viloyat statistikasi -> boshqa tur; Geopolitika bu hafta 2 marta -> yo'q; 26–27 og'riqli reja mavzulari (svet, gaz, go'sht, migrant) chetlab o'tildi; viza/pasport last_30dT captionlarda yo'q; O'zbekistonga to'g'ridan-to'g'ri (Tailand yopildi)",
+   "sources": [
+    "spot.uz/ru/2026/10/22/henley-partners (Henley oktabr 2026: UZ 57, KZ 77, KG 59, TJ 52; sentabr 2025 UZ 62)",
+    "kun.uz/en/news/2026/10/22/uzbekistan-falls-to-82nd-in-global-passport-ranking",
+    "snob.ru 2026-10-21 (Rossiya 114)",
+    "daryo.uz 2026-09-03, kun.uz 2026-10-28 (Tailand 15.09 bekor, bitim imzolanmagan)"
+   ],
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "Ceke7dfOojsot80L7uxl",
+    "credits": 339,
+    "word_timing": "media.words"
+   },
+   "youtube": "posted",
+   "youtube_video_id": "PMlcIvXpxhw",
+   "caption": "Nega qozoqlar 77 ta davlatga vizasiz boradi-yu, biz faqat 57 taga? 🛂\n\nOldindan viza olmasdan boriladigan davlatlar soni:\n🇹🇯 Tojikiston — 52\n🇺🇿 O'zbekiston — 57\n🇰🇬 Qirg'iziston — 59 (deyarli teng)\n🇰🇿 Qozog'iston — 77 — bizdan 20 ta ko'p\n🇷🇺 Rossiya — 114 — bizdan 2 baravar ko'p!\n\nBir yil oldin bizda 62 ta edi, endi 57 ta. 15-sentabrdan Tailand ham o'zbekistonliklar uchun vizasiz kirishni bekor qildi.\n\nDunyo bilan solishtiramiz — raqamlar ortidagi O'zbekiston\n\nSizningcha, qaysi davlat bizga eshik ochishi kerak? Izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: Henley Passport Index, oktabr 2026 (spot.uz, kun.uz, snob.ru); Tailand — daryo.uz, kun.uz (sentabr–oktabr 2026). Vizasiz, chegarada viza va elektron ruxsat bilan kirish birga hisoblanadi\n\n#pasport #viza #ozbekiston #qozogiston #sayohat\n"
   }
  ],
  "stories": [
@@ -791,6 +846,20 @@
    "status": "posted",
    "media_id": "18123178936807383",
    "posted_at": "2026-12-25T08:56+05:00"
+  },
+  {
+   "file": "stories/2026-12-25-pm-q.jpg",
+   "fact": "SAVOL: Qaysi pasport bilan ko'proq davlatga vizasiz boriladi? (O'zbekiston / Qirg'iziston / Tojikiston)",
+   "status": "posted",
+   "media_id": "18152703028583736",
+   "posted_at": "2026-12-25T20:24+05:00"
+  },
+  {
+   "file": "stories/2026-12-25-pm-a.jpg",
+   "fact": "JAVOB: Qirg'iziston — 59 (O'zbekiston 57, Tojikiston 52); Henley oktabr 2026",
+   "status": "posted",
+   "media_id": "18092196425687500",
+   "posted_at": "2026-12-25T20:24+05:00"
   }
  ],
  "errors": [
@@ -2890,6 +2959,173 @@
    "insights": [
     "Avariyalar (Hidden Origins, oddiy) 1 kunda 31,8k — V6 Dunyo postlaridan (svet 1,7k, pensiya 0,4k 18 soatda) ancha yuqori: viloyat statistikasi hali ham eng ishonchli tur",
     "Ulashish/ko'rish: gaz 29,7/1000 va mediana oylik 25,9/1000 eng yuqori; avariyalar atigi 4,5/1000 — g'azab/hayratdan ko'ra 'pul va adolatsizlik' ko'proq ulashiladi"
+   ]
+  },
+  {
+   "taken_at": "2026-12-25T19:50+05:00",
+   "period": "last_30dT (14 kunlik qismi)",
+   "media": [
+    {
+     "media_id": "18136574059753889",
+     "slug": "2026-12-19-mediana-oylik",
+     "views": 7463,
+     "shares": 206,
+     "comments": 10,
+     "likes": 109,
+     "saved": 10,
+     "skip_rate_pct": 23.5,
+     "avg_watch_s": 22.2,
+     "share_per_1000_views": 27.6
+    },
+    {
+     "media_id": "18105517304416210",
+     "slug": "2026-12-20-gaz-import",
+     "views": 612445,
+     "shares": 18157,
+     "comments": 1734,
+     "likes": 9380,
+     "saved": 892,
+     "skip_rate_pct": 25.4,
+     "avg_watch_s": 26.3,
+     "share_per_1000_views": 29.6
+    },
+    {
+     "media_id": "18123894592954600",
+     "slug": "2026-12-20-benzin-oylik",
+     "views": 20035,
+     "shares": 178,
+     "comments": 28,
+     "likes": 410,
+     "saved": 30,
+     "skip_rate_pct": 28.6,
+     "avg_watch_s": 18.3,
+     "share_per_1000_views": 8.9
+    },
+    {
+     "media_id": "18662267866040604",
+     "slug": "2026-12-21-svet-puli",
+     "views": 1713,
+     "shares": 17,
+     "comments": 1,
+     "likes": 41,
+     "saved": 4,
+     "skip_rate_pct": 28.8,
+     "avg_watch_s": 22.9,
+     "share_per_1000_views": 9.9
+    },
+    {
+     "media_id": "17892572226485477",
+     "slug": "2026-12-23-soz-jangi",
+     "views": 27294,
+     "shares": 73,
+     "comments": 26,
+     "likes": 502,
+     "saved": 59,
+     "skip_rate_pct": 24.4,
+     "avg_watch_s": 38.8,
+     "share_per_1000_views": 2.7
+    },
+    {
+     "media_id": "18132167576316847",
+     "slug": "2026-12-23-davlat-qarzi",
+     "views": 1824,
+     "shares": 32,
+     "comments": 18,
+     "likes": 26,
+     "saved": 3,
+     "skip_rate_pct": 31.8,
+     "avg_watch_s": 18.7,
+     "share_per_1000_views": 17.5
+    },
+    {
+     "media_id": "18120263387161594",
+     "slug": "2026-12-24-pensiya",
+     "views": 401,
+     "shares": 1,
+     "comments": 0,
+     "likes": 2,
+     "saved": 1,
+     "skip_rate_pct": 27.8,
+     "avg_watch_s": 18.5,
+     "share_per_1000_views": 2.5
+    },
+    {
+     "media_id": "18104049413103817",
+     "slug": "2026-12-24-avariyalar",
+     "views": 39110,
+     "shares": 210,
+     "comments": 62,
+     "likes": 478,
+     "saved": 22,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1,
+     "share_per_1000_views": 5.4
+    },
+    {
+     "media_id": "18111916930973601",
+     "slug": "2026-12-25-shifokorlar",
+     "views": 1068,
+     "shares": 1,
+     "comments": 0,
+     "likes": 13,
+     "saved": 0,
+     "skip_rate_pct": 33.9,
+     "avg_watch_s": 14.2,
+     "share_per_1000_views": 0.9
+    },
+    {
+     "media_id": "17920863870555874",
+     "slug": "amudaryo-qoshtepa",
+     "views": 117936,
+     "shares": 315,
+     "comments": 243,
+     "likes": 2037,
+     "saved": 110,
+     "skip_rate_pct": 23.3,
+     "avg_watch_s": 29.4,
+     "share_per_1000_views": 2.7
+    },
+    {
+     "media_id": "17962438440279146",
+     "slug": "uchquduq-uran",
+     "views": 36095,
+     "shares": 157,
+     "comments": 18,
+     "likes": 575,
+     "saved": 44,
+     "skip_rate_pct": 24.8,
+     "avg_watch_s": 26.2,
+     "share_per_1000_views": 4.3
+    },
+    {
+     "media_id": "18422452444080614",
+     "slug": "vaxon",
+     "views": 23010,
+     "shares": 16,
+     "comments": 8,
+     "likes": 351,
+     "saved": 21,
+     "skip_rate_pct": 19.9,
+     "avg_watch_s": 27.0,
+     "share_per_1000_views": 0.7
+    },
+    {
+     "media_id": "17976463899075591",
+     "slug": "shohimardon",
+     "views": 10327,
+     "shares": 81,
+     "comments": 2,
+     "likes": 216,
+     "saved": 26,
+     "skip_rate_pct": 26.0,
+     "avg_watch_s": 28.8,
+     "share_per_1000_views": 7.8
+    }
+   ],
+   "note": "Windsor 24 ta media qaytardi; trial reellar (v8, uy-necha-yil, migrant-puli, eng-kam-oylik) yana ro'yxatda yo'q.",
+   "insights": [
+    "Avariyalar (Hidden Origins, oddiy) 2 kunda 39,1k — viloyat statistikasi hali ishlaydi; lekin bugungi shifokorlar (HO) 11 soatda 1,1k, skip 33,9%, o'rtacha tomosha 14 s — sust.",
+    "Pensiya (V6, trial) 1 kunda 0,4k, 1 ulashish — V6 Dunyo so'nmoqda (benzin 20k -> svet 1,7k -> pensiya 0,4k); gaz-import 612k / 18,2k ulashish."
    ]
   }
  ]
