@@ -694,6 +694,31 @@
    "duration_s": 41.16,
    "choice_reason": "Muallif so'rovi: gaz videosi dizaynida qayta ishlash va almashtirish",
    "youtube": "yuklanmadi (kunlik limit; eski V6 nusxa PMlcIvXpxhw turibdi)"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "am",
+   "slug": "2026-12-26-svet",
+   "status": "posted",
+   "reel_type": "regular",
+   "media_id": "18118882229132060",
+   "posted_at": "2026-12-26T09:05+05:00",
+   "youtube_video_id": null,
+   "youtube_note": "ertalab YouTube'ga yuklanmaydi (Windsor limiti)",
+   "topic": "Svet: 22.12.2026 298 mln kVt·soat (2025: 271, +27); shamol 7->32 mln, quyosh 8->15; issiqlik stansiyalari 238->227; vazir: viloyat soatlik limiti, oshsa uylarda ham o'chishi mumkin, tog'li joylarda 8-10 soat; Bekobod 22:00 dan tashqi chiroqlar o'chiriladi",
+   "topic_type": "Og'riqli mavzu (dam olish rejasi 1-band)",
+   "version": "V2 sun'iy yo'ldosh (v2_compare asosida)",
+   "selection": "Dam olish rejasi 26-dek ertalab = SVET. Ballar: Svet 4/5 (shaxsan ha, viloyat ha, guruh/zarba qisman-yo'q, farq ha 7->32, ulashish ha); muqobil: tog'li qishloqlarda 8-10 soat o'chish 3/5 (viloyat raqami yo'q), issiqxonalar sovuqda (spot 23.12) 3/5. 'Mahallalarda cheklov' manbada tasdiqlanmadi — faqat tadbirkorlar tashqi chiroqlari deb berildi.",
+   "sources": [
+    "uzdaily.uz/en/uzbekistans-daily-electricity-output-up-10-on-22-december (Energetika vazirligi)",
+    "gazeta.uz/oz/2026/12/15/energy (vazir intervyusi)",
+    "kun.uz/news/2026/12/23/bekobod-hokimi-tadbirkorlarga-kechasi-tashqi-chiroqlarni-ochirishni-buyurdi-66116",
+    "spot.uz/oz/2026/12/23/energy-saving"
+   ],
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-26-svet/video.mp4",
+   "duration_s": 55.1,
+   "voice": "ElevenLabs eleven_v4 Davronbek, 1 take, 466 kredit",
+   "caption": "Nega svet bir yilda ko'proq ishlab chiqarilyapti-yu, baribir o'chyapti? 💡\n\n22-dekabr kuni O'zbekiston bir kunda 298 million kVt·soat svet ishlab chiqardi. Bir yil oldin shu kuni 271 million edi — 27 million ko'p!\nShamol stansiyalari 7 milliondan 32 millionga chiqdi (4 baravardan ko'p), quyosh 8 milliondan 15 millionga. Lekin svetning asosiy qismini beradigan issiqlik stansiyalari 238 milliondan 227 millionga tushdi.\n\nEnergetika vaziri: har bir viloyatga soatlik limit bor, oshib ketsa uylarda ham svet o'chirilishi mumkin; tog'li joylarda 8–10 soatgacha. Bekobodda hokim 22:00 dan keyin do'kon, dorixona va mehmonxonalarning tashqi chiroqlarini o'chirishni buyurdi.\n\nRaqamlar ortidagi O'zbekiston\n\nSizda svet necha soat o'chdi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: Energetika vazirligi — 22.12.2026 ishlab chiqarish (uzdaily.uz, 23.12.2026); Energetika vaziri intervyusi (gazeta.uz, 15.12.2026); Bekobod hokimligi (kun.uz, spot.uz, 23.12.2026). Raqamlar yaxlitlangan\n\n#svet #elektr #ozbekiston #energetika #bekobod\n"
   }
  ],
  "stories": [
@@ -885,6 +910,20 @@
    "status": "posted",
    "media_id": "18092196425687500",
    "posted_at": "2026-12-25T20:24+05:00"
+  },
+  {
+   "file": "stories/2026-12-26-am-q.jpg",
+   "fact": "SAVOL: Shamol stansiyalari bir yilda necha baravar ko'p svet berdi? A 2 / B 4 dan ko'p / C 10",
+   "status": "posted",
+   "media_id": "17963422293281140",
+   "posted_at": "2026-12-26T09:06+05:00"
+  },
+  {
+   "file": "stories/2026-12-26-am-a.jpg",
+   "fact": "JAVOB: B — 7 -> 32 mln kVt·soat (22-dek 2025 vs 2026, Energetika vazirligi)",
+   "status": "posted",
+   "media_id": "18112352249194182",
+   "posted_at": "2026-12-26T09:06+05:00"
   }
  ],
  "errors": [
@@ -981,6 +1020,20 @@
    "step": "delete_media",
    "error": "Windsor: Instagram Login orqali ulangan akkauntda media o'chirib bo'lmaydi",
    "next": "O'chirish/arxivlashni muallif Instagram ilovasidan qiladi; delete_media chaqirma"
+  },
+  {
+   "date": "2026-12-26",
+   "step": "render (Pillow 13)",
+   "error": "Pillow 13 da RGBA fill alfa=0 bo'lgan matn/shakl SHAFFOF emas, TO'LIQ chiziladi — v2_compare.py dagi ctr()/card() 'yashirin' elementlarni (masalan keyingi sahna yozuvlari) oldindan ko'rsatib qo'yishi mumkin",
+   "next": "ctr() va card() boshida 'if a <= 0: return' qo'shildi (episodes/2026-12-26-svet/film.py). Shablonga ham shu tuzatish kerak; stills'da ortiqcha yozuv bormi — tekshir",
+   "resolved": "2026-12-26: shu epizodda tuzatildi"
+  },
+  {
+   "date": "2026-12-26",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi yana yo'q edi",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-26: push ishladi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -3158,6 +3211,121 @@
     "Avariyalar (Hidden Origins, oddiy) 2 kunda 39,1k — viloyat statistikasi hali ishlaydi; lekin bugungi shifokorlar (HO) 11 soatda 1,1k, skip 33,9%, o'rtacha tomosha 14 s — sust.",
     "Pensiya (V6, trial) 1 kunda 0,4k, 1 ulashish — V6 Dunyo so'nmoqda (benzin 20k -> svet 1,7k -> pensiya 0,4k); gaz-import 612k / 18,2k ulashish."
    ]
+  },
+  {
+   "taken_at": "2026-12-26T08:45+05:00",
+   "period": "last_14dT",
+   "media": [
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 616594,
+     "shares": 18224,
+     "comments": 1734,
+     "saved": 892,
+     "skip_rate_pct": 25.4,
+     "avg_watch_s": 26.3
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 118237,
+     "shares": 315,
+     "comments": 245,
+     "skip_rate_pct": 23.3,
+     "avg_watch_s": 29.4
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 40478,
+     "shares": 211,
+     "comments": 66,
+     "skip_rate_pct": 29.6,
+     "avg_watch_s": 20.1
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uran-uchquduq",
+     "views": 36170,
+     "shares": 157,
+     "skip_rate_pct": 24.8
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 27526,
+     "shares": 73,
+     "skip_rate_pct": 24.5,
+     "avg_watch_s": 38.7
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 23166,
+     "shares": 16,
+     "skip_rate_pct": 19.8
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport (V6, trial)",
+     "views": 20445,
+     "shares": 13,
+     "comments": 29,
+     "skip_rate_pct": 18.2,
+     "avg_watch_s": 22.2
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20051,
+     "shares": 178,
+     "skip_rate_pct": 28.6
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10336,
+     "shares": 81
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "mediana-oylik",
+     "views": 7586,
+     "shares": 206,
+     "skip_rate_pct": 23.6
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 1846,
+     "shares": 32,
+     "skip_rate_pct": 31.9
+    },
+    {
+     "date": "2026-12-21",
+     "slug": "svet-narxi",
+     "views": 1738,
+     "shares": 18,
+     "skip_rate_pct": 29.1
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "shifokorlar",
+     "views": 1261,
+     "shares": 1,
+     "skip_rate_pct": 34.2,
+     "avg_watch_s": 14.1
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "pensiya",
+     "views": 407,
+     "shares": 1,
+     "skip_rate_pct": 27.3
+    }
+   ],
+   "notes": "Windsor 14 qator qaytardi; pasport-v2 (17977287678194425) ro'yxatda yo'q. Gaz-import hali ham yetakchi (617k, 18,2k ulashish). Oxirgi 3 kunda 3 ta post 2k dan kam (qarz, shifokor, pensiya)."
   }
  ]
 }

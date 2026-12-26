@@ -126,6 +126,7 @@ def title(d, t, t0, big, small, a=255):
     f = PM(88, 'ExtraBold'); d.text((60, 150), typed(big, t0, t, 22), font=f, fill=CREAM + (a,), stroke_width=3, stroke_fill=(10, 12, 18, a // 2))
     if small: d.text((64, 258), typed(small, t0 + .35, t, 32), font=PM(34, 'SemiBold'), fill=GOLD + (a,), stroke_width=2, stroke_fill=(10, 12, 18, a // 2))
 def card(d, x, y, s, t0, t, a, f=None, cx=False, bg=NAVY, ol=GOLD, fg=CREAM):
+    if a <= 0: return
     f = f or PM(42, 'ExtraBold'); tw = d.textlength(s, font=f)
     if cx: x = x - tw / 2 - 22
     d.rounded_rectangle([x, y, x + tw + 44, y + f.size + 26], 10, fill=bg + (int(a * .93),), outline=ol + (a,), width=3)
@@ -133,6 +134,7 @@ def card(d, x, y, s, t0, t, a, f=None, cx=False, bg=NAVY, ol=GOLD, fg=CREAM):
 
 
 def ctr(d, y, s, f, col, a, x=W / 2, sw=0):
+    if a <= 0: return  # Pillow 13: alfa=0 shaffof emas
     d.text((x - d.textlength(s, font=f) / 2, y), s, font=f, fill=col + (a,), stroke_width=sw, stroke_fill=(10, 12, 18, a))
 RED2 = (232, 72, 62); GREEN = (70, 190, 120)
 FL = {k: Image.open(D + f'flags/{k}.png').convert('RGB') for k in ('UZB', 'TJK', 'KGZ', 'KAZ', 'RUS', 'THA')}
