@@ -719,6 +719,36 @@
    "duration_s": 55.1,
    "voice": "ElevenLabs eleven_v4 Davronbek, 1 take, 466 kredit",
    "caption": "Nega svet bir yilda ko'proq ishlab chiqarilyapti-yu, baribir o'chyapti? 💡\n\n22-dekabr kuni O'zbekiston bir kunda 298 million kVt·soat svet ishlab chiqardi. Bir yil oldin shu kuni 271 million edi — 27 million ko'p!\nShamol stansiyalari 7 milliondan 32 millionga chiqdi (4 baravardan ko'p), quyosh 8 milliondan 15 millionga. Lekin svetning asosiy qismini beradigan issiqlik stansiyalari 238 milliondan 227 millionga tushdi.\n\nEnergetika vaziri: har bir viloyatga soatlik limit bor, oshib ketsa uylarda ham svet o'chirilishi mumkin; tog'li joylarda 8–10 soatgacha. Bekobodda hokim 22:00 dan keyin do'kon, dorixona va mehmonxonalarning tashqi chiroqlarini o'chirishni buyurdi.\n\nRaqamlar ortidagi O'zbekiston\n\nSizda svet necha soat o'chdi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: Energetika vazirligi — 22.12.2026 ishlab chiqarish (uzdaily.uz, 23.12.2026); Energetika vaziri intervyusi (gazeta.uz, 15.12.2026); Bekobod hokimligi (kun.uz, spot.uz, 23.12.2026). Raqamlar yaxlitlangan\n\n#svet #elektr #ozbekiston #energetika #bekobod\n"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "pm",
+   "slug": "2026-12-26-gaz-2-qism",
+   "status": "posted",
+   "reel_type": "trial",
+   "trial_params": {
+    "graduation_strategy": "SS_PERFORMANCE"
+   },
+   "media_id": "18125180263960454",
+   "posted_at": "2026-12-26T19:58+05:00",
+   "youtube_video_id": "7Fz2iiwhVi8",
+   "youtube_url": "https://www.youtube.com/watch?v=7Fz2iiwhVi8",
+   "topic": "Gaz 2-qism: 1 kub gaz 2023 380 -> hozir 1 100 so'm (me'yor ichida, 1.06.2026); ballon 20 kg 40 000 -> 100 000 so'm (15.11.2026, 2,5x); gaz subsidiyasi 2023 18 -> 2026 5,9 -> 2027 5 trln; 2027 budjetida tarif oshishi hisobga olingan, hajmi aytilmagan; kam ta'minlanganlarga 60 000 so'm/ballon",
+   "topic_type": "Og'riqli mavzu (dam olish rejasi 2-band)",
+   "version": "V2 sun'iy yo'ldosh (svet film.py asosida)",
+   "selection": "V8 emas (26-dek V8 2-yanvarga surilgan, PIPELINE dam olish rejasi). Ballar: A gaz 2-qism 5/5; B isitish/issiq suv 10-dekdan 4/5 (asosan shahar); C subsidiya alohida 3/5. 'Aholiga ko'pi bilan 10%' 2027 uchun tasdiqlanmadi (gazeta 15.12: ilgari reja) — ishlatilmadi.",
+   "sources": [
+    "gazeta.uz/oz/2026/12/15/subsidy-uzbekistan",
+    "uzdaily.uz aholi-uchun-gaz-subsidiyalari-5-trln (10.12.2026)",
+    "gazeta.uz/oz/2026/06/01/energy-tarif",
+    "vaqt.uz songgi-5-yil-ichida-elektr-va-gaz-tariflari (28.07.2026)",
+    "uza.uz gaz-ballon-narxi-oshdi (24.11.2026)",
+    "anhor.uz aholi-gaz-narxi-kompensatsiyalar"
+   ],
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-26-gaz-2-qism/video.mp4",
+   "duration_s": 50.2,
+   "voice": "ElevenLabs eleven_v4 Davronbek, 1 take, 413 kredit",
+   "caption": "Nega gaz 3 yilda deyarli 3 baravar qimmatladi? 🔥 (2-qism)\n\n2023-yilda 1 kub gaz 380 so'm edi, hozir 1 100 so'm (me'yor ichida).\nGaz ballon 15-noyabrdan 40 000 so'mdan 100 000 so'mga chiqdi — 2,5 baravar!\n\nYana qimmatlaydimi? Davlat gazni arzon ushlab turish uchun 2023-yilda 18 trillion so'm sarflagan, bu yil 6 trillionga yaqin, 2027-yilga esa atigi 5 trillion rejalashtirilgan. 2027 budjetida gaz va svet tariflari oshishi hisobga olingan — qancha va qachon, hali aytilmagan.\nKam ta'minlangan oilalarga har bir ballon uchun 60 000 so'm qaytariladi.\n\nRaqamlar ortidagi O'zbekiston · 1-qism (gaz importi) — profilda\n\nSizning uyingizda gaz bormi yoki ballonmi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: Iqtisodiyot va moliya vazirligi — Budjetnoma 2027–2029 (gazeta.uz 15.12.2026, uzdaily.uz 10.12.2026); VM 243-son qarori, 1.06.2026 dan tariflar (gazeta.uz); tariflar tarixi (vaqt.uz 28.07.2026); ballon narxi va kompensatsiya (UzA 24.11.2026). Raqamlar yaxlitlangan\n\n#gaz #ballon #ozbekiston #tarif #narx\n"
   }
  ],
  "stories": [
@@ -924,6 +954,20 @@
    "status": "posted",
    "media_id": "18112352249194182",
    "posted_at": "2026-12-26T09:06+05:00"
+  },
+  {
+   "file": "stories/2026-12-26-pm-q.jpg",
+   "fact": "SAVOL: Gaz ballon (20 kg) hozir necha pul? A 60 000 / B 100 000 / C 150 000",
+   "status": "posted",
+   "media_id": "18131681870477657",
+   "posted_at": "2026-12-26T19:59+05:00"
+  },
+  {
+   "file": "stories/2026-12-26-pm-a.jpg",
+   "fact": "JAVOB: B — 100 000 so'm (15.11.2026 gacha 40 000, UzA 24.11.2026)",
+   "status": "posted",
+   "media_id": "18146200018622854",
+   "posted_at": "2026-12-26T19:59+05:00"
   }
  ],
  "errors": [
@@ -1034,6 +1078,20 @@
    "error": "add_repo vositasi yana yo'q edi",
    "next": "mavjud klon bilan davom et",
    "resolved": "2026-12-26: push ishladi"
+  },
+  {
+   "date": "2026-12-26",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi yana yo'q edi",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-26 pm: push ishladi"
+  },
+  {
+   "date": "2026-12-26",
+   "step": "mix.sh audio",
+   "error": "loudnorm natijasida aac 96 kHz chiqdi (odatda 48 kHz)",
+   "next": "mix'dan keyin: ffmpeg -c:v copy -c:a aac -ar 48000 (yoki mix.sh ga aresample=48000 qo'shish — muallif qarori)",
+   "resolved": "2026-12-26 pm: 48 kHz ga qayta kodlandi, Instagram qabul qildi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -3326,6 +3384,163 @@
     }
    ],
    "notes": "Windsor 14 qator qaytardi; pasport-v2 (17977287678194425) ro'yxatda yo'q. Gaz-import hali ham yetakchi (617k, 18,2k ulashish). Oxirgi 3 kunda 3 ta post 2k dan kam (qarz, shifokor, pensiya)."
+  },
+  {
+   "taken_at": "2026-12-26T19:50+05:00",
+   "period": "last_14dT (last_30dT so'raldi, 26 media)",
+   "media": [
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 620209,
+     "shares": 18270,
+     "comments": 1734,
+     "saved": 896,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.2
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 118607,
+     "shares": 316,
+     "comments": 246,
+     "saved": 110,
+     "skip_rate_pct": 23.3,
+     "avg_watch_s": 29.4
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport (V2, trial)",
+     "views": 47923,
+     "shares": 103,
+     "comments": 60,
+     "saved": 56,
+     "skip_rate_pct": 19.1,
+     "avg_watch_s": 22.7
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 40890,
+     "shares": 212,
+     "comments": 66,
+     "saved": 26,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uran-uchquduq",
+     "views": 36299,
+     "shares": 157,
+     "comments": 18,
+     "saved": 44,
+     "skip_rate_pct": 24.8,
+     "avg_watch_s": 26.3
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 27662,
+     "shares": 73,
+     "comments": 26,
+     "saved": 58,
+     "skip_rate_pct": 24.5,
+     "avg_watch_s": 38.6
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 23365,
+     "shares": 16,
+     "comments": 8,
+     "saved": 21,
+     "skip_rate_pct": 19.9,
+     "avg_watch_s": 27.0
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20087,
+     "shares": 178,
+     "comments": 28,
+     "saved": 29,
+     "skip_rate_pct": 28.6,
+     "avg_watch_s": 18.3
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet (am, regular)",
+     "views": 11762,
+     "shares": 95,
+     "comments": 12,
+     "saved": 9,
+     "skip_rate_pct": 34.8,
+     "avg_watch_s": 21.2
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10375,
+     "shares": 81,
+     "comments": 2,
+     "saved": 26,
+     "skip_rate_pct": 26.0,
+     "avg_watch_s": 28.8
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "mediana-oylik",
+     "views": 7778,
+     "shares": 208,
+     "comments": 10,
+     "saved": 11,
+     "skip_rate_pct": 23.5,
+     "avg_watch_s": 22.3
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 1885,
+     "shares": 33,
+     "comments": 18,
+     "saved": 3,
+     "skip_rate_pct": 31.8,
+     "avg_watch_s": 18.8
+    },
+    {
+     "date": "2026-12-21",
+     "slug": "svet-narxi",
+     "views": 1772,
+     "shares": 18,
+     "comments": 1,
+     "saved": 4,
+     "skip_rate_pct": 29.4,
+     "avg_watch_s": 22.7
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "shifokorlar",
+     "views": 1368,
+     "shares": 2,
+     "comments": 0,
+     "saved": 1,
+     "skip_rate_pct": 34.9,
+     "avg_watch_s": 13.9
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "pensiya (V6, trial)",
+     "views": 410,
+     "shares": 1,
+     "comments": 0,
+     "saved": 1,
+     "skip_rate_pct": 27.4,
+     "avg_watch_s": 18.5
+    }
+   ],
+   "note": "Gaz-import 620k / 18,3k ulashish (2,9%) — hamon yetakchi. Pasport V2 qayta versiyasi 47,9k (V6 versiyasi 20k edi): V2 dizayni V6 dan 2x+ ko'rish. Svet (am) 12 soatda 11,8k, skip 35% — yuqori. Eng past: pensiya V6 410, shifokorlar 1,4k."
   }
  ]
 }
