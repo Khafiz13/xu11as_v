@@ -749,6 +749,41 @@
    "duration_s": 50.2,
    "voice": "ElevenLabs eleven_v4 Davronbek, 1 take, 413 kredit",
    "caption": "Nega gaz 3 yilda deyarli 3 baravar qimmatladi? 🔥 (2-qism)\n\n2023-yilda 1 kub gaz 380 so'm edi, hozir 1 100 so'm (me'yor ichida).\nGaz ballon 15-noyabrdan 40 000 so'mdan 100 000 so'mga chiqdi — 2,5 baravar!\n\nYana qimmatlaydimi? Davlat gazni arzon ushlab turish uchun 2023-yilda 18 trillion so'm sarflagan, bu yil 6 trillionga yaqin, 2027-yilga esa atigi 5 trillion rejalashtirilgan. 2027 budjetida gaz va svet tariflari oshishi hisobga olingan — qancha va qachon, hali aytilmagan.\nKam ta'minlangan oilalarga har bir ballon uchun 60 000 so'm qaytariladi.\n\nRaqamlar ortidagi O'zbekiston · 1-qism (gaz importi) — profilda\n\nSizning uyingizda gaz bormi yoki ballonmi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: Iqtisodiyot va moliya vazirligi — Budjetnoma 2027–2029 (gazeta.uz 15.12.2026, uzdaily.uz 10.12.2026); VM 243-son qarori, 1.06.2026 dan tariflar (gazeta.uz); tariflar tarixi (vaqt.uz 28.07.2026); ballon narxi va kompensatsiya (UzA 24.11.2026). Raqamlar yaxlitlangan\n\n#gaz #ballon #ozbekiston #tarif #narx\n"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "am",
+   "slug": "2026-12-27-gosht",
+   "status": "posted",
+   "reel_type": "regular",
+   "media_id": "18235959448332160",
+   "posted_at": "2026-12-27T09:05+05:00",
+   "youtube_video_id": null,
+   "youtube_note": "ertalab YouTube'ga yuklanmaydi (Windsor limiti)",
+   "topic": "Go'sht: 9 oyda 132 ming t mol go'shti importi (Hindiston 56, Belarus 32, Qozog'iston 32), 5 yilda 7x; mol go'shti 1 kg 2025 yan 86 -> hozir 126 ming, qo'y 90 -> 138; viloyat: Toshkent sh. 138, Qoraqalpog'iston 115; tovuq 29 -> 32",
+   "topic_type": "Og'riqli mavzu (dam olish rejasi 3-band)",
+   "version": "V2 sun'iy yo'ldosh (svet film.py asosida, import yo'llari + viloyat narx xaritasi)",
+   "variants": [
+    "A (tanlandi, 5/5): go'sht — Hindiston importi 7x, narx 86->126 ming, viloyatlar",
+    "B (3/5, rad): tovuq vs mol go'shti narxi — zarba kuchsiz, alohida mavzu emas",
+    "C (3/5, rad): chorva (buqa/qo'y) narxi — rasmiy statistika yo'q (faqat e'lonlar tahlili)"
+   ],
+   "choice_reason": "Dam olish rejasi 27-dek ertalab = GO'SHT (V2). Shanba emas -> V8 yo'q. last_30dT captionlarda go'sht yo'q. 130 ming prognozi ishlatilmadi; yillik % o'rniga MB 'oldin -> hozir' so'm narxlari olindi. Sabab da'vo qilinmadi (savol).",
+   "sources": [
+    "spot.uz/oz/2026/11/24/beef-imports (Milliy statistika qo'mitasi, yanvar–sentabr 2026; ccprc.uz 7,2x)",
+    "kun.uz/news/2026/12/21/gosht-va-chorva-narxi-qancha-hayvonni-qachon-sotib-olgan-yaxshi-65809 (MB Narx tahlili, viloyatlar 2.12.2026)",
+    "spot.uz/oz/2026/12/10/meat (noyabr yillik +17,3% / +19,4% — mos)"
+   ],
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-27-gosht/video.mp4",
+   "duration_s": 47.96,
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "K4SxstfZ6aDFFptPWHA8",
+    "credits": 402,
+    "word_timing": "media.words"
+   },
+   "caption": "Nega go'shtni Hindistondan olyapmiz-u, narxi baribir oshyapti? 🥩\n\n9 oyda O'zbekistonga 132 ming tonna mol go'shti olib kelindi. Eng ko'pi Hindistondan — 56 ming tonna. Belarus va Qozog'istondan 32 ming tonnaga yaqin. 5 yilda mol go'shti importi 7 baravardan ko'p oshgan.\n\nLekin narx: 2025-yil yanvarda 1 kg mol go'shti o'rtacha 86 ming so'm edi, hozir 126 ming. Qo'y go'shti 90 mingdan 138 mingga chiqdi.\nEng qimmati Toshkent shahrida — 138 ming, eng arzoni Qoraqalpog'istonda — 115 ming.\nTovuq esa deyarli joyida: 29 mingdan 32 mingga.\n\nRaqamlar ortidagi O'zbekiston\n\nSizda 1 kg go'sht necha pul? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: import — Milliy statistika qo'mitasi, yanvar–sentabr 2026; 5 yillik o'sish — Raqobat va iste'molchilar huquqlari tadqiqot markazi (spot.uz, 24.11.2026); narxlar — Markaziy bank \"Narx tahlili\" (Milliy statistika qo'mitasi ma'lumotlari), dekabr 2026, viloyatlar — 2.12.2026 (kun.uz, 21.12.2026). Raqamlar yaxlitlangan\n\n#gosht #narx #ozbekiston #hindiston #bozor\n"
   }
  ],
  "stories": [
@@ -968,6 +1003,20 @@
    "status": "posted",
    "media_id": "18146200018622854",
    "posted_at": "2026-12-26T19:59+05:00"
+  },
+  {
+   "file": "stories/2026-12-27-am-q.jpg",
+   "fact": "SAVOL: Qaysi hududda mol go'shti eng arzon? A Buxoro / B Qoraqalpog'iston / C Namangan",
+   "status": "posted",
+   "media_id": "17984359305150225",
+   "posted_at": "2026-12-27T09:06+05:00"
+  },
+  {
+   "file": "stories/2026-12-27-am-a.jpg",
+   "fact": "JAVOB: B — 115 000 so'm (Toshkent sh. 138 000), MB Narx tahlili 2.12.2026",
+   "status": "posted",
+   "media_id": "18029269043712613",
+   "posted_at": "2026-12-27T09:06+05:00"
   }
  ],
  "errors": [
@@ -1092,6 +1141,20 @@
    "error": "loudnorm natijasida aac 96 kHz chiqdi (odatda 48 kHz)",
    "next": "mix'dan keyin: ffmpeg -c:v copy -c:a aac -ar 48000 (yoki mix.sh ga aresample=48000 qo'shish — muallif qarori)",
    "resolved": "2026-12-26 pm: 48 kHz ga qayta kodlandi, Instagram qabul qildi"
+  },
+  {
+   "date": "2026-12-27",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi yana yo'q edi",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-27 am: push ishladi"
+  },
+  {
+   "date": "2026-12-27",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~70 s 404 qaytdi",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2026-12-27 am: 200 video/mp4"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -3541,6 +3604,213 @@
     }
    ],
    "note": "Gaz-import 620k / 18,3k ulashish (2,9%) — hamon yetakchi. Pasport V2 qayta versiyasi 47,9k (V6 versiyasi 20k edi): V2 dizayni V6 dan 2x+ ko'rish. Svet (am) 12 soatda 11,8k, skip 35% — yuqori. Eng past: pensiya V6 410, shifokorlar 1,4k."
+  },
+  {
+   "taken_at": "2026-12-27T08:45+05:00",
+   "period": "last_30dT (27 media)",
+   "media": [
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 624409,
+     "shares": 18327,
+     "comments": 1736,
+     "saved": 895,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.2
+    },
+    {
+     "date": "2026-11-29",
+     "slug": "kuyov",
+     "views": 206003,
+     "shares": 14679,
+     "comments": 325,
+     "saved": 633,
+     "skip_rate_pct": 28.1,
+     "avg_watch_s": 28.8
+    },
+    {
+     "date": "2026-12-04",
+     "slug": "qashqadaryo-ketish",
+     "views": 168756,
+     "shares": 7002,
+     "comments": 461,
+     "saved": 271,
+     "skip_rate_pct": 21.9,
+     "avg_watch_s": 29.8
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 118968,
+     "shares": 316,
+     "comments": 246,
+     "saved": 111,
+     "skip_rate_pct": 23.3,
+     "avg_watch_s": 29.4
+    },
+    {
+     "date": "2026-11-29",
+     "slug": "kelin",
+     "views": 107878,
+     "shares": 4569,
+     "comments": 208,
+     "saved": 365,
+     "skip_rate_pct": 26.3,
+     "avg_watch_s": 30.4
+    },
+    {
+     "date": "2026-12-06",
+     "slug": "uy-narxi",
+     "views": 82103,
+     "shares": 4301,
+     "comments": 86,
+     "saved": 499,
+     "skip_rate_pct": 31.3,
+     "avg_watch_s": 23.2
+    },
+    {
+     "date": "2026-12-02",
+     "slug": "ajrim",
+     "views": 56739,
+     "shares": 4503,
+     "comments": 144,
+     "saved": 211,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 25.9
+    },
+    {
+     "date": "2026-11-28",
+     "slug": "oylik-navoiy",
+     "views": 55843,
+     "shares": 1328,
+     "comments": 94,
+     "saved": 112,
+     "skip_rate_pct": 30.4,
+     "avg_watch_s": 23.0
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport (pm, trial)",
+     "views": 51895,
+     "shares": 118,
+     "comments": 64,
+     "saved": 63,
+     "skip_rate_pct": 19.2,
+     "avg_watch_s": 23.0
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar (am)",
+     "views": 40982,
+     "shares": 212,
+     "comments": 66,
+     "saved": 25,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uran-uchquduq",
+     "views": 36387,
+     "shares": 157,
+     "comments": 18,
+     "saved": 44,
+     "skip_rate_pct": 24.8,
+     "avg_watch_s": 26.3
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 27766,
+     "shares": 73,
+     "comments": 26,
+     "saved": 58,
+     "skip_rate_pct": 24.5,
+     "avg_watch_s": 38.6
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 23563,
+     "shares": 17,
+     "comments": 8,
+     "saved": 21,
+     "skip_rate_pct": 19.8,
+     "avg_watch_s": 27.2
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20109,
+     "shares": 178,
+     "comments": 28,
+     "saved": 29,
+     "skip_rate_pct": 28.6,
+     "avg_watch_s": 18.3
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-2-qism (pm, trial)",
+     "views": 14651,
+     "shares": 60,
+     "comments": 12,
+     "saved": 7,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 16.2
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet (am, regular)",
+     "views": 14110,
+     "shares": 119,
+     "comments": 13,
+     "saved": 10,
+     "skip_rate_pct": 34.4,
+     "avg_watch_s": 21.8
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 1907,
+     "shares": 33,
+     "comments": 18,
+     "saved": 3,
+     "skip_rate_pct": 31.6,
+     "avg_watch_s": 18.9
+    },
+    {
+     "date": "2026-12-21",
+     "slug": "svet-narxi",
+     "views": 1796,
+     "shares": 18,
+     "comments": 1,
+     "saved": 4,
+     "skip_rate_pct": 29.5,
+     "avg_watch_s": 22.7
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "shifokorlar (am)",
+     "views": 1441,
+     "shares": 2,
+     "comments": 0,
+     "saved": 1,
+     "skip_rate_pct": 35.0,
+     "avg_watch_s": 14.1
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "pensiya (pm, trial)",
+     "views": 413,
+     "shares": 1,
+     "comments": 0,
+     "saved": 1,
+     "skip_rate_pct": 27.7,
+     "avg_watch_s": 18.5
+    }
+   ],
+   "insight": "Gaz-import 624k (2,9% ulashish) hali yetakchi; 26-dek svet/gaz-2 14k atrofida, skip 30-34% — og'riqli mavzu o'zi yetmaydi, hook kuchi muhim. Pasport (V6, trial) 52k, eng past skip 19%. Shifokorlar/pensiya 1,4k/0,4k — zaif."
   }
  ]
 }
