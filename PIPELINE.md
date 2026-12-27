@@ -15,6 +15,14 @@ Har run Windsor statistikasidan profilda **eng ko'p uchgan** (ko'rish + ulashish
 o'shalarning mavzu turi, formati va dizayniga asoslab qiladi (hozir: kuyov/kelin yoshi, ko'chish, uy narxi, oylik, ajrim, Qo'shtepa).
 Geopolitika haftasiga 1–2 marta.
 
+## "SO'Z JANGI" seriyasi (muallif, 28-dek) — HAFTASIGA 1 ta (geopolitika kvotasiga kiradi)
+Namuna: `episodes/2026-12-23-soz-jangi` (Lukashenko vs Pashinyan, 27,9k ko'rish, 38,5 s tomosha = eng uzun, LEKIN ulashish 0,26%). Muallif: "radikalroq va tarqatishga sabab bo'lsin".
+- Ikki rahbar/davlat o'rtasidagi REAL ommaviy so'z to'qnashuvi, 3–5 raund, har iqtibos manbali (sana + nashr), tarjima mazmunan; to'qima iqtibos, haqorat qo'shish, tomon olish YO'Q.
+- Radikal = hook'da eng KESKIN real iqtibos (birinchi 2 s da) + qoida 6: "Bu bizga nima?" — O'zbekistonga to'g'ridan-to'g'ri bog'lanish (gaz, migrantlar, savdo, chegara, ODKB/EOII) videoning o'rtasida alohida raund sifatida.
+- Yakun: "Kim haq? 1 yoki 2 deb yozing" + ulashish CTA aniq guruhga ("…ni qo'llaydigan do'stingizga yuboring"). Seriya raqami: "So'z jangi #N" (obuna sababi).
+- Dizayn: V6 to'xtatilgani uchun V2 (bayroqlar, davlat porlashi, raund kartochkalari). Rahbar fotosi faqat muallif o'zi yuborgan bo'lsa; aks holda bayroq/silueti.
+- Mavzu tanlashda: oxirgi 30 kunda yangi bo'lgan to'qnashuv, faktlar tekshirilmasa — joylanmaydi.
+
 ## Rasmlar (barcha versiyalar; muallif, 20-dek)
 - Faqat **rasmiy manbalar**dan: davlat saytlari (gov.uz, president.uz, vazirliklar, hokimliklar, UzA, stat.uz), BMT/Jahon banki kabi xalqaro tashkilotlar,
   muzey/arxiv (LoC, milliy kutubxona). Sayt shartlari "manba ko'rsatilsa foydalanish mumkin" bo'lishi kerak; bo'lmasa — ochiq litsenziya (Wikimedia Commons PD/CC).
@@ -87,7 +95,7 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI. Eski "Plakat" (tekis ex
 ## Har bir run tartibi
 0. `state/log.json` o'qi: oxirgi postlar, mavzular, xatolar (`errors`). Oxirgi 7 kunda bo'lgan mavzuni takrorlama.
    **TAKROR TEKSHIRUVI (24-dek, muallif):** log faqat 18-dekdan boshlanadi, muallif undan oldin o'zi joylagan videolar unda YO'Q. Shuning uchun mavzu tanlashdan oldin
-   Windsor'dan `last_90dT` bo'yicha profildagi BARCHA media_caption'larni ol va variantni ular bilan solishtir. Bir xil ko'rsatkich (masalan ko'chish, kelin/kuyov yoshi, oylik, ajrim, umr,
+   Windsor'dan `last_30dT` bo'yicha (tarif faqat 30 kun beradi; muallif, 28-dek: undan eskisi o'xshash bo'lsa o'zi aytadi; takror/o'rinbosar postlarni muallif o'zi o'chiradi) profildagi BARCHA media_caption'larni ol va variantni ular bilan solishtir. Bir xil ko'rsatkich (masalan ko'chish, kelin/kuyov yoshi, oylik, ajrim, umr,
    vodoprovod, uy narxi, to'y) yangi raqam bilan bo'lsa ham TAKROR hisoblanadi — rad. Xato misol: 24-dek "ichki ko'chish" = 4-dek "Qashqadaryodan ketishyapti".
 1. Windsor `get_data` (connector `instagram`, account `17841473637311085`, fieldlar: timestamp, media_caption, media_views, media_reach,
    media_saved, media_shares, media_comments_count, media_like_count, media_reel_avg_watch_time, media_reel_skip_rate; `last_14dT`)
