@@ -100,6 +100,8 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI. Eski "Plakat" (tekis ex
 1. Windsor `get_data` (connector `instagram`, account `17841473637311085`, fieldlar: timestamp, media_caption, media_views, media_reach,
    media_saved, media_shares, media_comments_count, media_like_count, media_reel_avg_watch_time, media_reel_skip_rate; `last_14dT`)
    → statistikani `state/log.json` ga yoz. Ulashish/ko'rish nisbati eng yuqori mavzu turlariga og'irlik ber.
+   **OBUNA KUZATUVI (muallif, 28-dek):** shu bilan birga `date, follower_count_1d` (`last_7d`) va `followers_count` ni ol → log'dagi `stats` yozuviga
+   `followers_total` va `new_followers_by_day` qilib yoz (media_follows Reel'lar uchun kelmaydi).
 2. **3 ta variant** tayyorla (mavzu + raqamlar + to'liq skript), hammasi faktlari tekshirilgan. Ichidan **eng emotsional / eng radikal,
    xatosiz va silliq** chiqadiganini tanla. Tanlov sababini log'ga 1 qatorda yoz.
 3. **Faktlar qoidasi (muallif sharti):** har raqam rasmiy/ishonchli manbadan (stat.uz, cbu.uz, gov.uz, kun.uz, xalqaro tashkilotlar) va
@@ -112,6 +114,11 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI. Eski "Plakat" (tekis ex
    Hook radikal: aniq guruhga qaratilgan ("Nega toshkentliklar …?").
 5. Skript: hook "Nega …?" (ikki viloyat yoki aniq raqam), keyin "Xullas, …". 35–50 s. Raqamlar so'z bilan, "ming" ("bir ming" emas).
    Oxiri: savol + "Izohda yozing" + "Saqlab qo'ying va do'stingizga yuboring".
+   **OBUNA VA'DASI (muallif, 28-dek):** eng oxirgi jumla va oxirgi kadr (kartochka): "Obuna bo'ling — ertaga: <keyingi mavzu>".
+   Keyingi mavzuni shu run tanlab, log'ga `next_promise` (sana, slot, mavzu, seriya) qilib yozadi; keyingi run AVVAL shu va'dani bajaradi
+   (faktlar tasdiqlanmasa — shu seriyadagi eng yaqin mavzu, sababi log'da). Aniq mavzu bo'lmasa — seriya va'dasi ("ertaga yana bitta narx").
+   **RAQAMLI SERIYALAR:** har Reel bitta seriyaga kiradi va sarlavha/caption'da raqami bilan: "Narxlar #N" (bozordagi narx, go'sht formulasi),
+   "Biz vs qo'shnilar #N" (qo'shni davlat solishtiruvi), "So'z jangi #N", "Viloyatlar #N" (Hidden Origins viloyat statistikasi). N log'dan hisoblanadi.
 6. Ovoz: ElevenLabs `creative_generate_speech`, voice **Davronbek – Journalist** `agoC45V78njTIxYzwmSb`, model `eleven_v4`,
    `generations_count: 1`, prompt `[serious] …`. Bir marta; qayta urinma. `creative_get_flow_run_status` → mp3 yuklab ol,
    `media.words` ni `words.json` ga yoz → `python3 pipeline/words2wt.py words.json out/wt.json`; `ffmpeg -i voice.mp3 -ar 48000 -ac 1 out/voice2.wav`.
@@ -125,7 +132,8 @@ Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI. Eski "Plakat" (tekis ex
 
 ## Tavsif (caption)
 2–3 qisqa paragraf: hook savol + emoji, asosiy raqamlar, seriya qatori ("Hidden Origins — raqamlar ortidagi O'zbekiston" yoki "G'alati geografiya"/"Geopolitika"),
-savol + "Izohda yozing 👇", "📌 Saqlab qo'ying va do'stingizga yuboring", manba qatori, oxirida 5 ta heshteg.
+savol + "Izohda yozing 👇", "📌 Saqlab qo'ying va do'stingizga yuboring", "🔔 Obuna bo'ling — ertaga: <next_promise>", manba qatori, oxirida 5 ta heshteg.
+Seriya qatori raqam bilan: "Narxlar #N — raqamlar ortidagi O'zbekiston" va h.k.
 
 ## Joylash (Windsor `execute_action`: Instagram `17841473637311085` + YouTube `229675`)
 - Reel: `create_video_post`, `video_url`, `caption`, `thumb_offset` (hook kadri, ~2000 ms); `trial_params` faqat Trial navbatida.
@@ -155,5 +163,5 @@ savol + "Izohda yozing 👇", "📌 Saqlab qo'ying va do'stingizga yuboring", ma
 
 ## Haftalik review (yakshanba kechqurun)
 7 kunlik statistika: eng yaxshi/yomon 3 tadan post (ko'rish, ulashish/ko'rish %, saqlash, skip rate, o'rtacha tomosha), qaysi mavzu/versiya/hook ishladi,
-xatolar ro'yxati va tuzatishlar, keyingi hafta uchun 3–5 ta taklif. `state/reviews/<sana>.md` ga yoz; muallif bilan birga ko'rib chiqiladi.
+xatolar ro'yxati va tuzatishlar, OBUNA: haftalik yangi obunachilar (oldingi hafta bilan) va qaysi kun/videodan keyin ko'paygani, va'dalar bajarildimi, keyingi hafta uchun 3–5 ta taklif. `state/reviews/<sana>.md` ga yoz; muallif bilan birga ko'rib chiqiladi.
 Qoidalar faqat muallif tasdig'idan keyin o'zgartiriladi.
