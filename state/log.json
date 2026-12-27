@@ -1230,6 +1230,13 @@
    "error": "variantlarga 'A  ' prefiks qo'shilgani uchun 'A A Koreyada' chiqdi",
    "next": "make_quiz_story.py harfni o'zi qo'yadi — variantlarni harfsiz ber",
    "resolved": "2026-12-27 pm: joylashdan oldin qayta yasaldi"
+  },
+  {
+   "date": "2026-12-28",
+   "step": "Windsor'da ko'rinmayotgan Reel'lar",
+   "error": "Uy necha yil, Qurmonjon, Migrant puli, Eng kam oylik, Ichki ko'chish, Pasport V6 (+Temur, Osh narxi, Orol) Windsor javobida yo'q",
+   "next": "Muallif (28-dek): arxivlangan deb hisoblaydi. Arxivlangan media Windsor/API'da qaytmaydi — statistikasi yo'q deb hisobla, xato emas",
+   "resolved": "2026-12-28: sabab — arxiv (muallif)"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",

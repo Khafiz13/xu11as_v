@@ -59,13 +59,14 @@ Mavzular o'sha kelishilgan turlardan (pastdagi jadval), versiya mavzuga mos. Lek
 6. **Chet el mavzusi bo'lsa — doim O'zbekistonga bog'la (muallif, 23-dek).** Chet davlat/siyosat/dunyo solishtiruvi o'zi yetmaydi: hook va asosiy raqam
    tomoshabinning cho'ntagi yoki hayotiga tegsin ("bizga nima bo'ladi?"). Dalil: gaz (Xitoy→bizning gaz bosimi) 597k va 17,8k ulashish;
    So'z jangi (faqat chet siyosat) 31 s tomosha, lekin 10 ulashish; svet 1,6k, eng kam oylik 0,7k. 1-savolga "ha" faqat O'zbekistonga to'g'ridan-to'g'ri ta'sir bo'lsa.
+**MUALLIF, 28-dek (haftalik review'dan keyin):** go'sht darajasidagi MUHIM, har uyga tegadigan mavzular (bozordagi kundalik narx: un/non, piyoz-kartoshka, shakar kabi — "chetdan olyapmiz-u, narx oshyapti" + viloyatlar narxi + "Sizda necha pul?") va QO'SHNI DAVLATLAR bilan solishtirish ("biz vs qozoqlar", Pasport formulasi) ma'qullandi. Har raqam baribir tekshiriladi, 7 kun ichida takror yo'q.
 Namuna sifatida uchgan videolar: Kuyov yoshi 198k (7% ulashish), Qashqadaryodan ketish 133k, Kelin 102k, Qo'shtepa 85k, Uy narxi 81k, Oylik 55k, Ajrim 53k.
 RAD etilgan namunalar: osh narxi (farq 18%), tug'ilish (faqat Toshkent), chet eldan ko'chib kelganlar (begona, kichik sonlar), kredit, uy qurilishi, Orol.
 
 ## VERSIYALAR ALMASHINUVI (muallif, 25-dek: "bir versiyani ko'p ishlatyapsan, gaz versiyasidaqasini ham ko'p ishlat") — QAT'IY
 19–25-dekda deyarli faqat Hidden Origins va V6 chiqdi, V2 (gaz, eng ko'p uchgan) atigi 2 marta. Endi:
 - Har kuni 2 reeldan KAMIDA 1 tasi **V2** (gaz videosi dizayni). Dam olish rejasi (26–27-dek) — to'rttalasi V2, o'zgarmaydi.
-- Bir kundagi 2 reel bir xil versiyada bo'lmasin (V2 rejalashtirilgan kunlar bundan mustasno). V6 — haftasiga ko'pi bilan 1 ta, Hidden Origins — ko'pi bilan 4 ta.
+- Bir kundagi 2 reel bir xil versiyada bo'lmasin (V2 rejalashtirilgan kunlar bundan mustasno). **V6 TO'XTATILGAN (muallif, 28-dek: svet puli 1,8k, pensiya 0,4k, Pasport V6 20k < V2 54k) — muallif qayta ruxsat bermaguncha V6 ishlatilmaydi; dunyo/qo'shni solishtiruvi faqat V2 (`templates/v2_compare.py`).** Hidden Origins — ko'pi bilan 4 ta.
 - "Dunyo/qo'shnilar bilan solishtirish" mavzusi endi avvalo **V2**: `templates/v2_compare.py` (Pasport videosi: davlat qizil/O'zbekiston sariq porlash, bayroq, katta raqam, ustunlar, X li yo'l). Asl gaz namunasi: `episodes/2026-12-20-gaz-import/film.py`.
 - Mos kelganda V1, V3, V4, V5, V7 ham ishlatilsin. Mavzu tanlashdan oldin log'dagi oxirgi 6 postning `version` ini sanab chiq. Quyidagi jadval bilan zid kelsa — SHU bo'lim ustun.
 
