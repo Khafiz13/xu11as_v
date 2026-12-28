@@ -863,6 +863,42 @@
     "word_timing": "media.words",
     "note": "asl ovoz 56,6 s -> atempo 1.1 (51,5 s), wt vaqtlari /1.1"
    }
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "pm",
+   "slug": "2026-12-28-boylik",
+   "status": "posted",
+   "reel_type": "trial",
+   "trial": "SS_PERFORMANCE",
+   "media_id": "18084964667403552",
+   "posted_at": "2026-12-28T20:08+05:00",
+   "youtube": "posted",
+   "youtube_video_id": "0JlebDzGpQw",
+   "topic": "Aholi jon boshiga YaHM, 2026 yanvar–sentabr: Navoiy 140 mln, Toshkent sh. 114, Toshkent vil. 48 ... Qoraqalpog'iston 23,5, Surxondaryo 22 (6,5x); 14 hududdan 11 tasi o'rtacha 44,7 dan past; Navoiy = sanoatning 1/4 (yanvar–may)",
+   "topic_type": "Viloyat va hayot (statistika)",
+   "series": "Viloyatlar #1",
+   "version": "Hidden Origins (ho_main, shifokorlar film.py asosida)",
+   "variants": [
+    "A (tanlandi, 4/5): jon boshiga YaHM viloyatlar — shaxsan yo'q (daromad emas), viloyat ha, guruh+zarba ha (Navoiy vs Surxondaryo), farq ha (6,5x), ulashish ha ('biz vs ular', 11 hudud o'rtachadan past)",
+    "B (4/5, rad): Toshkent havo ifloslanishi (dekabr tumani) — shaharlar bo'yicha tekshirilgan raqam topilmadi, biz vs qo'shnilar bo'lsa V2 (ertalab V2 edi)",
+    "C (3/5, rad): 100 oilaga avtomobil — farq ~2x, shaxsan kam (25-dek ham rad)"
+   ],
+   "choice_reason": "Dushanba -> V8 emas (faqat shanba kechqurun). Ertalab V2 'Pul/narx' -> kechqurun boshqa tur va versiya (Hidden Origins, 25-dekdan beri yo'q). Geopolitika V2 shabloni -> bugun mumkin emas. YaHM last_30dT captionlarda yo'q (mediana oylik 19-dek — boshqa ko'rsatkich, oylik aytilmadi). Kechqurun -> TRIAL.",
+   "sources": [
+    "stat.uz/uz/matbuot-markazi/qo-mita-yangiliklar/70927 (03.11.2026, jon boshiga YaIM/YaHM yanvar–sentabr 2026)",
+    "stat.uz/uz/matbuot-markazi/qo-mita-yangiliklar/69107 (08.07.2026, sanoat yanvar–may: Navoiy 128,5 / 505,9 trln)"
+   ],
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-28-boylik/video.mp4",
+   "duration_s": 48.33,
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "v17OGRJ9BqSlBAXK1zjv",
+    "credits": 397,
+    "word_timing": "media.words"
+   },
+   "note": "Ovozda Qoraqalpog'iston 'yigirma uch' (aslida 23,5) — ekran va caption'da 23,5"
   }
  ],
  "stories": [
@@ -1124,6 +1160,20 @@
    "status": "posted",
    "media_id": "18087109514353034",
    "posted_at": "2026-12-28T09:01+05:00"
+  },
+  {
+   "file": "stories/2026-12-28-pm-q.jpg",
+   "fact": "SAVOL: Qaysi viloyatda 1 kishiga eng ko'p mahsulot yaratiladi? A Toshkent viloyati / B Navoiy / C Buxoro",
+   "status": "posted",
+   "media_id": "17962171995340512",
+   "posted_at": "2026-12-28T20:10+05:00"
+  },
+  {
+   "file": "stories/2026-12-28-pm-a.jpg",
+   "fact": "JAVOB: B — 140 mln (Toshkent vil. 48, Buxoro 37), stat.uz yanvar–sentabr 2026",
+   "status": "posted",
+   "media_id": "17876437089694231",
+   "posted_at": "2026-12-28T20:10+05:00"
   }
  ],
  "errors": [
@@ -1311,6 +1361,27 @@
    "error": "loudnorm yana 96 kHz aac chiqardi (mix.sh hali tuzatilmagan)",
    "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh ga loudnorm'dan keyin aresample=48000 — muallif qarori)",
    "resolved": "2026-12-28 am: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2026-12-28",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi ToolSearch'da yana topilmadi (pm)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-28 pm: push ishladi"
+  },
+  {
+   "date": "2026-12-28",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (pm)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2026-12-28 pm: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2026-12-28",
+   "step": "muhit",
+   "error": "pyshp/shapely o'rnatilmagan edi (ModuleNotFoundError: shapefile)",
+   "next": "run boshida: pip install pyshp shapely --break-system-packages",
+   "resolved": "2026-12-28 pm: o'rnatildi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -4359,6 +4430,235 @@
     "2026-12-27": 0
    },
    "note": "27-dek follower_count_1d=0 — kun hali yopilmagan bo'lishi mumkin. Go'sht 24 soatda 71,9k / 179 izoh (haftaning eng ko'p izohi); migrant (trial) ~12 soatda 15k; ulashish/ko'rish eng yuqori: mediana-oylik 2,5%, gaz-import 2,9%."
+  },
+  {
+   "taken_at": "2026-12-28T19:55+05:00",
+   "period": "last_14dT (19 media; last_30dT 29 media takror tekshiruvi uchun olindi)",
+   "media": [
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 119968,
+     "shares": 316,
+     "comments": 247,
+     "saved": 110,
+     "skip_rate_pct": 23.2,
+     "avg_watch_s": 29.4,
+     "share_pct": 0.26
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10434,
+     "shares": 81,
+     "comments": 2,
+     "saved": 26,
+     "skip_rate_pct": 26.1,
+     "avg_watch_s": 28.8,
+     "share_pct": 0.78
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uchquduq-uran",
+     "views": 36644,
+     "shares": 157,
+     "comments": 18,
+     "saved": 45,
+     "skip_rate_pct": 24.8,
+     "avg_watch_s": 26.3,
+     "share_pct": 0.43
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 24054,
+     "shares": 17,
+     "comments": 8,
+     "saved": 22,
+     "skip_rate_pct": 19.8,
+     "avg_watch_s": 27.2,
+     "share_pct": 0.07
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "mediana-oylik",
+     "views": 8341,
+     "shares": 219,
+     "comments": 10,
+     "saved": 11,
+     "skip_rate_pct": 23.4,
+     "avg_watch_s": 22.4,
+     "share_pct": 2.63
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 637202,
+     "shares": 18416,
+     "comments": 1736,
+     "saved": 900,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.1,
+     "share_pct": 2.89
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20149,
+     "shares": 178,
+     "comments": 29,
+     "saved": 29,
+     "skip_rate_pct": 28.7,
+     "avg_watch_s": 18.3,
+     "share_pct": 0.88
+    },
+    {
+     "date": "2026-12-21",
+     "slug": "svet-puli",
+     "views": 1839,
+     "shares": 18,
+     "comments": 2,
+     "saved": 4,
+     "skip_rate_pct": 29.6,
+     "avg_watch_s": 22.6,
+     "share_pct": 0.98
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 27968,
+     "shares": 73,
+     "comments": 26,
+     "saved": 57,
+     "skip_rate_pct": 24.6,
+     "avg_watch_s": 38.5,
+     "share_pct": 0.26
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 1954,
+     "shares": 33,
+     "comments": 18,
+     "saved": 3,
+     "skip_rate_pct": 31.9,
+     "avg_watch_s": 18.8,
+     "share_pct": 1.69
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "pensiya",
+     "views": 426,
+     "shares": 1,
+     "comments": 0,
+     "saved": 1,
+     "skip_rate_pct": 27.6,
+     "avg_watch_s": 18.7,
+     "share_pct": 0.23
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 41197,
+     "shares": 212,
+     "comments": 68,
+     "saved": 25,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1,
+     "share_pct": 0.51
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport-v2 (trial)",
+     "views": 54975,
+     "shares": 124,
+     "comments": 65,
+     "saved": 69,
+     "skip_rate_pct": 19.5,
+     "avg_watch_s": 22.9,
+     "share_pct": 0.23
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "shifokorlar",
+     "views": 1532,
+     "shares": 5,
+     "comments": 0,
+     "saved": 1,
+     "skip_rate_pct": 35.3,
+     "avg_watch_s": 13.9,
+     "share_pct": 0.33
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-2-qism (trial)",
+     "views": 17516,
+     "shares": 106,
+     "comments": 14,
+     "saved": 9,
+     "skip_rate_pct": 28.9,
+     "avg_watch_s": 16.7,
+     "share_pct": 0.61
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet",
+     "views": 14803,
+     "shares": 127,
+     "comments": 13,
+     "saved": 11,
+     "skip_rate_pct": 34.5,
+     "avg_watch_s": 21.7,
+     "share_pct": 0.86
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "migrant (trial)",
+     "views": 17893,
+     "shares": 66,
+     "comments": 12,
+     "saved": 15,
+     "skip_rate_pct": 22.7,
+     "avg_watch_s": 21.3,
+     "share_pct": 0.37
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 76657,
+     "shares": 162,
+     "comments": 191,
+     "saved": 27,
+     "skip_rate_pct": 24.9,
+     "avg_watch_s": 21.5,
+     "share_pct": 0.21
+    },
+    {
+     "date": "2026-12-28",
+     "slug": "kambagallik (am, ~16 soat)",
+     "views": 1130,
+     "shares": 1,
+     "comments": 7,
+     "saved": 2,
+     "skip_rate_pct": 32.9,
+     "avg_watch_s": 16.5,
+     "share_pct": 0.09
+    }
+   ],
+   "followers_total": 2293,
+   "new_followers_by_day": {
+    "2026-12-21": 414,
+    "2026-12-22": 55,
+    "2026-12-23": 55,
+    "2026-12-24": 42,
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 0
+   },
+   "insights": [
+    "Ertalabki kambag'allik 16 soatda 1,1k ko'rish, 1 ulashish, skip 33% — sust start (V2 ketma-ket 6-marta)",
+    "Go'sht 76,7k (izoh 191) — narx mavzusi ishlayapti; trial'lar (migrant 17,9k, gaz-2 17,5k) oddiylardan past; 27-dek yangi obunachi 0"
+   ]
   }
  ],
  "next_promise": {
@@ -4367,6 +4667,6 @@
   "topic": "Qo'shnilarda kambag'al kim hisoblanadi? — kambag'allik chegarasi/yashash minimumi so'mda: Qozog'iston, Qirg'iziston, Tojikiston vs O'zbekiston 715 ming (V2 v2_compare)",
   "series": "Biz vs qo'shnilar #N",
   "notes": "Videoning oxirgi jumlasi va kartochkasida va'da qilingan. Tekshirish kerak: KZ projitochniy minimum 2026 (kursiv.media ~64k tenge?) va KZ kambag'allik chegarasi = PMning 70% — qaysi biri solishtiriladi aniq yozilsin; KG 2026 (24.kg ~9 800 som, economist.kg); TJ. Tasdiqlanmasa — shu seriyadagi eng yaqin mavzu, sababi log'da.",
-  "also": "28-dek kechki run: ertalab V2 bo'ldi -> kechki reel V2 BO'LMASIN (versiyalar almashinuvi qoidasi)."
+  "also": "28-dek kechki run: Hidden Origins (Viloyatlar #1) joylandi; va'da o'zgarmadi — 29-dek ertalab V2 v2_compare kambag'allik qo'shnilar."
  }
 }
