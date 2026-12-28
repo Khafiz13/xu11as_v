@@ -824,6 +824,45 @@
     "word_timing": "media.words"
    },
    "caption": "Nega bir yilda 321 ming o'zbekistonlik Rossiyadagi ishidan ketdi? 🧳\n\n1-noyabr holatiga Rossiyada 715 ming o'zbekistonlik ishlayapti. Bir yil oldin 321 ming kishi ko'p edi.\nIsh uchun Rossiyaga kirishlar ham kamaydi: o'tgan yili 9 oyda 1 million 770 ming edi, bu yil 1 million 540 ming.\n\nEkspertlar aytishicha, qonunlar qattiqlashdi, hujjatlar qimmatlashdi. 1-yanvardan yangi qoida: migrant o'zi uchun ham, qaramog'idagi har bir oila a'zosi uchun ham oldindan to'lov qiladi. To'lamasa — patent bekor qilinadi.\n\nUnda qayerga? Sentabr holatiga Yevropada 258 ming o'zbekistonlik ishlagan, Qozog'istonda 84 ming, Turkiyada 72 ming, Koreyada 46 ming.\n\nRaqamlar ortidagi O'zbekiston\n\nSizning mahallangizdan Rossiyadan qaytganlar bormi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n\nManba: O'zbekiston Migratsiya agentligi — 1.11.2026 holatiga (UzA 22.12.2026, kun.uz 21.12.2026); Rossiyaga ish uchun kirishlar, yanvar–sentabr — Markaziy bank (UzA); yangi qoida — Rossiya federal qonuni 241-FZ, 26.07.2026 (dp.ru 05.12.2026); davlatlar — Migratsiya agentligi (gov.uz/migration, 17.09.2026). Raqamlar yaxlitlangan\n\n#migrant #rossiya #ozbekiston #patent #ish\n"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "am",
+   "slug": "2026-12-28-kambagallik",
+   "status": "posted",
+   "reel_type": "regular",
+   "media_id": "18036688100880387",
+   "posted_at": "2026-12-28T09:00+05:00",
+   "youtube_video_id": null,
+   "youtube_note": "ertalab YouTube'ga yuklanmaydi (Windsor limiti)",
+   "topic": "Kambag'allik chegarasi 2026: 715 000 so'm/kishi/oy (kuniga ~24 ming; 5 kishilik oila 3 575 000); 6 kg go'sht ham chiqmaydi (126 ming/kg); Jahon banki: 5 yilda 3,7 mln chiqdi, 2025 oxiri 2,2 mln qoldi; Samarqand 265, Farg'ona 239, Qashqadaryo 238, Andijon 214 ming; dekabrda parlamentda 'kambag'allik tugatildi' gapi va rasmiy izoh (o'ta kambag'allik, xalqaro mezon)",
+   "topic_type": "Pul / narx (Narxlar seriyasi)",
+   "series": "Narxlar #2 (#1 = 27-dek go'sht)",
+   "version": "V2 sun'iy yo'ldosh (go'sht film.py asosida: chegara raqami, oila ikonkalari, go'sht kvadratlari, Jahon banki ustunlari, viloyat xaritasi, rasmiy izoh kartochkalari)",
+   "variants": [
+    "A (tanlandi, 5/5): kambag'allik chegarasi 715 ming — shaxsan ha, viloyat ha (Samarqand 265k), guruh+zarba ha ('5 kishilik oila 3,6 mln topsa kambag'al emas'), farq ha (3,7 mln chiqdi vs 2,2 qoldi; 6 kg go'sht), ulashish ha (dekabrdagi 'tugatildi' gapi)",
+    "B (3/5, rad): un/non — bug'doyning ~99% Qozog'istondan (CBU), lekin un narxi KZ 252 tenge vs UZ ~6,5k so'm — farq kichik (qoida 4), viloyat narxi yo'q",
+    "C (2/5, rad): piyoz — ishlab chiqarish ehtiyojdan 400 ming t ko'p, noyabrda +20% (kun.uz 6.11) — farq kichik, guruh/zarba yo'q"
+   ],
+   "choice_reason": "Dushanba, ertalab -> V8 emas (faqat shanba kechqurun); next_promise yo'q edi. Oxirgi post migrant -> boshqa tur; 'go'sht darajasidagi har uyga tegadigan' + dekabrdagi qizg'in mavzu; last_30dT captionlarda kambag'allik yo'q.",
+   "sources": [
+    "spot.uz/oz/2026/03/05/minimal-consumption-costs (Statistika agentligi: MIX 2026 = 715 ming; 2021 440 ming)",
+    "kun.uz/en/news/2026/03/05/uzbekistan-updates-poverty-benchmark-monthly-minimum-set-at-uzs-715000",
+    "gazeta.uz/oz/2026/12/09/poverty-uzbekistan (chegara 715 ming, 9 oy 2026 3,6%, parlamentdagi gap)",
+    "zamon.uz/uz/2026/12/10/kambagallik-va-ekstremal-kambagallik... (Jahon banki 3,7 mln; rasmiy izoh)",
+    "spot.uz/oz/2025/12/31/poverty-rate va yuz.uz 2.01.2026 (2025: 2,2 mln; Samarqand 265, Farg'ona 239, Qashqadaryo 238, Andijon 214 ming)",
+    "go'sht 126 ming — MB Narx tahlili dekabr 2026 (27-dek epizod manbasi)"
+   ],
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-28-kambagallik/video.mp4",
+   "duration_s": "53.73",
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "9VetF88Vh7ZxkhfEj9n0",
+    "credits": 514,
+    "word_timing": "media.words",
+    "note": "asl ovoz 56,6 s -> atempo 1.1 (51,5 s), wt vaqtlari /1.1"
+   }
   }
  ],
  "stories": [
@@ -1071,6 +1110,20 @@
    "status": "posted",
    "media_id": "18261512209308457",
    "posted_at": "2026-12-27T20:27+05:00"
+  },
+  {
+   "file": "stories/2026-12-28-am-q.jpg",
+   "fact": "SAVOL: Qaysi viloyatda kambag'allar eng ko'p? A Farg'ona / B Samarqand / C Qashqadaryo",
+   "status": "posted",
+   "media_id": "18145555489623615",
+   "posted_at": "2026-12-28T09:01+05:00"
+  },
+  {
+   "file": "stories/2026-12-28-am-a.jpg",
+   "fact": "JAVOB: B — 265 ming (Farg'ona 239, Qashqadaryo 238), 2025 oxiri, spot.uz 31.12.2025",
+   "status": "posted",
+   "media_id": "18087109514353034",
+   "posted_at": "2026-12-28T09:01+05:00"
   }
  ],
  "errors": [
@@ -1237,6 +1290,27 @@
    "error": "Uy necha yil, Qurmonjon, Migrant puli, Eng kam oylik, Ichki ko'chish, Pasport V6 (+Temur, Osh narxi, Orol) Windsor javobida yo'q",
    "next": "Muallif (28-dek): arxivlangan deb hisoblaydi. Arxivlangan media Windsor/API'da qaytmaydi — statistikasi yo'q deb hisobla, xato emas",
    "resolved": "2026-12-28: sabab — arxiv (muallif)"
+  },
+  {
+   "date": "2026-12-28",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi ToolSearch'da topilmadi",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-28 am: push ishladi"
+  },
+  {
+   "date": "2026-12-28",
+   "step": "ovoz uzunligi",
+   "error": "bitta take 56,6 s chiqdi (qoida 35–50 s)",
+   "next": "skriptni ~105 so'zdan oshirma; bu safar atempo=1.1 bilan 51,5 s qilindi (qayta generatsiya qilinmadi)",
+   "resolved": "2026-12-28 am: tempo 1.1"
+  },
+  {
+   "date": "2026-12-28",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac chiqardi (mix.sh hali tuzatilmagan)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh ga loudnorm'dan keyin aresample=48000 — muallif qarori)",
+   "resolved": "2026-12-28 am: 48 kHz ga qayta kodlandi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -4070,6 +4144,229 @@
     }
    ],
    "note": "Kechagi gaz 2-qism (trial) 17k / 80 ulashish — 1-qismdan (629k) ancha past; bugungi go'sht 51k, 140 izoh (izoh/ko'rish yuqori). Trial pasport 54k, skip 19%. 22-dek reellar (migrant-puli, v8) API ro'yxatida yo'q."
+  },
+  {
+   "taken_at": "2026-12-28T08:55+05:00",
+   "period": "last_14dT (18 media; last_30dT 28 media takror tekshiruvi uchun olindi)",
+   "media": [
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 633931,
+     "shares": 18402,
+     "comments": 1734,
+     "saved": 900,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.1,
+     "share_pct": 2.9
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 119734,
+     "shares": 316,
+     "comments": 247,
+     "saved": 110,
+     "skip_rate_pct": 23.3,
+     "avg_watch_s": 29.4,
+     "share_pct": 0.26
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 71853,
+     "shares": 159,
+     "comments": 179,
+     "saved": 27,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 21.6,
+     "share_pct": 0.22
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport-v2 (trial)",
+     "views": 54689,
+     "shares": 124,
+     "comments": 65,
+     "saved": 68,
+     "skip_rate_pct": 19.5,
+     "avg_watch_s": 22.9,
+     "share_pct": 0.23
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 41146,
+     "shares": 212,
+     "comments": 68,
+     "saved": 25,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1,
+     "share_pct": 0.52
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uchquduq-uran",
+     "views": 36607,
+     "shares": 157,
+     "comments": 18,
+     "saved": 44,
+     "skip_rate_pct": 24.8,
+     "avg_watch_s": 26.3,
+     "share_pct": 0.43
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 27932,
+     "shares": 73,
+     "comments": 26,
+     "saved": 57,
+     "skip_rate_pct": 24.6,
+     "avg_watch_s": 38.5,
+     "share_pct": 0.26
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 23932,
+     "shares": 17,
+     "comments": 8,
+     "saved": 22,
+     "skip_rate_pct": 19.8,
+     "avg_watch_s": 27.2,
+     "share_pct": 0.07
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20146,
+     "shares": 178,
+     "comments": 29,
+     "saved": 29,
+     "skip_rate_pct": 28.7,
+     "avg_watch_s": 18.3,
+     "share_pct": 0.88
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-2-qism (trial)",
+     "views": 17428,
+     "shares": 106,
+     "comments": 14,
+     "saved": 9,
+     "skip_rate_pct": 28.9,
+     "avg_watch_s": 16.7,
+     "share_pct": 0.61
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "migrant (trial)",
+     "views": 15051,
+     "shares": 55,
+     "comments": 12,
+     "saved": 12,
+     "skip_rate_pct": 22.9,
+     "avg_watch_s": 20.8,
+     "share_pct": 0.37
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet",
+     "views": 14742,
+     "shares": 127,
+     "comments": 13,
+     "saved": 11,
+     "skip_rate_pct": 34.5,
+     "avg_watch_s": 21.7,
+     "share_pct": 0.86
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10429,
+     "shares": 81,
+     "comments": 2,
+     "saved": 26,
+     "skip_rate_pct": 26.1,
+     "avg_watch_s": 28.8,
+     "share_pct": 0.78
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "mediana-oylik",
+     "views": 8257,
+     "shares": 209,
+     "comments": 10,
+     "saved": 11,
+     "skip_rate_pct": 23.4,
+     "avg_watch_s": 22.4,
+     "share_pct": 2.53
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 1947,
+     "shares": 33,
+     "comments": 18,
+     "saved": 3,
+     "skip_rate_pct": 31.8,
+     "avg_watch_s": 18.8,
+     "share_pct": 1.69
+    },
+    {
+     "date": "2026-12-21",
+     "slug": "svet-puli",
+     "views": 1832,
+     "shares": 18,
+     "comments": 2,
+     "saved": 4,
+     "skip_rate_pct": 29.6,
+     "avg_watch_s": 22.6,
+     "share_pct": 0.98
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "shifokorlar",
+     "views": 1522,
+     "shares": 5,
+     "comments": 0,
+     "saved": 1,
+     "skip_rate_pct": 35.2,
+     "avg_watch_s": 14.0,
+     "share_pct": 0.33
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "pensiya (trial)",
+     "views": 422,
+     "shares": 1,
+     "comments": 0,
+     "saved": 1,
+     "skip_rate_pct": 27.6,
+     "avg_watch_s": 18.7,
+     "share_pct": 0.24
+    }
+   ],
+   "followers_total": 2276,
+   "new_followers_by_day": {
+    "2026-12-21": 414,
+    "2026-12-22": 55,
+    "2026-12-23": 55,
+    "2026-12-24": 42,
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 0
+   },
+   "note": "27-dek follower_count_1d=0 — kun hali yopilmagan bo'lishi mumkin. Go'sht 24 soatda 71,9k / 179 izoh (haftaning eng ko'p izohi); migrant (trial) ~12 soatda 15k; ulashish/ko'rish eng yuqori: mediana-oylik 2,5%, gaz-import 2,9%."
   }
- ]
+ ],
+ "next_promise": {
+  "date": "2026-12-29",
+  "slot": "am",
+  "topic": "Qo'shnilarda kambag'al kim hisoblanadi? — kambag'allik chegarasi/yashash minimumi so'mda: Qozog'iston, Qirg'iziston, Tojikiston vs O'zbekiston 715 ming (V2 v2_compare)",
+  "series": "Biz vs qo'shnilar #N",
+  "notes": "Videoning oxirgi jumlasi va kartochkasida va'da qilingan. Tekshirish kerak: KZ projitochniy minimum 2026 (kursiv.media ~64k tenge?) va KZ kambag'allik chegarasi = PMning 70% — qaysi biri solishtiriladi aniq yozilsin; KG 2026 (24.kg ~9 800 som, economist.kg); TJ. Tasdiqlanmasa — shu seriyadagi eng yaqin mavzu, sababi log'da.",
+  "also": "28-dek kechki run: ertalab V2 bo'ldi -> kechki reel V2 BO'LMASIN (versiyalar almashinuvi qoidasi)."
+ }
 }
