@@ -34,6 +34,7 @@ Namuna: `episodes/2026-12-23-soz-jangi` (Lukashenko vs Pashinyan, 27,9k ko'rish,
 Hech qaysi kun V8 kuni EMAS, ertalab ham, kechqurun ham V8 qilinmaydi. Run topshirig'ida "V8 kunimi" deb so'ralsa — javob doim YO'Q, odatdagi mavzu qilinadi. Shablon va namuna repoda arxiv sifatida qoladi; muallif so'ramasa qaytarma.
 
 ## SERIYA "BIZ VA QO'SHNILAR" (muallif, 29-dek) — haftasiga 2 qism: CHORSHANBA va YAKSHANBA ertalab, ODDIY reel
+**Seriya — ko'p formatlardan BITTASI, boshqalarini TO'XTATMAYDI (muallif, 29-dek).** Haftadagi 14 slotdan faqat 2 tasi seriya; qolgan 12 tasida barcha versiya va mavzu turlari odatdagidek aylanadi. OBUNA klipi va qism belgisi faqat seriya qismlarida, boshqa videolarga qo'yilmaydi.
 Maqsad — yangi obunachi. Bizda va qo'shnilarda (Qozog'iston, Qirg'iziston, Tojikiston, Rossiya) bir xil narsa qancha. Har qism yolg'iz o'zi ham kuchli bo'lsin (kelin/kuyov seriyasida 3-qism atigi 4,9k edi).
 - Dizayn: V2, `templates/v2_compare.py`. `SERIYA = ("BIZ VA QO'SHNILAR", N)` — tepada oltin belgi. Muqova (thumb_offset) hook kadri: belgi + katta raqam ko'rinsin.
 - Tartib: HOOK (≤4 s) → OBUNA klipi (3 s) → asosiy qism → savol → keyingi qism e'loni.
