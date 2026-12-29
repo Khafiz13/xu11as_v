@@ -32,7 +32,7 @@ Namuna: `episodes/2026-12-23-soz-jangi` (Lukashenko vs Pashinyan, 27,9k ko'rish,
 
 ## V8 "Afsona" navbati (muallif, 23-dek yangilandi): HAFTASIGA 1 ta, faqat SHANBA kechqurun
 - Sabab: Temur 2 010, Qurmonjon 733 ko'rish, skip rate 40–43% (boshqalardan yomon). Shuning uchun kun ora EMAS, haftasiga 1 ta.
-- V8 faqat SHANBA kuni, KECHKI slotda va HAR DOIM TRIAL (26-dek, 2-yan, 9-yan...). Boshqa kunlarda va ertalabki runda V8 YO'Q.
+- V8 faqat SHANBA kuni, KECHKI slotda va HAR DOIM TRIAL (keyingisi 9-yanvar; 2-yanvarda V8 YO'Q — muallif, 29-dek). Boshqa kunlarda va ertalabki runda V8 YO'Q.
   Shanba ertalabki slot — odatdagi mavzu (MAVZU TANLASH qoidasi bilan).
 - Seriya: "HAR XALQ TARIXIDAGI ENG ZO'R ODAM", har qism boshqa davlat. Davlat tanlash: avval oxirgi V8 postlar izohlarida eng ko'p so'ralgan davlat (Windsor comments),
   bo'lmasa O'zbekiston auditoriyasiga qiziq davlat. Qahramon — kamida 100 yil oldin vafot etgan tarixiy shaxs (hozirgi siyosatchi/rahbar YO'Q). Raqamli qism nomi: "N-qism: <Davlat>".
@@ -50,6 +50,21 @@ Namuna: gaz-import (V2) — "bizda bor edi / to'layapmiz, endi yo'q": har uyga t
 3. 27-dek ertalab — GO'SHT: "Nega go'shtni Hindistondan olyapmiz-u, narxi baribir oshyapti?" Import 5 yilda 7,2x (spot 24.11); suyaksiz mol go'shti yiliga +17,3%, qo'y +19,4% (spot 10.12). 130 ming so'm — PROGNOZ, haqiqiy narx deb yozma.
 4. 27-dek kechqurun — MIGRANT: "Nega bir yilda 321 ming o'zbek Rossiyadagi ishidan ketdi?" 1.11.2026 da 715 ming, −31% (anhor.uz). Jo'natilgan pul miqdori mavzusi EMAS (22-dek takror). Deport 143 ming — BARCHA xorijliklar, faqat o'zbeklar deb yozma.
 Har raqam joylashdan oldin manbada qayta tekshiriladi, TAKROR TEKSHIRUVI amal qiladi. Tasdiqlanmasa — shu ruhdagi boshqa og'riqli mavzu (uyga tegadigan). Sabablarni manbasiz aytma, hech kimni ayblama.
+
+## BAYRAM REJASI 30-dek 2026 – 3-yan 2027 (muallif, 29-dek: "og'riqli mavzular ko'proq") — shu kunlari mavzu tanlash o'rniga SHU
+Ertalab ODDIY, kechqurun TRIAL. **2-yanvar (shanba) kechqurun V8 YO'Q, 9-yanvarga surildi.** Har kuni kamida 1 tasi V2, ikkinchisi boshqa versiya.
+1. 30-dek ertalab — NARXLAR: "7% deyishadi, lekin sizning cho'ntagingizda-chi?" Noyabr yillik inflyatsiya 7%, benzin +19,6%, tuxum +13,2% (kun.uz 8.12); suyaksiz mol go'shti +17,3%, qo'y +19,4% (spot 10.12). Go'sht videosidagi so'm narxlarini takrorlama. V2.
+2. 30-dek kechqurun — DASTURXON: Yangi yil dasturxoni necha pul? So'rovda ko'pchilik 1–3 mln, ayrimlar 4 mln (spot 25.12); o'tgan yil bitta do'kon hisobi 0,9–1 mln (anhor). Bu ikki raqam usuli HAR XIL — "shuncha oshdi" deb solishtirma. Yashash minimumi 715 ming bilan yonma-yon qo'yish mumkin.
+3. 31-dek ertalab — DORI: dorixonalar ustamani 10% dan 3 baravargacha oshirgan: 166 222 holat, 2,18 mlrd so'm ortiqcha olingan, 281 dan ortiq dorixona (Raqobat qo'mitasi, spot 30.11). Dorixona nomi aytilmaydi. V2.
+4. 31-dek kechqurun — 1-YANVARDAN cho'ntakda nima o'zgaradi: nasiya 12 oydan oshmaydi, chetdan tovar to'lovi 30% -> 20% va h.k. (kun.uz 24.12, spot 24.12). Faqat kuchga kirgani tasdiqlanganlari, "taklif"larni qonun deb yozma.
+5. 1-yan ertalab — KONTRAKT: Toshkent yuridik univ. bakalavr 22,5 mln, magistr 18,6 -> 24,4 mln (aniq.uz); O'zMU 8,1–12,4 mln (infoedu). O'rtacha/mediana oylikka nisbatan ko'rsat. V2.
+6. 1-yan kechqurun — YILNING BIRINCHI CHAQALOQLARI viloyatlar bo'yicha (2026: 1 094 ta, Farg'ona 138, Sirdaryo 19). FAQAT 1-yan 2027 yangi raqami chiqqan bo'lsa; chiqmasa — boshqa og'riqli viloyat mavzusi. Hidden Origins.
+7. 2-yan ertalab — QOZOG'ISTON RUXSATNOMASI (QazETA): 1-yan Ostona va Olmaota aeroportlari, 1-mart boshqa punktlar, 1-iyul majburiy (spot 24.12). Narxi va kimga tegishini tekshir. V2.
+8. 2-yan kechqurun — VILOYATLAR mavzusi (muallif tanladi): 14 hudud, og'riqli ko'rsatkich, 3 variantdan >= 4/5. TAKROR TEKSHIRUVI majburiy. Hidden Origins.
+9. 3-yan ertalab — HAVO: Toshkent havosini nima zaharlayapti? Yoqilg'i yoqish 54–57%, chang 22–28% (anhor 27.12); 1-dek PM2.5 97 mkg (oblakouz). Yillik manba ulushi boshqacha (chang 36%) — davrini ayt. V2.
+10. 3-yan kechqurun — YOSHLAR ISHSIZLIGI: 15–24 yoshda 11,4%, umumiy 4,6% (2025, ETF 07.2026); 342 ming ishsiz yosh. Yangiroq raqam bo'lsa shuni ol.
+Har raqam joylashdan oldin manbada qayta tekshiriladi; tasdiqlanmasa — shu ruhdagi boshqa og'riqli mavzu. Hech kimni ayblama, sababni manbasiz aytma.
+"So'z jangi" haftalik qismi shu kunlarga to'g'ri kelsa — og'riqli mavzuni emas, 3-yan kechqurungi slotni oladi.
 
 ## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
 - Har kuni 2 Reel (muallif, 22-dek QAT'IY): **ERTALAB — ODDIY** (trial_params BERILMAYDI), **KECHQURUN — TRIAL** (`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`).
