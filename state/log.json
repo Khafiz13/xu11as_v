@@ -4945,6 +4945,238 @@
     "2026-12-28": 0
    },
    "insight": "28-dek ikkala post (kambag'allik 1,3k, YaHM 1,2k) ~1 sutkada juda past, skip 32–33% — umumiy/abstrakt raqamlar ishlamadi; go'sht (aniq narx, viloyat) 77,8k va 195 izoh. Gaz 641k. 28-dek follower_count_1d=0 (ehtimol hali to'liq emas)."
+  },
+  {
+   "taken_at": "2026-12-29T19:50+05:00",
+   "period": "last_30dT (26 media; 14 kunlik + takror tekshiruvi)",
+   "media": [
+    {
+     "date": "2026-11-30",
+     "slug": "umr",
+     "views": 29442,
+     "shares": 741,
+     "share_pct": 2.52
+    },
+    {
+     "date": "2026-11-30",
+     "slug": "er-xotin yosh farqi",
+     "views": 4895,
+     "shares": 18,
+     "share_pct": 0.37
+    },
+    {
+     "date": "2026-11-30",
+     "slug": "vodoprovod",
+     "views": 15902,
+     "shares": 134,
+     "share_pct": 0.84
+    },
+    {
+     "date": "2026-12-02",
+     "slug": "ajrim",
+     "views": 57317,
+     "shares": 4522,
+     "share_pct": 7.89
+    },
+    {
+     "date": "2026-12-03",
+     "slug": "xorijga ko'chish",
+     "views": 4440,
+     "shares": 61,
+     "share_pct": 1.37
+    },
+    {
+     "date": "2026-12-04",
+     "slug": "qashqadaryodan ketish",
+     "views": 172187,
+     "shares": 7027,
+     "share_pct": 4.08,
+     "skip_rate_pct": 21.9,
+     "avg_watch_s": 29.7
+    },
+    {
+     "date": "2026-12-06",
+     "slug": "uy narxi",
+     "views": 82300,
+     "shares": 4315,
+     "share_pct": 5.24,
+     "skip_rate_pct": 31.3,
+     "avg_watch_s": 23.2
+    },
+    {
+     "date": "2026-12-08",
+     "slug": "to'ylar",
+     "views": 18409,
+     "shares": 147,
+     "share_pct": 0.8
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 120550,
+     "shares": 316,
+     "share_pct": 0.26,
+     "skip_rate_pct": 23.2,
+     "avg_watch_s": 29.4
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10451,
+     "shares": 81,
+     "share_pct": 0.78
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uchquduq-uran",
+     "views": 36712,
+     "shares": 157,
+     "share_pct": 0.43
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 24359,
+     "shares": 17,
+     "share_pct": 0.07
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "mediana-oylik",
+     "views": 8483,
+     "shares": 219,
+     "share_pct": 2.58
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 645310,
+     "shares": 18487,
+     "share_pct": 2.86,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.1
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20174,
+     "shares": 178,
+     "share_pct": 0.88,
+     "skip_rate_pct": 28.7,
+     "avg_watch_s": 18.3
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 28032,
+     "shares": 73,
+     "share_pct": 0.26,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 38.4
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 1992,
+     "shares": 33,
+     "share_pct": 1.66,
+     "skip_rate_pct": 31.9,
+     "avg_watch_s": 18.9
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 41263,
+     "shares": 212,
+     "share_pct": 0.51,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport-v2 (trial)",
+     "views": 55474,
+     "shares": 124,
+     "share_pct": 0.22,
+     "skip_rate_pct": 19.6,
+     "avg_watch_s": 22.9
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-2-qism (trial)",
+     "views": 17613,
+     "shares": 107,
+     "share_pct": 0.61,
+     "skip_rate_pct": 28.9,
+     "avg_watch_s": 16.7
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet",
+     "views": 14873,
+     "shares": 127,
+     "share_pct": 0.85,
+     "skip_rate_pct": 34.5,
+     "avg_watch_s": 21.7
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "migrant (trial)",
+     "views": 19225,
+     "shares": 68,
+     "share_pct": 0.35,
+     "skip_rate_pct": 23.0,
+     "avg_watch_s": 21.4
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 78170,
+     "shares": 166,
+     "share_pct": 0.21,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 21.5
+    },
+    {
+     "date": "2026-12-28",
+     "slug": "boylik (trial)",
+     "views": 1503,
+     "shares": 1,
+     "share_pct": 0.07,
+     "skip_rate_pct": 32.7,
+     "avg_watch_s": 13.0
+    },
+    {
+     "date": "2026-12-28",
+     "slug": "kambagallik",
+     "views": 1398,
+     "shares": 1,
+     "share_pct": 0.07,
+     "skip_rate_pct": 34.1,
+     "avg_watch_s": 15.7
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "yashash-minimumi",
+     "views": 26577,
+     "shares": 109,
+     "share_pct": 0.41,
+     "skip_rate_pct": 21.0,
+     "avg_watch_s": 20.5,
+     "comments": 183
+    }
+   ],
+   "followers_total": 2310,
+   "new_followers_by_day": {
+    "2026-12-22": 55,
+    "2026-12-23": 55,
+    "2026-12-24": 42,
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 0
+   },
+   "notes": "28-dek ikkala post (boylik trial 1,5k, kambag'allik 1,4k) keskin past, o'sha kuni yangi obunachi 0; 29-dek yashash minimumi 12 soatda 26,6k va 183 izoh (rekord darajada izoh/ko'rish). Go'sht 78k ga chiqdi (2 kunda)."
   }
  ],
  "next_promise": {
