@@ -939,6 +939,45 @@
     "word_timing": "media.words",
     "note": "46,3 s, tempo o'zgartirilmadi; '—' tokenlari wt'dan filtrlandi"
    }
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "pm",
+   "slug": "2026-12-29-suv-tarifi",
+   "status": "posted",
+   "reel_type": "trial",
+   "media_id": "18183403792451498",
+   "posted_at": "2026-12-29T20:00+05:00",
+   "youtube_video_id": "2cgkPsQWU4s",
+   "topic": "Ichimlik suvi tarifi (aholi, 1 kub, QQSsiz): Toshkent sh. 1 400, Toshkent vil. 3 100, Qashqadaryo 6 000 (20.11.2026 dan; suv+kanalizatsiya 12 000, 2023 oxiri 3 000 -> 4x), Surxondaryo 6 800 (~5x Toshkent); 10 kub: 24 ming vs 120 ming; Andijon noyabrda +51,5%; sabab (O'zsuvta'minot): svet 450->1 100, 200 km quvur; 1.01.2027 dan tarifni VM komissiyasi yagona asosda belgilaydi",
+   "topic_type": "Viloyat va hayot (pul/kommunal)",
+   "series": "Viloyatlar #2",
+   "version": "Hidden Origins (ho_main, boylik film.py asosida; 4 hudud bo'yalgan, qolganlari bo'yalmagan — 14 hudud uchun rasmiy tarif topilmadi)",
+   "variants": [
+    "A (tanlandi, 5/5): suv tarifi viloyatlarda — shaxsan ha (har uy to'laydi), viloyat ha, guruh+zarba ha ('surxondaryoliklar'), farq ha (~5x), ulashish ha (adolatsizlik)",
+    "B (3/5, rad): taksi narxi 20–30% oshdi (Raqobat qo'mitasi 24.12) — farq kichik, manbalar zid (spot 10–20%, daryo 20–30%), viloyat yo'q",
+    "C (4/5, rad): ro'yxat 2026 — Toshkent sh. aholisining 596 mingi boshqa joyda tug'ilgan (Qashqadaryodan 81 ming) — 4-dek ko'chish bilan bir xil ko'rsatkich (TAKROR)"
+   ],
+   "choice_reason": "Dushanba kechqurun, V8 to'xtatilgan -> odatdagi mavzu. Ertalab V2 qo'shnilar (pul) -> kechqurun boshqa tur (viloyat) va boshqa versiya (HO). Vodoprovod (30-noy) — ulanish, bu — narx: boshqa ko'rsatkich. Ertalabki videodagi 'ertaga: bozordagi narx' va'dasi 30-dek rejasidagi jarimalar bilan to'qnashadi; bu video ertangi va'dani jarimalarga to'g'riladi.",
+   "sources": [
+    "uza.uz/posts/931217 (2.11.2026: Toshkent 1 400, Surxondaryo 6 800, svet narxi, 200 km quvur, 1.01.2027 komissiya)",
+    "darakchi.uz/ru/219888 (5.11.2026: Qashqadaryo 6 000+6 000 QQSsiz, 20.11 dan)",
+    "spot.uz/oz/2026/12/07/price-november (noyabr: Qashqadaryo +84,6%, Andijon +51,5%)",
+    "calk.uz/uz/calculator/suv (10.09.2026 holati, tekshiruv uchun: Qashqadaryo 7 280 QQS bilan = 6 500)",
+    "gazeta.uz/oz/2026/09/22/tariffs (Toshkent vil. 3 100)",
+    "aktualno.uz 14.12.2023 (Qashqadaryo 2 000+1 000 -> 2 500+1 500)",
+    "gazeta.uz/uz/2023/11/25/water (Toshkent sh. 1 400 + 1 000)"
+   ],
+   "calc": "6 800/1 400=4,86 ('deyarli 5'); 12 000/6 500=1,846 = IPC +84,6% (mos); 12 000/3 000=4; 10 kub: 10x2 400=24 000, 10x12 000=120 000",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-29-suv-tarifi/video.mp4",
+   "duration_s": "48.8",
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "iXkPfGWNpnnGmodXwLhF",
+    "credits": 396,
+    "note": "46,2 s, 103 so'z, tempo o'zgartirilmadi"
+   }
   }
  ],
  "stories": [
@@ -1228,6 +1267,20 @@
    "status": "posted",
    "media_id": "17880526353638941",
    "posted_at": "2026-12-29T09:22+05:00"
+  },
+  {
+   "file": "stories/2026-12-29-pm-q.jpg",
+   "fact": "SAVOL: Surxondaryoda 1 kub ichimlik suvi necha pul? A 1 400 / B 3 100 / C 6 800",
+   "status": "posted",
+   "media_id": "17983636959169029",
+   "posted_at": "2026-12-29T20:03+05:00"
+  },
+  {
+   "file": "stories/2026-12-29-pm-a.jpg",
+   "fact": "JAVOB: C — 6 800 so'm (O'zsuvta'minot, UzA 2.11.2026); Toshkent sh. 1 400",
+   "status": "posted",
+   "media_id": "18134669086882254",
+   "posted_at": "2026-12-29T20:03+05:00"
   }
  ],
  "errors": [
@@ -1457,6 +1510,27 @@
    "error": "push'dan keyin ~105 s 404",
    "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
    "resolved": "2026-12-29 am: 200 video/mp4"
+  },
+  {
+   "date": "2026-12-29",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi yo'q (pm)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-29 pm: push ishladi"
+  },
+  {
+   "date": "2026-12-29",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (pm)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2026-12-29 pm: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2026-12-29",
+   "step": "va'da to'qnashuvi",
+   "error": "29-dek ertalabki video 'ertaga: bozordagi yana bitta narx (Narxlar #3)' deb va'da qildi, PIPELINE bayram rejasida 30-dek ertalab — JARIMALAR (Biz va qo'shnilar 1-qism)",
+   "next": "Kechki video 'ertaga: jarimalar bizda va qo'shnilarda' dedi; 30-dek ertalab reja bo'yicha jarimalar. Narxlar #3 — 4-yan NARXLAR qismi. Ertalabki run va'dani rejaga qarab yozsin",
+   "resolved": "2026-12-29 pm: next_promise jarimalarga to'g'rilandi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -5182,8 +5256,8 @@
  "next_promise": {
   "date": "2026-12-30",
   "slot": "am",
-  "topic": "bozordagi yana bitta narx (aniq mahsulot keyingi run tanlaydi: go'sht formulasi — chetdan olyapmiz-u narx oshyapti + viloyatlar narxi + 'Sizda necha pul?')",
-  "series": "Narxlar #3",
-  "notes": "Videoda 'ertaga: bozordagi yana bitta narx' deb va'da qilindi. Faktlar tasdiqlanmasa — Narxlar seriyasidagi eng yaqin mahsulot, sababi log'da."
+  "topic": "Biz va qo'shnilar · 1-qism: JARIMALAR (PIPELINE bayram rejasi 1-band)",
+  "series": "Biz va qo'shnilar #1 (seriya)",
+  "notes": "29-dek kechki videoda 'Obuna bo'ling — ertaga: jarimalar bizda va qo'shnilarda' deb aytildi. Narxlar #3 (bozordagi narx) 4-yanvar NARXLAR qismida."
  }
 }
