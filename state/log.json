@@ -899,6 +899,46 @@
     "word_timing": "media.words"
    },
    "note": "Ovozda Qoraqalpog'iston 'yigirma uch' (aslida 23,5) — ekran va caption'da 23,5"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "am",
+   "slug": "2026-12-29-yashash-minimumi",
+   "status": "posted",
+   "reel_type": "regular",
+   "media_id": "18125368118006026",
+   "posted_at": "2026-12-29T09:20+05:00",
+   "youtube_video_id": null,
+   "youtube_note": "ertalab YouTube'ga yuklanmaydi (Windsor limiti)",
+   "topic": "Yashash minimumi so'mda (1 kishiga oyiga): O'zbekiston 715 ming (MIX 2026), Qirg'iziston 1,4 mln (9 890 som, III chorak 2026), Qozog'iston 1,9 mln (72 791 tenge, III chorak 2026), Rossiya 2,8 mln (18 939 rubl, 2026); Rossiyada 1 oy = bizda 4 oy",
+   "topic_type": "Biz vs qo'shnilar (pul)",
+   "series": "Biz vs qo'shnilar #1",
+   "version": "V2 sun'iy yo'ldosh (templates/v2_compare.py asosida: davlat qizil/O'zb sariq, bayroqlar, katta raqam, 4 ustun)",
+   "variants": [
+    "A (tanlandi, 5/5): next_promise — qo'shnilarda yashash minimumi; shaxsan ha (pul), biz vs ular ha, guruh+zarba ha ('qozoqlarda 1,9 mln topsang kambag'al'), farq ha (2,7x KZ, 3,9x RU), ulashish ha",
+    "B (3/5, rad): un/non narxi qo'shnilar bilan — farq kichik (28-dek tekshiruvi), viloyat narxi yo'q",
+    "C (3/5, rad): o'rtacha oylik biz vs qo'shnilar — 20-dek benzin-oylik va 19-dek mediana oylik bilan takror"
+   ],
+   "choice_reason": "Seshanba, ertalab -> V8 emas. next_promise (28-dek video oxirida va'da qilingan) bajarildi. 28-dek kambag'allik bilan bog'liq, lekin burchak boshqa (qo'shnilar solishtiruvi) va va'da qoidasi ustun. Oxirgi post Hidden Origins -> V2. Tojikiston ishonchli 2026 raqami topilmadi -> chiqarildi. KG uchun 'kambag'al' da'vosi qilinmadi (faqat KZ hook'da).",
+   "sources": [
+    "kun.uz/spot.uz 5.03.2026 (MIX 715 ming)",
+    "24.kg/en/article/subsistence-minimum-rises-by-just-17-soms-in-3-months-in-kyrgyzstan (9 890,28 som, III chorak 2026, 16.10.2026)",
+    "nur.kz/nurfin/economy/2437288 (72 791 tenge, III chorak 2026, 2.10.2026)",
+    "rbc.ru, iz.ru 30.09.2025 (RF 2026: 18 939 rubl)",
+    "zamin.uz 26.12.2026 (CBU: USD 12 186,46; RUB 148,52)",
+    "economist.kg 25.12.2026 (NBKR: USD 87,45; KZT 0,1913 som) + mybuh.kz (NBK USD 459,23) -> 1 tenge ~26,6 so'm, 1 som ~139 so'm"
+   ],
+   "calc": "KG 9890x139,35=1,378 mln; KZ 72791x26,55=1,93 mln; RU 18939x148,52=2,81 mln; RU/UZ=3,9; KZ/UZ=2,7",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-29-yashash-minimumi/video.mp4",
+   "duration_s": "48.2",
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "5i1pOR5GWFAwA9kUx652",
+    "credits": 411,
+    "word_timing": "media.words",
+    "note": "46,3 s, tempo o'zgartirilmadi; '—' tokenlari wt'dan filtrlandi"
+   }
   }
  ],
  "stories": [
@@ -1174,6 +1214,20 @@
    "status": "posted",
    "media_id": "17876437089694231",
    "posted_at": "2026-12-28T20:10+05:00"
+  },
+  {
+   "file": "stories/2026-12-29-am-q.jpg",
+   "fact": "SAVOL: Qozog'istonda yashash minimumi so'mda qancha? A 1,1 mln / B 1,9 mln / C 3 mln",
+   "status": "posted",
+   "media_id": "17939861688145442",
+   "posted_at": "2026-12-29T09:22+05:00"
+  },
+  {
+   "file": "stories/2026-12-29-am-a.jpg",
+   "fact": "JAVOB: B — 1,9 mln (72 791 tenge, BNS III chorak 2026); bizda 715 ming",
+   "status": "posted",
+   "media_id": "17880526353638941",
+   "posted_at": "2026-12-29T09:22+05:00"
   }
  ],
  "errors": [
@@ -1382,6 +1436,27 @@
    "error": "pyshp/shapely o'rnatilmagan edi (ModuleNotFoundError: shapefile)",
    "next": "run boshida: pip install pyshp shapely --break-system-packages",
    "resolved": "2026-12-28 pm: o'rnatildi"
+  },
+  {
+   "date": "2026-12-29",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi ToolSearch'da topilmadi",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-29 am: push ishladi"
+  },
+  {
+   "date": "2026-12-29",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (mix.sh hali tuzatilmagan)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2026-12-29 am: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2026-12-29",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~105 s 404",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2026-12-29 am: 200 video/mp4"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -4659,14 +4734,224 @@
     "Ertalabki kambag'allik 16 soatda 1,1k ko'rish, 1 ulashish, skip 33% — sust start (V2 ketma-ket 6-marta)",
     "Go'sht 76,7k (izoh 191) — narx mavzusi ishlayapti; trial'lar (migrant 17,9k, gaz-2 17,5k) oddiylardan past; 27-dek yangi obunachi 0"
    ]
+  },
+  {
+   "taken_at": "2026-12-29T09:00+05:00",
+   "period": "last_30dT (25 media; 14 kunlik + takror tekshiruvi)",
+   "media": [
+    {
+     "date": "2026-11-30",
+     "slug": "umr (Farg'ona/Andijon)",
+     "views": 29431,
+     "shares": 741,
+     "share_pct": 2.52
+    },
+    {
+     "date": "2026-11-30",
+     "slug": "er-xotin yosh farqi",
+     "views": 4894,
+     "shares": 18,
+     "share_pct": 0.37
+    },
+    {
+     "date": "2026-11-30",
+     "slug": "vodoprovod",
+     "views": 15897,
+     "shares": 134,
+     "share_pct": 0.84
+    },
+    {
+     "date": "2026-12-02",
+     "slug": "ajrim",
+     "views": 57234,
+     "shares": 4521,
+     "share_pct": 7.9
+    },
+    {
+     "date": "2026-12-03",
+     "slug": "xorijga ko'chish",
+     "views": 4439,
+     "shares": 61,
+     "share_pct": 1.37
+    },
+    {
+     "date": "2026-12-04",
+     "slug": "qashqadaryodan ketish",
+     "views": 171539,
+     "shares": 7013,
+     "share_pct": 4.09
+    },
+    {
+     "date": "2026-12-06",
+     "slug": "uy narxi",
+     "views": 82267,
+     "shares": 4315,
+     "share_pct": 5.25
+    },
+    {
+     "date": "2026-12-08",
+     "slug": "to'ylar",
+     "views": 18408,
+     "shares": 147,
+     "share_pct": 0.8
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 120243,
+     "shares": 316,
+     "skip_rate_pct": 23.2,
+     "avg_watch_s": 29.4,
+     "share_pct": 0.26
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10442,
+     "shares": 81,
+     "share_pct": 0.78
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uchquduq-uran",
+     "views": 36680,
+     "shares": 157,
+     "share_pct": 0.43
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 24227,
+     "shares": 17,
+     "share_pct": 0.07
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "mediana-oylik",
+     "views": 8406,
+     "shares": 219,
+     "share_pct": 2.61
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 641382,
+     "shares": 18470,
+     "comments": 1743,
+     "saved": 902,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.1,
+     "share_pct": 2.88
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20160,
+     "shares": 178,
+     "share_pct": 0.88
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 27996,
+     "shares": 73,
+     "avg_watch_s": 38.5,
+     "share_pct": 0.26
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 1971,
+     "shares": 33,
+     "share_pct": 1.67
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 41230,
+     "shares": 212,
+     "share_pct": 0.51
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport-v2 (trial)",
+     "views": 55206,
+     "shares": 124,
+     "skip_rate_pct": 19.5,
+     "share_pct": 0.22
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-2-qism (trial)",
+     "views": 17582,
+     "shares": 107,
+     "skip_rate_pct": 28.8,
+     "share_pct": 0.61
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet",
+     "views": 14831,
+     "shares": 127,
+     "skip_rate_pct": 34.5,
+     "share_pct": 0.86
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "migrant (trial)",
+     "views": 18662,
+     "shares": 68,
+     "skip_rate_pct": 22.8,
+     "share_pct": 0.36
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 77805,
+     "shares": 166,
+     "comments": 195,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 21.5,
+     "share_pct": 0.21
+    },
+    {
+     "date": "2026-12-28",
+     "slug": "kambagallik",
+     "views": 1307,
+     "shares": 1,
+     "comments": 7,
+     "skip_rate_pct": 33.2,
+     "avg_watch_s": 15.9,
+     "share_pct": 0.08
+    },
+    {
+     "date": "2026-12-28",
+     "slug": "boylik (trial)",
+     "views": 1177,
+     "shares": 1,
+     "skip_rate_pct": 32.2,
+     "avg_watch_s": 13.7,
+     "share_pct": 0.08
+    }
+   ],
+   "followers_total": 2300,
+   "new_followers_by_day": {
+    "2026-12-22": 55,
+    "2026-12-23": 55,
+    "2026-12-24": 42,
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 0
+   },
+   "insight": "28-dek ikkala post (kambag'allik 1,3k, YaHM 1,2k) ~1 sutkada juda past, skip 32–33% — umumiy/abstrakt raqamlar ishlamadi; go'sht (aniq narx, viloyat) 77,8k va 195 izoh. Gaz 641k. 28-dek follower_count_1d=0 (ehtimol hali to'liq emas)."
   }
  ],
  "next_promise": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slot": "am",
-  "topic": "Qo'shnilarda kambag'al kim hisoblanadi? — kambag'allik chegarasi/yashash minimumi so'mda: Qozog'iston, Qirg'iziston, Tojikiston vs O'zbekiston 715 ming (V2 v2_compare)",
-  "series": "Biz vs qo'shnilar #N",
-  "notes": "Videoning oxirgi jumlasi va kartochkasida va'da qilingan. Tekshirish kerak: KZ projitochniy minimum 2026 (kursiv.media ~64k tenge?) va KZ kambag'allik chegarasi = PMning 70% — qaysi biri solishtiriladi aniq yozilsin; KG 2026 (24.kg ~9 800 som, economist.kg); TJ. Tasdiqlanmasa — shu seriyadagi eng yaqin mavzu, sababi log'da.",
-  "also": "28-dek kechki run: Hidden Origins (Viloyatlar #1) joylandi; va'da o'zgarmadi — 29-dek ertalab V2 v2_compare kambag'allik qo'shnilar."
+  "topic": "bozordagi yana bitta narx (aniq mahsulot keyingi run tanlaydi: go'sht formulasi — chetdan olyapmiz-u narx oshyapti + viloyatlar narxi + 'Sizda necha pul?')",
+  "series": "Narxlar #3",
+  "notes": "Videoda 'ertaga: bozordagi yana bitta narx' deb va'da qilindi. Faktlar tasdiqlanmasa — Narxlar seriyasidagi eng yaqin mahsulot, sababi log'da."
  }
 }
