@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Pasport kuchi — Version 2 (vivid satellite, region overlays, navy/gold cards)."""
 import math, sys, json, cv2, numpy as np, shapefile
+import os
 from shapely.geometry import shape, box, LineString
 from shapely.ops import unary_union
 from PIL import Image, ImageDraw, ImageFont
@@ -131,6 +132,23 @@ def card(d, x, y, s, t0, t, a, f=None, cx=False, bg=NAVY, ol=GOLD, fg=CREAM):
     if cx: x = x - tw / 2 - 22
     d.rounded_rectangle([x, y, x + tw + 44, y + f.size + 26], 10, fill=bg + (int(a * .93),), outline=ol + (a,), width=3)
     d.text((x + 22, y + 9), typed(s, t0, t, 34), font=f, fill=fg + (a,))
+
+
+SERIYA = None  # masalan ("BIZ VA QO'SHNILAR", 1) — seriya qismlarida to'ldiriladi
+_OB = D + 'out/obuna.json'  # pipeline/insert_obuna.py yozadi
+OBUNA = json.load(open(_OB)) if os.path.exists(_OB) else None
+def seriya_layer(d, t, end):
+    """tepada seriya belgisi (butun video) + "Obuna bo'lib qo'ying" kartasi (faqat klip paytida)"""
+    if SERIYA and t < end:
+        s = f"{SERIYA[0]}  ·  {SERIYA[1]}-QISM"; f = PM(34, 'ExtraBold'); w = d.textlength(s, font=f)
+        d.rounded_rectangle([W / 2 - w / 2 - 26, 92, W / 2 + w / 2 + 26, 150], 29, fill=GOLD + (255,)); d.text((W / 2 - w / 2, 100), s, font=f, fill=(16, 18, 28, 255))
+    if OBUNA and OBUNA[0] - .1 < t < OBUNA[1] + .15:
+        k = clip((t - OBUNA[0] + .1) / .22); k = 1 - (1 - k) ** 3; a = int(255 * k * clip((OBUNA[1] + .15 - t) / .15)); y = 850 + 60 * (1 - k)
+        if a > 0:
+            d.rectangle([0, 0, W, H], fill=(0, 0, 0, int(a * .45))); pls = 1 + .025 * math.sin(t * 14)
+            d.rounded_rectangle([W / 2 - 440 * pls, y, W / 2 + 440 * pls, y + 150], 75, fill=(214, 40, 48, a), outline=(255, 255, 255, a), width=5)
+            ctr(d, y + 34, "OBUNA BO'LIB QO'YING", PM(62, 'Black'), (255, 255, 255), a)
+            if t > OBUNA[0] + 1.65: ctr(d, y + 185, "Sizdan nima ketdi?", PM(66, 'ExtraBold'), GOLD, int(a * clip((t - OBUNA[0] - 1.65) / .2)), sw=5)
 
 
 def ctr(d, y, s, f, col, a, x=W / 2, sw=0):
@@ -271,6 +289,7 @@ def frame(t):
             if u > 0: card(d, 205 + i * 335, 450 + 30 * (1 - u), s, 0, 99, int(a * u), PM(48, 'Black'), cx=True, bg=col, ol=(255, 255, 255))
         x, y = P(Tx, M, 64.0, 41.6); flag(im, 'UZB', x, y - 40, 170, a, t)
         if t > S('izoh') - .2: card(d, W / 2, 1375, "IZOHDA YOZING", S('izoh') - .2, t, int(255 * clip((t - S('izoh') + .2) / .25)), PM(56, 'Black'), cx=True)
+    seriya_layer(d, t, END0)
     subtitle(d, t)
     d.text((W - 190, H - 90), "@xu11as", font=PM(26), fill=(255, 255, 255, 210))
     d.text((50, H - 120), "Manba: Henley Passport Index, oktabr 2026 (spot.uz, kun.uz, snob.ru) · daryo.uz", font=PM(20, 'Medium'), fill=(255, 255, 255, 170))

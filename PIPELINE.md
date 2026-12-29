@@ -30,17 +30,20 @@ Namuna: `episodes/2026-12-23-soz-jangi` (Lukashenko vs Pashinyan, 27,9k ko'rish,
 - Taniqli shaxslar (rahbarlar, siyosatchilar) fotosi QO'YILMAYDI; joy, bino, xarita, hujjat, arxiv suratlari mumkin.
 - Rasm topilmasa yoki ruxsati aniq bo'lmasa — rasmsiz qilinadi (o'ylab topilgan/AI rasm "haqiqiy" deb ko'rsatilmaydi).
 
-## V8 "Afsona" navbati (muallif, 23-dek yangilandi): HAFTASIGA 1 ta, faqat SHANBA kechqurun
-- Sabab: Temur 2 010, Qurmonjon 733 ko'rish, skip rate 40–43% (boshqalardan yomon). Shuning uchun kun ora EMAS, haftasiga 1 ta.
-- V8 faqat SHANBA kuni, KECHKI slotda va HAR DOIM TRIAL (keyingisi 9-yanvar; 2-yanvarda V8 YO'Q — muallif, 29-dek). Boshqa kunlarda va ertalabki runda V8 YO'Q.
-  Shanba ertalabki slot — odatdagi mavzu (MAVZU TANLASH qoidasi bilan).
-- Seriya: "HAR XALQ TARIXIDAGI ENG ZO'R ODAM", har qism boshqa davlat. Davlat tanlash: avval oxirgi V8 postlar izohlarida eng ko'p so'ralgan davlat (Windsor comments),
-  bo'lmasa O'zbekiston auditoriyasiga qiziq davlat. Qahramon — kamida 100 yil oldin vafot etgan tarixiy shaxs (hozirgi siyosatchi/rahbar YO'Q). Raqamli qism nomi: "N-qism: <Davlat>".
-- Talqin va tartib `templates/v8_cartoon.py` boshida (o'zgartirilmaydi). Faktlar tekshiriladi; afsonani "MIF/AFSONA" muhri bilan fosh qilish faqat ishonchli manba bilan.
-- Rasm: ElevenLabs gpt-image-2.5-sunburst — 1) qahramon (chibi, oddiy och fon, matnsiz) generate; 2) 7–8 sahna shu rasmdan creative_edit_image (connect_from qahramon node, "Keep exactly the same cartoon character...", 9:16, tepada bo'sh joy, matnsiz);
-  3) `python3 pipeline/cutout.py img/char.png img/char_rgba.png` (bayroq intro siluetlari uchun). Real foto emas — caption'da "Rasmlar: AI multfilm (real surat emas)".
-- Intro (20-dek yangilandi): bayroqlar → kosmosdan GLOBUS aylanib davlatga keladi (davlat oltin) → sun'iy yo'ldosh xaritasi: davlat oltin porlovchi chegara, tashqarisi xira, tepada HILPIRAYOTGAN BAYROQ + katta qizil davlat nomi → tug'ilgan joy pin'i. Kerak: `world.png/.geo` (fetch.py mosaic('world',3,-180,179.9,-85,85)), davlat mozaikasi (fetch.py, z6–7) MAPCFG'da, bayroq `img/flag.png` = Wikimedia Commons PD bayroq: upload.wikimedia.org/wikipedia/commons/thumb/<h>/<hh>/Flag_of_<Davlat>.svg/960px-Flag_of_<Davlat>.svg.png (User-Agent bilan), MAPCFG iso/globe_lon/globe_lat/center0/center1. Intro bayroqlar ketma-ketligining oxirgisi ham shu davlat.
-- Namuna: `episodes/samples/v8-temur/` (film.py, sfx.py, rasmlar). Reel turi: TRIAL/ODDIY test qoidasi bo'yicha.
+## V8 "Afsona" — TO'XTATILDI (muallif, 29-dek: "v8 multfilmni olib tashlayver")
+Hech qaysi kun V8 kuni EMAS, ertalab ham, kechqurun ham V8 qilinmaydi. Run topshirig'ida "V8 kunimi" deb so'ralsa — javob doim YO'Q, odatdagi mavzu qilinadi. Shablon va namuna repoda arxiv sifatida qoladi; muallif so'ramasa qaytarma.
+
+## SERIYA "BIZ VA QO'SHNILAR" (muallif, 29-dek) — haftasiga 2 qism: CHORSHANBA va YAKSHANBA ertalab, ODDIY reel
+Maqsad — yangi obunachi. Bizda va qo'shnilarda (Qozog'iston, Qirg'iziston, Tojikiston, Rossiya) bir xil narsa qancha. Har qism yolg'iz o'zi ham kuchli bo'lsin (kelin/kuyov seriyasida 3-qism atigi 4,9k edi).
+- Dizayn: V2, `templates/v2_compare.py`. `SERIYA = ("BIZ VA QO'SHNILAR", N)` — tepada oltin belgi. Muqova (thumb_offset) hook kadri: belgi + katta raqam ko'rinsin.
+- Tartib: HOOK (≤4 s) → OBUNA klipi (3 s) → asosiy qism → savol → keyingi qism e'loni.
+- **OBUNA klipi har qismda SHART** (muallif): "Obuna bo'lib qo'ying! Sizdan nima ketdi?" — tayyor ovoz `pipeline/assets/obuna.wav`, QAYTA GENERATSIYA QILMA, skriptga ham yozma.
+  Ovoz va wt.json tayyor bo'lgach (sfx va filmdan OLDIN): `python3 pipeline/insert_obuna.py <ish papkasi> <hook oxirgi so'zining indeksi>` — ovozga qo'yadi, vaqtlarni suradi, out/obuna.json yozadi; film.py dagi seriya_layer() kartani o'zi chizadi. Klip paytida boshqa zarba/whoosh SFX qo'yma.
+- Oxirgi gap: keyingi qism kuni va mavzusi, masalan "Yakshanba kuni: Cobalt kimga qimmat?" Aytilgan qism o'sha kuni chiqishi SHART.
+- Caption boshida: "Biz va qo'shnilar · N-qism". Log'da "series": "biz-va-qoshnilar", "episode": N. Bu mavzular boshqa kunlarda qilinmaydi.
+- Halollik: bizda arzonroq/yaxshiroq bo'lgan qatorni ham ko'rsat; kurs joylash kunidagi MB kursi; oylikka nisbatan ham solishtir.
+- Qismlar: 1) 30-dek JARIMALAR; 2) 3-yan (yakshanba) MASHINA: Cobalt MCM bizda 156,1 mln, Qozog'istonda 6,5 mln tenge (~171 mln, kursiv.media 23.09.2026) — bizda arzonroq, lekin o'rtacha oylik bizda ~7,3 mln, u yerda 480,5 ming tenge: taxminan 21 oylik vs 13–14 oylik (narx/oylikni yangilab qayta hisobla); 3) 6-yan INTERNET; 4) 10-yan UY NARXI (1 kv.m va necha oylik); 5) 13-yan — izohlarda eng ko'p so'ralgani. Pasport, benzin, svet, pensiya, eng kam oylik, yashash minimumi — QILINGAN, takrorlama.
+- Baholash: 4 qismdan keyin haftalik review'da kunlik yangi obunachi va qism ko'rishini oldingi hafta bilan solishtir.
 
 ## DAM OLISH REJASI 26–27-dek 2026 (muallif, 25-dek: "gazga o'xshagan OG'RIQLI mavzular") — bu 4 slotda mavzu tanlash o'rniga SHU
 Namuna: gaz-import (V2) — "bizda bor edi / to'layapmiz, endi yo'q": har uyga tegadi, oldin → hozir, tashqi sabab, viloyatini izohda so'raydi. V2 dizayn, 45–55 s.
@@ -52,8 +55,8 @@ Namuna: gaz-import (V2) — "bizda bor edi / to'layapmiz, endi yo'q": har uyga t
 Har raqam joylashdan oldin manbada qayta tekshiriladi, TAKROR TEKSHIRUVI amal qiladi. Tasdiqlanmasa — shu ruhdagi boshqa og'riqli mavzu (uyga tegadigan). Sabablarni manbasiz aytma, hech kimni ayblama.
 
 ## BAYRAM REJASI 30-dek 2026 – 3-yan 2027 (muallif, 29-dek: "og'riqli mavzular ko'proq") — shu kunlari mavzu tanlash o'rniga SHU
-Ertalab ODDIY, kechqurun TRIAL. **2-yanvar (shanba) kechqurun V8 YO'Q, 9-yanvarga surildi.** Har kuni kamida 1 tasi V2, ikkinchisi boshqa versiya.
-1. 30-dek ertalab — JARIMALAR (muallif, 29-dek: "eng muhimi"): bizda qancha, qo'shnilarda qancha. V2 (`templates/v2_compare.py`), bayroqlar, ustunlar.
+Ertalab ODDIY, kechqurun TRIAL. Har kuni kamida 1 tasi V2, ikkinchisi boshqa versiya.
+1. 30-dek ertalab — **"BIZ VA QO'SHNILAR" 1-QISM: JARIMALAR** (seriya qoidasi bilan; muallif, 29-dek: "eng muhimi"): bizda qancha, qo'shnilarda qancha. V2 (`templates/v2_compare.py`), bayroqlar, ustunlar.
    Hook: "Nega telefon uchun jarima bizda Rossiyadagidan 6 baravar ko'p?" Birinchi marta, chegirmasiz to'liq summa:
    | | O'zbekiston | Qozog'iston | Qirg'iziston | Rossiya |
    |---|---|---|---|---|
@@ -72,15 +75,19 @@ Ertalab ODDIY, kechqurun TRIAL. **2-yanvar (shanba) kechqurun V8 YO'Q, 9-yanvarg
 6. 1-yan kechqurun — YILNING BIRINCHI CHAQALOQLARI viloyatlar bo'yicha (2026: 1 094 ta, Farg'ona 138, Sirdaryo 19). FAQAT 1-yan 2027 yangi raqami chiqqan bo'lsa; chiqmasa — boshqa og'riqli viloyat mavzusi. Hidden Origins.
 7. 2-yan ertalab — QOZOG'ISTON RUXSATNOMASI (QazETA): 1-yan Ostona va Olmaota aeroportlari, 1-mart boshqa punktlar, 1-iyul majburiy (spot 24.12). Narxi va kimga tegishini tekshir. V2.
 8. 2-yan kechqurun — VILOYATLAR mavzusi (muallif tanladi): 14 hudud, og'riqli ko'rsatkich, 3 variantdan >= 4/5. TAKROR TEKSHIRUVI majburiy. Hidden Origins.
-9. 3-yan ertalab — NARXLAR: "7% deyishadi, lekin sizning cho'ntagingizda-chi?" Noyabr yillik inflyatsiya 7%, benzin +19,6%, tuxum +13,2% (kun.uz 8.12); suyaksiz mol go'shti +17,3%, qo'y +19,4% (spot 10.12). Go'sht videosidagi so'm narxlarini takrorlama. V2.
+9. 3-yan ertalab — **"BIZ VA QO'SHNILAR" 2-QISM: MASHINA** (seriya bo'limiga qara).
+   4-yan ertalab — NARXLAR: "7% deyishadi, lekin sizning cho'ntagingizda-chi?" Noyabr yillik inflyatsiya 7%, benzin +19,6%, tuxum +13,2% (kun.uz 8.12); suyaksiz mol go'shti +17,3%, qo'y +19,4% (spot 10.12). Go'sht videosidagi so'm narxlarini takrorlama. V2.
    (Zaxira: HAVO — Toshkent havosi, yoqilg'i yoqish 54–57%, anhor 27.12; biror mavzu tasdiqlanmasa ishlat.)
 10. 3-yan kechqurun — YOSHLAR ISHSIZLIGI: 15–24 yoshda 11,4%, umumiy 4,6% (2025, ETF 07.2026); 342 ming ishsiz yosh. Yangiroq raqam bo'lsa shuni ol.
 Har raqam joylashdan oldin manbada qayta tekshiriladi; tasdiqlanmasa — shu ruhdagi boshqa og'riqli mavzu. Hech kimni ayblama, sababni manbasiz aytma.
 "So'z jangi" haftalik qismi shu kunlarga to'g'ri kelsa — og'riqli mavzuni emas, 3-yan kechqurungi slotni oladi.
 
+## KEYINROQ (hozir QILMA)
+"Dunyo 24 soatda: bizga nima?" yangi versiyasi — muallif 5-yanvarda ko'rib chiqadi, unga qadar boshlanmaydi.
+
 ## TRIAL vs ODDIY test (muallif, 19-dek — davom etadi)
 - Har kuni 2 Reel (muallif, 22-dek QAT'IY): **ERTALAB — ODDIY** (trial_params BERILMAYDI), **KECHQURUN — TRIAL** (`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`).
-  Mavzu turidan qat'i nazar shunday (V8 kunlari ham). Ertalab joylanmagan bo'lsa ham kechki — trial.
+  Mavzu turidan qat'i nazar shunday. Ertalab joylanmagan bo'lsa ham kechki — trial.
 - Har postda `reel_type` (trial|regular) log'ga yoziladi; haftalik review ikkalasini 24 soat/72 soatdagi ko'rish, ulashish/ko'rish, skip rate bo'yicha solishtiradi.
 
 ## MAVZU TANLASH — ENG MUHIMI (muallif, 19-dek)
@@ -116,7 +123,6 @@ RAD etilgan namunalar: osh narxi (farq 18%), tug'ilish (faqat Toshkent), chet el
 | Chegaralar / qo'shnilar | V5 qorong'i data xarita | `templates/v4_v5_styles.py` → `DarkMap` |
 | Dunyo bilan solishtirish (O'zbekiston vs boshqa davlatlar: oylik, narx, soliq, benzin…) | **V6 "Dunyo"** — qora tekis dunyo xaritasi, davlat to'q sariq + porlash, O'zbekiston kulrang-oq; tepada kartochka (nom, qatorlar, "bizdan ×N" pill), hook katta "×N", pastda O'zbekiston vs davlat ustunlari, mushuk, markaz subtitr. 40–55 s, 4–6 davlat (qo'shnilardan boshlab eng kattasiga). Raqamni hayotga o'gir ("oyiga 300 kg go'sht"), valyutani so'm/dollarga keltir, manba va yilni yoz | `templates/v6_world.py` (faqat SPEC; `ne/ne_10m_admin_0_countries`; BAYROQLAR (muallif, 22-dek): har ko'rsatilgan davlat ustida hilpirayotgan bayroq + ustunlarda bayroq ikonkasi — `python3 pipeline/get_flag.py "Kazakhstan" flags/KAZ.png` (Commons PD), BARS['iso']) |
 | Yaqin joy hikoyasi: anklav, chegara yo'li, qishloq, dara, daryo bo'yi (kichik hudud, relyef muhim) | **V7 "Relyef"** (muallif, 20-dek; namunadan FAQAT dizayn) — qiya 3D relyef (DEM parallax), iliq to'q sariq-yashil grade, krem chegara + porlash, firuza hudud, qora yorliq-kartochka (firuza nuqta + ko'rsatkich chiziq), tepada seriya + rang legendasi, yo'nalish pill'lari, katta tilla yil kartochkasi, RASMLAR faqat RASMIY yoki ochiq manbadan (pastdagi "Rasmlar" qoidasi), qora qutili subtitr | `templates/v7_terrain.py` (SPEC; `pipeline/fetch.py` z12 + `pipeline/dem.py`) |
-| Tarixiy shaxs biografiyasi — seriya "HAR XALQ TARIXIDAGI ENG ZO'R ODAM" (har qism boshqa davlat; izohda keyingi davlatni so'rash) | **V8 "Afsona"** (muallif, 20-dek; namunadan DIZAYN + TALQIN — talqin FAQAT shu versiyada) — chibi multfilm qahramon (AI, bitta asos rasmdan edit; real foto emas), chizilgan sahnalar, yozuv-mashinka teg, markazda so'zma-so'z Anton subtitr, katta tilla yil/yosh, MIF muhri, "KEYINGI QAYSI DAVLAT?" yakuni. Talqin tartibi `templates/v8_cartoon.py` boshida. Rasm: gpt-image-2.5-sunburst edit (~216–430 kredit/sahna) | `templates/v8_cartoon.py` (SPEC) |
 Eski hujjatli vektor xarita (paper/grain) ISHLATILMAYDI. Eski "Plakat" (tekis explainer) rad etilgan (20-dek) — ISHLATILMAYDI.
 
 ## Har bir run tartibi
