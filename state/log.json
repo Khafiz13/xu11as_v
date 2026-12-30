@@ -978,6 +978,47 @@
     "credits": 396,
     "note": "46,2 s, 103 so'z, tempo o'zgartirilmadi"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "am",
+   "slug": "2026-12-30-jarimalar",
+   "status": "posted",
+   "reel_type": "regular",
+   "media_id": "18354205084281690",
+   "posted_at": "2026-12-30T09:05+05:00",
+   "youtube_video_id": null,
+   "youtube_note": "ertalab YouTube'ga yuklanmaydi (Windsor limiti)",
+   "topic": "Jarimalar so'mda (chegirmasiz): rulda telefon UZ 1,32 mln / KZ 590k / KG 420k / RU 225k (~6x); tezlik +20-40: UZ 2,2 mln / KZ 1,17 mln / KG 420k / RU 112k (~20x); kamar: UZ 220k / KZ 590k (2,7x bizdan ko'p) / KG 140k / RU 225k",
+   "topic_type": "Biz va qo'shnilar (seriya)",
+   "series": "biz-va-qoshnilar",
+   "episode": 1,
+   "version": "V2 sun'iy yo'ldosh (yashash-minimumi film.py + v2_compare seriya_layer; OBUNA klipi insert_obuna.py)",
+   "variants": [
+    "A (tanlandi, 5/5): PIPELINE bayram rejasi 1-band + next_promise — jarimalar biz vs qo'shnilar; shaxsan ha (pul, haydovchilar), biz vs ular ha, guruh+zarba ha (telefon x6), farq ha (x6, x20), ulashish ha (haydovchi do'st)",
+    "B (rad): rejaga ko'ra 30-dek ertalab boshqa mavzu qilinmaydi",
+    "C (rad): V8 to'xtatilgan (29-dek)"
+   ],
+   "choice_reason": "Chorshanba ertalab = seriya kuni; V8 kuni emas (to'xtatilgan). Qizil chiroq qatori tashlandi: UZ 2 BHM (kursiv) vs 3 BHM (gazeta) zid. Tojikiston qo'shilmadi (zaif manba). Chegirmalar: faqat RU 25% tasdiqlandi, UZ 50% / KG 70% tasdiqlanmadi — aytilmadi. KG: oshirish loyihasi (iyun) qabul qilingani topilmadi, amaldagi summalar olindi.",
+   "sources": [
+    "uz.kursiv.media 25.06.2026 (1.09.2026 dan: telefon 1 320 000, tezlik 20-40 2 200 000, kamar 220 000; BHM 440 ming)",
+    "tengrinews.kz 587377 (MRP 2026 4 325: telefon 5 MRP, tezlik 20-40 10 MRP, kamar 5 MRP)",
+    "informburo.kz 1.12.2026 (MRP 2027 4 693)",
+    "24.kg 379448, 25.06.2026 (KG amaldagi: telefon 3 000, tezlik 3 000, kamar 1 000 som; loyiha muhokamada)",
+    "rg.ru 17.11.2026 + autonews (RF: 12.36.1 1 500, 12.9 ch.2 750, 12.6 1 500), sravni.ru (25% chegirma)",
+    "cbu.uz 30.12.2026: RUB 149,83; KZT 27,14; KGS 140,63"
+   ],
+   "calc": "KZ 21625x27,14=587k; 43250x27,14=1,174 mln; KG 3000x140,63=422k; 1000x140,63=141k; RU 1500x149,83=225k; 750x149,83=112k; 1320/225=5,9; 2200/112=19,6; 587/220=2,7",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-30-jarimalar/video.mp4",
+   "duration_s": "48.6",
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "TQoH5XNgSggg50724qyo",
+    "credits": 382,
+    "word_timing": "media.words",
+    "note": "43,5 s + obuna klipi 3 s = 46,7 s"
+   }
   }
  ],
  "stories": [
@@ -1281,6 +1322,21 @@
    "status": "posted",
    "media_id": "18134669086882254",
    "posted_at": "2026-12-29T20:03+05:00"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "am",
+   "type": "quiz",
+   "q": "KAMAR TAQMASANG, JARIMA QAYERDA KO'PROQ?",
+   "ok": "B Qozog'istonda 590 ming",
+   "media_ids": [
+    "17996822994097672",
+    "18142062571660557"
+   ],
+   "files": [
+    "stories/2026-12-30-am-q.jpg",
+    "stories/2026-12-30-am-a.jpg"
+   ]
   }
  ],
  "errors": [
@@ -1531,6 +1587,27 @@
    "error": "29-dek ertalabki video 'ertaga: bozordagi yana bitta narx (Narxlar #3)' deb va'da qildi, PIPELINE bayram rejasida 30-dek ertalab — JARIMALAR (Biz va qo'shnilar 1-qism)",
    "next": "Kechki video 'ertaga: jarimalar bizda va qo'shnilarda' dedi; 30-dek ertalab reja bo'yicha jarimalar. Narxlar #3 — 4-yan NARXLAR qismi. Ertalabki run va'dani rejaga qarab yozsin",
    "resolved": "2026-12-29 pm: next_promise jarimalarga to'g'rilandi"
+  },
+  {
+   "date": "2026-12-30",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi sessiyada yo'q (am)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-30 am: push ishladi"
+  },
+  {
+   "date": "2026-12-30",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (am)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2026-12-30 am: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2026-12-30",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~90 s 404",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2026-12-30 am: 200 video/mp4"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -5251,13 +5328,237 @@
     "2026-12-28": 0
    },
    "notes": "28-dek ikkala post (boylik trial 1,5k, kambag'allik 1,4k) keskin past, o'sha kuni yangi obunachi 0; 29-dek yashash minimumi 12 soatda 26,6k va 183 izoh (rekord darajada izoh/ko'rish). Go'sht 78k ga chiqdi (2 kunda)."
+  },
+  {
+   "taken_at": "2026-12-30T08:55+05:00",
+   "period": "last_30dT (23 media; 14 kunlik + takror tekshiruvi)",
+   "media": [
+    {
+     "date": "2026-12-02",
+     "slug": "ajrim",
+     "views": 57378,
+     "shares": 4523,
+     "share_pct": 7.88,
+     "skip_rate_pct": 25.1,
+     "avg_watch_s": 25.8
+    },
+    {
+     "date": "2026-12-03",
+     "slug": "xorijga ko'chish",
+     "views": 4444,
+     "shares": 61,
+     "share_pct": 1.37,
+     "skip_rate_pct": 24.9,
+     "avg_watch_s": 26.4
+    },
+    {
+     "date": "2026-12-04",
+     "slug": "qashqadaryodan ketish",
+     "views": 172878,
+     "shares": 7032,
+     "share_pct": 4.07,
+     "skip_rate_pct": 21.9,
+     "avg_watch_s": 29.7
+    },
+    {
+     "date": "2026-12-06",
+     "slug": "uy narxi",
+     "views": 82320,
+     "shares": 4316,
+     "share_pct": 5.24,
+     "skip_rate_pct": 31.3,
+     "avg_watch_s": 23.2
+    },
+    {
+     "date": "2026-12-08",
+     "slug": "to'ylar",
+     "views": 18410,
+     "shares": 147,
+     "share_pct": 0.8,
+     "skip_rate_pct": 24.2,
+     "avg_watch_s": 25.5
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 120881,
+     "shares": 317,
+     "share_pct": 0.26,
+     "skip_rate_pct": 23.2,
+     "avg_watch_s": 29.4
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10456,
+     "shares": 81,
+     "share_pct": 0.77,
+     "skip_rate_pct": 26.1,
+     "avg_watch_s": 28.7
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uchquduq-uran",
+     "views": 36739,
+     "shares": 157,
+     "share_pct": 0.43,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 26.3
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 24513,
+     "shares": 17,
+     "share_pct": 0.07,
+     "skip_rate_pct": 19.7,
+     "avg_watch_s": 27.1
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "mediana-oylik",
+     "views": 8529,
+     "shares": 219,
+     "share_pct": 2.57,
+     "skip_rate_pct": 23.3,
+     "avg_watch_s": 22.4
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 648883,
+     "shares": 18501,
+     "share_pct": 2.85,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.0
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20183,
+     "shares": 178,
+     "share_pct": 0.88,
+     "skip_rate_pct": 28.7,
+     "avg_watch_s": 18.3
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 28044,
+     "shares": 73,
+     "share_pct": 0.26,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 38.4
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 1998,
+     "shares": 33,
+     "share_pct": 1.65,
+     "skip_rate_pct": 31.8,
+     "avg_watch_s": 18.9
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 41272,
+     "shares": 212,
+     "share_pct": 0.51,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport-v2 (trial)",
+     "views": 55545,
+     "shares": 126,
+     "share_pct": 0.23,
+     "skip_rate_pct": 19.6,
+     "avg_watch_s": 22.9
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet",
+     "views": 14893,
+     "shares": 127,
+     "share_pct": 0.85,
+     "skip_rate_pct": 34.5,
+     "avg_watch_s": 21.7
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-2-qism (trial)",
+     "views": 17832,
+     "shares": 107,
+     "share_pct": 0.6,
+     "skip_rate_pct": 28.9,
+     "avg_watch_s": 16.7
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 78242,
+     "shares": 166,
+     "share_pct": 0.21,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 21.5
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "migrant (trial)",
+     "views": 19433,
+     "shares": 68,
+     "share_pct": 0.35,
+     "skip_rate_pct": 23.0,
+     "avg_watch_s": 21.4
+    },
+    {
+     "date": "2026-12-28",
+     "slug": "kambagallik",
+     "views": 1422,
+     "shares": 1,
+     "share_pct": 0.07,
+     "skip_rate_pct": 34.1,
+     "avg_watch_s": 15.7
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "yashash-minimumi",
+     "views": 36972,
+     "shares": 129,
+     "share_pct": 0.35,
+     "skip_rate_pct": 21.4,
+     "avg_watch_s": 20.4
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "suv-tarifi (trial)",
+     "views": 2076,
+     "shares": 2,
+     "share_pct": 0.1,
+     "skip_rate_pct": 34.7,
+     "avg_watch_s": 13.5
+    }
+   ],
+   "followers_total": 2314,
+   "new_followers_by_day": {
+    "2026-12-23": 55,
+    "2026-12-24": 42,
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 32,
+    "2026-12-29": 0
+   },
+   "notes": "Yashash minimumi (Biz vs qo'shnilar) 37k / 229 izoh — 28-29-dek eng yaxshisi; kambag'allik 1,4k va suv tarifi 2,1k juda past (skip 34%). Gaz-import 649k hali ham ulashish lideri. 29-dek obuna 0 (kun tugamagan bo'lishi mumkin)."
   }
  ],
  "next_promise": {
-  "date": "2026-12-30",
+  "date": "2027-01-03",
   "slot": "am",
-  "topic": "Biz va qo'shnilar · 1-qism: JARIMALAR (PIPELINE bayram rejasi 1-band)",
-  "series": "Biz va qo'shnilar #1 (seriya)",
-  "notes": "29-dek kechki videoda 'Obuna bo'ling — ertaga: jarimalar bizda va qo'shnilarda' deb aytildi. Narxlar #3 (bozordagi narx) 4-yanvar NARXLAR qismida."
+  "topic": "Biz va qo'shnilar · 2-qism: MASHINA — Cobalt kimga qimmat?",
+  "series": "biz-va-qoshnilar #2",
+  "notes": "Videoda 'Yakshanba kuni ikkinchi qism: Cobalt kimga qimmat?' deb aytildi. 30-dek kechqurun — PIPELINE bayram rejasi bo'yicha DASTURXON (trial, V2 emas versiya — ertalab V2 edi)."
  }
 }
