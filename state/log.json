@@ -1019,6 +1019,43 @@
     "word_timing": "media.words",
     "note": "43,5 s + obuna klipi 3 s = 46,7 s"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "pm",
+   "slug": "2026-12-30-dasturxon",
+   "status": "posted",
+   "reel_type": "trial",
+   "trial_params": {
+    "graduation_strategy": "SS_PERFORMANCE"
+   },
+   "media_id": "18097994474200624",
+   "posted_at": "2026-12-30T19:58+05:00",
+   "youtube_video_id": "kv71lCAVswg",
+   "youtube_url": "https://www.youtube.com/watch?v=kv71lCAVswg",
+   "topic": "Yangi yil dasturxoni (18 mahsulot, 8-10 kishi, dehqon bozori narxlari 16.12.2026): O'zbekiston 430 768 (2021: 272 894); Toshkent sh. 507 060, Surxondaryo 463 928, Toshkent vil. 457 409 ... Qoraqalpog'iston 385 863; go'shtsiz 304 518 -> 304 843; mol go'shti 1 kg 107 231 -> 125 925",
+   "topic_type": "Pul / narx (Narxlar seriyasi) — PIPELINE bayram rejasi 2-band (DASTURXON)",
+   "series": "Narxlar #3",
+   "version": "V5 qorong'i data xarita (v4_v5_styles DarkMap asosida, 14 viloyat to'q sariq shkala, kartochkalar; xarita plitkasiz)",
+   "variants": [
+    "A (tanlandi, 4/5): SKOKA/NarxStat dasturxon viloyatlarda + 5 yil + go'sht burilishi — shaxsan ha, viloyat ha, guruh+zarba ha (toshkentliklar vs qoraqalpoqlar), farq yo'q (viloyatlar 1,3x; 5 yilda 1,6x), ulashish ha",
+    "B (3/5, rad): spot 25.12 so'rovi '1-3 mln' — manba topilmadi/tekshirilmadi",
+    "C (2/5, rad): anhor do'kon hisobi 4 kishiga ~1 mln — 2025 yil, boshqa usul, solishtirib bo'lmaydi"
+   ],
+   "choice_reason": "Bayram rejasi 30-dek pm = DASTURXON; V8 to'xtatilgan. Ertalab V2 -> kechqurun boshqa versiya; HO bu hafta 2 marta va 1-2-yanvar rejada yana 2 ta -> V5. last_30dT captionlarda dasturxon yo'q. So'rov raqami (1-3 mln) tasdiqlanmadi -> ishlatilmadi; faqat bir xil usuldagi SKOKA/NarxStat qatori.",
+   "sources": [
+    "uz.kursiv.media/2026-12-22/novogodnii-stol-v-uzbekistane (SKOKA hisobi, NarxStat narxlari, 16.12.2026)"
+   ],
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-30-dasturxon/video.mp4",
+   "duration_s": 46.1,
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "AcGgPZA04u3ArcYx3wbB",
+    "credits": 375,
+    "word_timing": "media.words"
+   },
+   "caption": "Nega Toshkentda Yangi yil dasturxoni yarim million so'mdan oshdi, Qoraqalpog'istonda esa 386 ming? 🎄\n\nBozordagi 18 ta mahsulot — osh, olivye, achchiq-chuchuk, tovuq, baliq, tort va meva, 8–10 kishiga:\n🇺🇿 O'zbekiston bo'yicha — 431 ming so'm (5 yil oldin 273 ming edi)\n1. Toshkent shahri — 507 ming\n2. Surxondaryo — 464 ming\n3. Toshkent viloyati — 457 ming\n14. Qoraqalpog'iston — 386 ming\n\nEng qizig'i: go'shtsiz dasturxon bir yilda deyarli qimmatlamagan — 305 ming edi, 305 ming qoldi. Butun farq mol go'shtidan: 1 kg 107 mingdan 126 mingga chiqdi. Mandarin, kolbasa, shirinlik va ichimliklar bu hisobga kirmagan.\n\nNarxlar #3 — raqamlar ortidagi O'zbekiston\n\nSizning dasturxoningiz necha pulga tushdi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n🔔 Obuna bo'ling — ertaga: dorixonalar qancha ortiqcha pul oldi?\n\nManba: dehqon bozorlari narxlari, 16.12.2026 atrofidagi hafta — NarxStat (Milliy statistika qo'mitasi); savat va hisob — SKOKA (kursiv.media 22.12.2026). Savat har yili bir xil. Raqamlar yaxlitlangan\n\n#yangiyil #dasturxon #narx #ozbekiston #toshkent\n"
   }
  ],
  "stories": [
@@ -1337,6 +1374,21 @@
     "stories/2026-12-30-am-q.jpg",
     "stories/2026-12-30-am-a.jpg"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "pm",
+   "type": "quiz",
+   "q": "5 YIL OLDIN YANGI YIL DASTURXONI NECHA PUL EDI?",
+   "ok": "B 273 ming (2021, SKOKA/NarxStat); bu yil 431 ming",
+   "media_ids": [
+    "17937239958163607",
+    "18048659036845369"
+   ],
+   "files": [
+    "stories/2026-12-30-pm-q.jpg",
+    "stories/2026-12-30-pm-a.jpg"
+   ]
   }
  ],
  "errors": [
@@ -1608,6 +1660,27 @@
    "error": "push'dan keyin ~90 s 404",
    "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
    "resolved": "2026-12-30 am: 200 video/mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi sessiyada yo'q (pm)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-30 pm: push ishladi"
+  },
+  {
+   "date": "2026-12-30",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (pm)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2026-12-30 pm: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2026-12-30",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~2 daqiqa 404",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2026-12-30 pm: 200 video/mp4"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -5552,13 +5625,246 @@
     "2026-12-29": 0
    },
    "notes": "Yashash minimumi (Biz vs qo'shnilar) 37k / 229 izoh — 28-29-dek eng yaxshisi; kambag'allik 1,4k va suv tarifi 2,1k juda past (skip 34%). Gaz-import 649k hali ham ulashish lideri. 29-dek obuna 0 (kun tugamagan bo'lishi mumkin)."
+  },
+  {
+   "taken_at": "2026-12-30T19:50+05:00",
+   "period": "last_30dT (24 media; 14 kunlik + takror tekshiruvi)",
+   "media": [
+    {
+     "date": "2026-12-02",
+     "slug": "ajrim",
+     "views": 57469,
+     "shares": 4526,
+     "share_pct": 7.88,
+     "skip_rate_pct": 25.1,
+     "avg_watch_s": 25.8
+    },
+    {
+     "date": "2026-12-03",
+     "slug": "xorijga ko'chish",
+     "views": 4446,
+     "shares": 61,
+     "share_pct": 1.37,
+     "skip_rate_pct": 24.9,
+     "avg_watch_s": 26.4
+    },
+    {
+     "date": "2026-12-04",
+     "slug": "qashqadaryodan ketish",
+     "views": 173649,
+     "shares": 7034,
+     "share_pct": 4.05,
+     "skip_rate_pct": 21.9,
+     "avg_watch_s": 29.7
+    },
+    {
+     "date": "2026-12-06",
+     "slug": "uy narxi",
+     "views": 82357,
+     "shares": 4316,
+     "share_pct": 5.24,
+     "skip_rate_pct": 31.3,
+     "avg_watch_s": 23.1
+    },
+    {
+     "date": "2026-12-08",
+     "slug": "to'ylar",
+     "views": 18413,
+     "shares": 147,
+     "share_pct": 0.8,
+     "skip_rate_pct": 24.2,
+     "avg_watch_s": 25.5
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 121201,
+     "shares": 317,
+     "share_pct": 0.26,
+     "skip_rate_pct": 23.2,
+     "avg_watch_s": 29.4
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10458,
+     "shares": 81,
+     "share_pct": 0.77,
+     "skip_rate_pct": 26.1,
+     "avg_watch_s": 28.7
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uchquduq-uran",
+     "views": 36774,
+     "shares": 157,
+     "share_pct": 0.43,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 26.3
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 24613,
+     "shares": 17,
+     "share_pct": 0.07,
+     "skip_rate_pct": 19.7,
+     "avg_watch_s": 27.1
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "mediana-oylik",
+     "views": 8603,
+     "shares": 219,
+     "share_pct": 2.55,
+     "skip_rate_pct": 23.3,
+     "avg_watch_s": 22.4
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 650829,
+     "shares": 18530,
+     "share_pct": 2.85,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.0
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20191,
+     "shares": 178,
+     "share_pct": 0.88,
+     "skip_rate_pct": 28.7,
+     "avg_watch_s": 18.3
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 28060,
+     "shares": 73,
+     "share_pct": 0.26,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 38.4
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "davlat-qarzi",
+     "views": 2008,
+     "shares": 33,
+     "share_pct": 1.64,
+     "skip_rate_pct": 31.8,
+     "avg_watch_s": 18.9
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 41281,
+     "shares": 212,
+     "share_pct": 0.51,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport",
+     "views": 55594,
+     "shares": 126,
+     "share_pct": 0.23,
+     "skip_rate_pct": 19.6,
+     "avg_watch_s": 22.9
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-2-qism",
+     "views": 18037,
+     "shares": 107,
+     "share_pct": 0.59,
+     "skip_rate_pct": 28.9,
+     "avg_watch_s": 16.7
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet",
+     "views": 14920,
+     "shares": 127,
+     "share_pct": 0.85,
+     "skip_rate_pct": 34.5,
+     "avg_watch_s": 21.7
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "migrant",
+     "views": 19618,
+     "shares": 68,
+     "share_pct": 0.35,
+     "skip_rate_pct": 23.0,
+     "avg_watch_s": 21.4
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 78295,
+     "shares": 166,
+     "share_pct": 0.21,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 21.5
+    },
+    {
+     "date": "2026-12-28",
+     "slug": "kambagallik",
+     "views": 1438,
+     "shares": 1,
+     "share_pct": 0.07,
+     "skip_rate_pct": 34.1,
+     "avg_watch_s": 15.7
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "suv-tarifi",
+     "views": 3187,
+     "shares": 2,
+     "share_pct": 0.06,
+     "skip_rate_pct": 34.3,
+     "avg_watch_s": 13.5
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "yashash-minimumi",
+     "views": 47029,
+     "shares": 158,
+     "share_pct": 0.34,
+     "skip_rate_pct": 22.1,
+     "avg_watch_s": 20.6
+    },
+    {
+     "date": "2026-12-30",
+     "slug": "jarimalar",
+     "views": 7115,
+     "shares": 54,
+     "share_pct": 0.76,
+     "skip_rate_pct": 27.7,
+     "avg_watch_s": 18.2
+    }
+   ],
+   "followers_total": 2331,
+   "new_followers_by_day": {
+    "2026-12-23": 55,
+    "2026-12-24": 42,
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 32,
+    "2026-12-29": 0
+   },
+   "notes": "28-dek boylik (HO) Windsor javobida yo'q (arxivlangan bo'lishi mumkin). Oxirgi 3 kunda HO viloyat postlari past: suv-tarifi 3,2k, kambagallik 1,4k; V2 qo'shnilar (yashash-minimumi) 47k, go'sht 78k. 29-dek yangi obunachi 0 (Windsor kechikishi bo'lishi mumkin)."
   }
  ],
  "next_promise": {
-  "date": "2027-01-03",
+  "date": "2026-12-31",
   "slot": "am",
-  "topic": "Biz va qo'shnilar · 2-qism: MASHINA — Cobalt kimga qimmat?",
-  "series": "biz-va-qoshnilar #2",
-  "notes": "Videoda 'Yakshanba kuni ikkinchi qism: Cobalt kimga qimmat?' deb aytildi. 30-dek kechqurun — PIPELINE bayram rejasi bo'yicha DASTURXON (trial, V2 emas versiya — ertalab V2 edi)."
+  "topic": "DORI: dorixonalar ustamani oshirib qancha ortiqcha pul oldi (Raqobat qo'mitasi, spot 30.11) — PIPELINE bayram rejasi 3-band, V2",
+  "series": "Narxlar #4",
+  "notes": "Videoda 'Obuna bo'ling — ertaga: dorixonalar qancha ortiqcha pul oldi?' deb aytildi. 3-yan am — Biz va qo'shnilar 2-qism MASHINA (va'da qilingan). 4-yan NARXLAR endi Narxlar #5."
  }
 }
