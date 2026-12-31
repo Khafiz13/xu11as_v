@@ -1095,6 +1095,33 @@
     "note": "109 so'z = 44,3 s"
    },
    "caption": "Nega dorixonalar bir yilda bizdan qariyb 8 milliard so'm ortiqcha oldi? 💊\n\nO'tgan yili (2025) 765 ta dorixona dori narxini ruxsat etilgan ustamadan ko'p oshirgan — 267 ming marta! Jami 7,95 mlrd so'm.\nEng ko'pi:\n1. Surxondaryo — 1,6 mlrd so'm\n2. Toshkent shahri — 1,4 mlrd\n3. Samarqand — 1,2 mlrd\nEng kami Jizzaxda — 56 mln.\n\nBu yil ham to'xtamadi: 281 dan ortiq dorixona ustamani ruxsat etilganidan 3 baravargacha oshirgan, yana 2,18 mlrd so'm. Raqobat qo'mitasi aniqlangan holatlar bo'yicha choralar ko'rilganini aytgan; 2025-yildagi summa iste'molchilar foydasiga qayta hisoblangan.\n\nDorini qimmat sotishsa — Raqobat qo'mitasi ishonch telefoni 1159. Narxni Farmatsevtika tarmog'ini rivojlantirish agentligi reyestrida tekshirsa bo'ladi.\n\nNarxlar #4 — raqamlar ortidagi O'zbekiston\n\nSizga dorini qimmat sotishganmi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n🔔 Obuna bo'ling — kechqurun: 1-yanvardan cho'ntagingizda nima o'zgaradi?\n\nManba: Raqobat qo'mitasi — 2025-yil yakuni, viloyatlar bo'yicha (kursiv.media 5.02.2026, kun.uz 6.02.2026); 2026-yil (spot.uz, kursiv.media, kun.uz 30.11.2026). Raqamlar yaxlitlangan; dorixona nomlari e'lon qilinmagan\n\n#dori #dorixona #narx #ozbekiston #surxondaryo\n"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "pm",
+   "slug": "2026-12-31-1-yanvardan",
+   "status": "posted",
+   "reel_type": "trial",
+   "trial_params": {
+    "graduation_strategy": "SS_PERFORMANCE"
+   },
+   "media_id": "18122429417517211",
+   "posted_at": "2026-12-31T20:20+05:00",
+   "youtube_video_id": "-PUq-CJIhZo",
+   "youtube_url": "https://www.youtube.com/watch?v=-PUq-CJIhZo",
+   "topic": "1-yanvardan cho'ntakda: kredit undirishda kartalarda kamida 680 000 qoladi (MB 3030-13, 10-yanvardan); nasiya <=12 oy, <=250 BHM, ustama+jarima yiliga yarmidan oshmaydi (6 mln telefon -> 3 mln), erta yopish jarimasiz (PQ-294 p.3 'j'); bojxona 30%->20%, 3$->2$/kg (farmon 27.08.2026; 1200$ telefon: 60$->40$); Toshkent chiqindi 8 400->11 200 so'm/kishi (Kengash 15.12.2026)",
+   "topic_type": "Pul / narx — PIPELINE bayram rejasi 4-band (31-dek pm)",
+   "series": "Narxlar #5",
+   "version": "V5 qorong'i data xarita (dasturxon film.py asosida: bank kartasi hisoblagich, 12 oy kalendar, ustama ustunlari, 60$->40$, Toshkent belgisi)",
+   "variants": [
+    "A (tanlandi, 4/5): 4 ta o'zgarish, hook karta 680 ming — shaxsan ha, guruh+zarba ha (kredit/nasiya olganlar), farq ha (0 -> 680 ming qoladi; ustama chegarasiz -> 3 mln), ulashish ha; viloyat yo'q",
+    "B (3/5, rad): faqat Toshkent chiqindi +33% — farq kichik, faqat Toshkent",
+    "C (2/5, rad): faqat bojxona 30->20 — hamma uchun emas, farq 1,5x"
+   ],
+   "choice_reason": "V8 to'xtatilgan (YO'Q). Bayram rejasi + next_promise = 1-yanvardan o'zgarishlar; faqat kuchga kirgani hujjat bilan tasdiqlanganlar olindi (yer/mol-mulk solig'i, oziq-ovqat bojlari — loyiha, olinmadi; Rossiya patent avansi 27-dek migrant videosida bor — takror). Ertalab V2 -> kechqurun V5.",
+   "caption_file": "episodes/2026-12-31-1-yanvardan/caption.txt",
+   "duration_s": 53.2,
+   "next_promise": "ertaga: kontrakt puli necha oylikka teng?"
   }
  ],
  "stories": [
@@ -1443,6 +1470,21 @@
     "stories/2026-12-31-am-q.jpg",
     "stories/2026-12-31-am-a.jpg"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "pm",
+   "type": "quiz",
+   "q": "NASIYAGA 6 MLN SO'MLIK TELEFON: 1-YANVARDAN USTAMA VA JARIMALAR KO'PI BILAN QANCHA?",
+   "ok": "B 3 mln (PQ-294)",
+   "media_ids": [
+    "18002262672043864",
+    "18011604285042320"
+   ],
+   "files": [
+    "stories/2026-12-31-pm-q.jpg",
+    "stories/2026-12-31-pm-a.jpg"
+   ]
   }
  ],
  "errors": [
@@ -1756,6 +1798,34 @@
    "error": "push'dan keyin ~2,5 daqiqa 404",
    "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
    "resolved": "2026-12-31 am: 200 video/mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi sessiyada yo'q (pm)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-31 pm: push ishladi"
+  },
+  {
+   "date": "2026-12-31",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (pm)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2026-12-31 pm: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2026-12-31",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~2 daqiqa 404",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2026-12-31 pm: 200 video/mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "step": "muhit",
+   "error": "pyshp/shapely o'rnatilmagan edi (pm)",
+   "next": "pip install --break-system-packages pyshp shapely scipy",
+   "resolved": "2026-12-31 pm: o'rnatildi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -6139,13 +6209,156 @@
     "2026-12-30": 0
    },
    "notes": "Obunachi 2331 -> 2346 (+15 kechadan). 29-dek 16 (kecha 0 edi — kechikish tasdiqlandi); 30-dek 0 hozircha kechikish bo'lishi mumkin. Jarimalar (seriya 1-qism, regular) 10,5k / 1% ulashish; dasturxon (trial, V5) 12 soatda 0,9k, skip 39%. Kambag'allik va boylik Windsor javobida yo'q (arxivlangan bo'lishi mumkin). Eng yuqori ulashish hali ham ajrim 7,9%, uy narxi 5,2%, qashqadaryo 4,0%, gaz 2,8%."
+  },
+  {
+   "taken_at": "2026-12-31T19:55+05:00",
+   "period": "last_14dT (14 media)",
+   "followers_total": 2357,
+   "new_followers_by_day": {
+    "2026-12-24": 42,
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 32,
+    "2026-12-29": 16,
+    "2026-12-30": 0
+   },
+   "media": [
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 655039,
+     "shares": 18584,
+     "share_pct": 2.84,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.0
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 78355,
+     "shares": 166,
+     "share_pct": 0.21,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 21.5
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport",
+     "views": 55669,
+     "shares": 126,
+     "share_pct": 0.23,
+     "skip_rate_pct": 19.6,
+     "avg_watch_s": 22.9
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "yashash-minimumi",
+     "views": 50579,
+     "shares": 192,
+     "share_pct": 0.38,
+     "skip_rate_pct": 22.3,
+     "avg_watch_s": 20.5
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariyalar",
+     "views": 41310,
+     "shares": 212,
+     "share_pct": 0.51,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 28080,
+     "shares": 73,
+     "share_pct": 0.26,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 38.4
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20213,
+     "shares": 178,
+     "share_pct": 0.88,
+     "skip_rate_pct": 28.7,
+     "avg_watch_s": 18.3
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "migrant (trial)",
+     "views": 19832,
+     "shares": 69,
+     "share_pct": 0.35,
+     "skip_rate_pct": 23.1,
+     "avg_watch_s": 21.4
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-2-qism (trial)",
+     "views": 18185,
+     "shares": 107,
+     "share_pct": 0.59,
+     "skip_rate_pct": 29.0,
+     "avg_watch_s": 16.7
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet",
+     "views": 14954,
+     "shares": 127,
+     "share_pct": 0.85,
+     "skip_rate_pct": 34.5,
+     "avg_watch_s": 21.7
+    },
+    {
+     "date": "2026-12-30",
+     "slug": "jarimalar",
+     "views": 11719,
+     "shares": 125,
+     "share_pct": 1.07,
+     "skip_rate_pct": 26.9,
+     "avg_watch_s": 19.4
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "suv-tarifi (trial)",
+     "views": 3759,
+     "shares": 5,
+     "share_pct": 0.13,
+     "skip_rate_pct": 33.3,
+     "avg_watch_s": 13.8
+    },
+    {
+     "date": "2026-12-30",
+     "slug": "dasturxon (trial)",
+     "views": 1240,
+     "shares": 5,
+     "share_pct": 0.4,
+     "skip_rate_pct": 38.8,
+     "avg_watch_s": 10.1
+    },
+    {
+     "date": "2026-12-31",
+     "slug": "dori (~16 soat)",
+     "views": 451,
+     "shares": 1,
+     "share_pct": 0.22,
+     "skip_rate_pct": 36.6,
+     "avg_watch_s": 11.3
+    }
+   ],
+   "notes": "Yangi obunachi 27-dek 68 -> 30-dek 0 (pasayish). Oxirgi 3 kun ko'rishlar keskin tushgan (dasturxon 1,2k, dori 0,45k); jarimalar ulashish 1,07% — 14 kunda gazdan keyin eng yaxshi nisbat."
   }
  ],
  "next_promise": {
-  "date": "2026-12-31",
-  "slot": "pm",
-  "topic": "1-YANVARDAN cho'ntakda nima o'zgaradi (PIPELINE bayram rejasi 4-band; faqat kuchga kirgani tasdiqlanganlari), TRIAL",
-  "series": "Narxlar #5",
-  "notes": "Videoda 'Obuna bo'ling, kechqurun: yangi yildan cho'ntagingizda nima o'zgaradi?' deb aytildi. 4-yan NARXLAR endi Narxlar #6 (agar pm Narxlar #5 bo'lsa). 3-yan am — Biz va qo'shnilar 2-qism MASHINA."
+  "date": "2027-01-01",
+  "slot": "am",
+  "topic": "Kontrakt puli necha oylikka teng? (PIPELINE bayram rejasi 5-band: TDYU bakalavr 22,5 mln, magistr 18,6->24,4 mln; O'zMU 8,1–12,4 mln — qayta tekshir, o'rtacha/mediana oylikka nisbatan)",
+  "series": "Narxlar #6 (shunda 4-yan NARXLAR = Narxlar #7)",
+  "notes": "Videoda 'Obuna bo'ling — ertaga: kontrakt puli necha oylikka teng?' deb aytildi."
  }
 }
