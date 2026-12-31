@@ -1056,6 +1056,45 @@
     "word_timing": "media.words"
    },
    "caption": "Nega Toshkentda Yangi yil dasturxoni yarim million so'mdan oshdi, Qoraqalpog'istonda esa 386 ming? 🎄\n\nBozordagi 18 ta mahsulot — osh, olivye, achchiq-chuchuk, tovuq, baliq, tort va meva, 8–10 kishiga:\n🇺🇿 O'zbekiston bo'yicha — 431 ming so'm (5 yil oldin 273 ming edi)\n1. Toshkent shahri — 507 ming\n2. Surxondaryo — 464 ming\n3. Toshkent viloyati — 457 ming\n14. Qoraqalpog'iston — 386 ming\n\nEng qizig'i: go'shtsiz dasturxon bir yilda deyarli qimmatlamagan — 305 ming edi, 305 ming qoldi. Butun farq mol go'shtidan: 1 kg 107 mingdan 126 mingga chiqdi. Mandarin, kolbasa, shirinlik va ichimliklar bu hisobga kirmagan.\n\nNarxlar #3 — raqamlar ortidagi O'zbekiston\n\nSizning dasturxoningiz necha pulga tushdi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n🔔 Obuna bo'ling — ertaga: dorixonalar qancha ortiqcha pul oldi?\n\nManba: dehqon bozorlari narxlari, 16.12.2026 atrofidagi hafta — NarxStat (Milliy statistika qo'mitasi); savat va hisob — SKOKA (kursiv.media 22.12.2026). Savat har yili bir xil. Raqamlar yaxlitlangan\n\n#yangiyil #dasturxon #narx #ozbekiston #toshkent\n"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "am",
+   "slug": "2026-12-31-dori",
+   "status": "posted",
+   "reel_type": "regular",
+   "media_id": "18223179103348905",
+   "posted_at": "2026-12-31T09:20+05:00",
+   "youtube_video_id": null,
+   "youtube_note": "ertalab YouTube'ga yuklanmaydi (Windsor limiti)",
+   "topic": "Dorixonalar ortiqcha ustama: 2025 — 765 dorixona, 267 456 holat, 7,95 mlrd so'm; viloyatlar: Surxondaryo 1,57 mlrd, Toshkent sh. 1,40, Samarqand 1,23 ... Jizzax 56 mln; 2026 (30-noyabrgacha) — 281+ dorixona, 166 222 holat, ustama ruxsatdan 3 baravargacha, 2,18 mlrd; ishonch telefoni 1159",
+   "topic_type": "Pul / narx (Narxlar seriyasi) — PIPELINE bayram rejasi 3-band (DORI)",
+   "series": "Narxlar #4",
+   "version": "V2 sun'iy yo'ldosh (kambagallik film.py asosida: dorixona xochlari, hisoblagichlar, 14 viloyat issiq shkala + reyting ro'yxati, 1159 kartasi)",
+   "variants": [
+    "A (tanlandi, 5/5): DORI — shaxsan ha (dori puli), viloyat ha (2025 14 hudud), guruh+zarba ha (765 dorixona, 267 ming marta), farq ha (Surxondaryo 1,57 mlrd vs Jizzax 56 mln, ~28x), ulashish ha (g'azab + 1159 foydali)",
+    "B (3/5, rad): HAVO zaxira — Toshkent yoqilg'i 54–57% (anhor 27.12), viloyat yo'q, farq kichik",
+    "C (rad): yoshlar ishsizligi — 3-yan kechqurun rejada"
+   ],
+   "choice_reason": "Payshanba ertalab: V8 to'xtatilgan (YO'Q). Bayram rejasi 31-dek am = DORI + next_promise. last_30dT captionlarda dori mavzusi yo'q. Kechagi kechki V5 -> bugun V2. 2025 viloyat raqamlari qo'shildi (14 hudud, o'z viloyatini qidiradi). Dorixona nomi aytilmadi; 2025 va 2026 summalari solishtirilmadi (2025 ulgurji dorixonalar ham kiradi).",
+   "sources": [
+    "spot.uz/oz/2026/11/30/drug-prices (281+ dorixona, 166 222 holat, 2,18 mlrd, 3 baravargacha)",
+    "uz.kursiv.media 2026-11-30 (2,2 mlrd)",
+    "kun.uz/en 2026/11/30 (1159, reyestr)",
+    "uz.kursiv.media 2026-02-05 va anhor.uz (2025: 765 dorixona, 267 456 holat, 7,95 mlrd, viloyatlar)",
+    "kun.uz/en 2026/02/06 (2025 davri tasdiqlandi)"
+   ],
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2026-12-31-dori/video.mp4",
+   "duration_s": 46.5,
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "gsGLXI1yZYw3xAMKgzU4",
+    "credits": 399,
+    "word_timing": "media.words",
+    "note": "109 so'z = 44,3 s"
+   },
+   "caption": "Nega dorixonalar bir yilda bizdan qariyb 8 milliard so'm ortiqcha oldi? 💊\n\nO'tgan yili (2025) 765 ta dorixona dori narxini ruxsat etilgan ustamadan ko'p oshirgan — 267 ming marta! Jami 7,95 mlrd so'm.\nEng ko'pi:\n1. Surxondaryo — 1,6 mlrd so'm\n2. Toshkent shahri — 1,4 mlrd\n3. Samarqand — 1,2 mlrd\nEng kami Jizzaxda — 56 mln.\n\nBu yil ham to'xtamadi: 281 dan ortiq dorixona ustamani ruxsat etilganidan 3 baravargacha oshirgan, yana 2,18 mlrd so'm. Raqobat qo'mitasi aniqlangan holatlar bo'yicha choralar ko'rilganini aytgan; 2025-yildagi summa iste'molchilar foydasiga qayta hisoblangan.\n\nDorini qimmat sotishsa — Raqobat qo'mitasi ishonch telefoni 1159. Narxni Farmatsevtika tarmog'ini rivojlantirish agentligi reyestrida tekshirsa bo'ladi.\n\nNarxlar #4 — raqamlar ortidagi O'zbekiston\n\nSizga dorini qimmat sotishganmi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n🔔 Obuna bo'ling — kechqurun: 1-yanvardan cho'ntagingizda nima o'zgaradi?\n\nManba: Raqobat qo'mitasi — 2025-yil yakuni, viloyatlar bo'yicha (kursiv.media 5.02.2026, kun.uz 6.02.2026); 2026-yil (spot.uz, kursiv.media, kun.uz 30.11.2026). Raqamlar yaxlitlangan; dorixona nomlari e'lon qilinmagan\n\n#dori #dorixona #narx #ozbekiston #surxondaryo\n"
   }
  ],
  "stories": [
@@ -1389,6 +1428,21 @@
     "stories/2026-12-30-pm-q.jpg",
     "stories/2026-12-30-pm-a.jpg"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "am",
+   "type": "quiz",
+   "q": "QAYSI VILOYATDA DORIXONALAR ENG KO'P ORTIQCHA PUL OLGAN? (2025)",
+   "ok": "B Surxondaryo 1,6 mlrd (Toshkent sh. 1,4; Samarqand 1,2)",
+   "media_ids": [
+    "18195981151410164",
+    "18122530160173389"
+   ],
+   "files": [
+    "stories/2026-12-31-am-q.jpg",
+    "stories/2026-12-31-am-a.jpg"
+   ]
   }
  ],
  "errors": [
@@ -1681,6 +1735,27 @@
    "error": "push'dan keyin ~2 daqiqa 404",
    "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
    "resolved": "2026-12-30 pm: 200 video/mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi sessiyada yo'q (am)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2026-12-31 am: push ishladi"
+  },
+  {
+   "date": "2026-12-31",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (am)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2026-12-31 am: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2026-12-31",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~2,5 daqiqa 404",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2026-12-31 am: 200 video/mp4"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -5858,13 +5933,219 @@
     "2026-12-29": 0
    },
    "notes": "28-dek boylik (HO) Windsor javobida yo'q (arxivlangan bo'lishi mumkin). Oxirgi 3 kunda HO viloyat postlari past: suv-tarifi 3,2k, kambagallik 1,4k; V2 qo'shnilar (yashash-minimumi) 47k, go'sht 78k. 29-dek yangi obunachi 0 (Windsor kechikishi bo'lishi mumkin)."
+  },
+  {
+   "taken_at": "2026-12-31T08:50+05:00",
+   "period": "last_30dT (21 media; 14 kunlik + takror tekshiruvi)",
+   "media": [
+    {
+     "date": "2026-12-02",
+     "slug": "ajrim",
+     "views": 57567,
+     "shares": 4527,
+     "share_pct": 7.86,
+     "skip_rate_pct": 25.1,
+     "avg_watch_s": 25.8
+    },
+    {
+     "date": "2026-12-04",
+     "slug": "qashqadaryodan ketish",
+     "views": 174547,
+     "shares": 7036,
+     "share_pct": 4.03,
+     "skip_rate_pct": 21.9,
+     "avg_watch_s": 29.7
+    },
+    {
+     "date": "2026-12-06",
+     "slug": "uy narxi",
+     "views": 82394,
+     "shares": 4316,
+     "share_pct": 5.24,
+     "skip_rate_pct": 31.3,
+     "avg_watch_s": 23.1
+    },
+    {
+     "date": "2026-12-08",
+     "slug": "to'ylar",
+     "views": 18416,
+     "shares": 147,
+     "share_pct": 0.8,
+     "skip_rate_pct": 24.2,
+     "avg_watch_s": 25.5
+    },
+    {
+     "date": "2026-12-14",
+     "slug": "qoshtepa",
+     "views": 121520,
+     "shares": 317,
+     "share_pct": 0.26,
+     "skip_rate_pct": 23.2,
+     "avg_watch_s": 29.4
+    },
+    {
+     "date": "2026-12-15",
+     "slug": "shohimardon",
+     "views": 10467,
+     "shares": 81,
+     "share_pct": 0.77,
+     "skip_rate_pct": 26.1,
+     "avg_watch_s": 28.7
+    },
+    {
+     "date": "2026-12-16",
+     "slug": "uchquduq-uran",
+     "views": 36822,
+     "shares": 157,
+     "share_pct": 0.43,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 26.3
+    },
+    {
+     "date": "2026-12-17",
+     "slug": "vaxon",
+     "views": 24732,
+     "shares": 17,
+     "share_pct": 0.07,
+     "skip_rate_pct": 19.7,
+     "avg_watch_s": 27.1
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 653141,
+     "shares": 18554,
+     "share_pct": 2.84,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 26.0
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "benzin-oylik",
+     "views": 20205,
+     "shares": 178,
+     "share_pct": 0.88,
+     "skip_rate_pct": 28.7,
+     "avg_watch_s": 18.3
+    },
+    {
+     "date": "2026-12-23",
+     "slug": "soz-jangi",
+     "views": 28070,
+     "shares": 73,
+     "share_pct": 0.26,
+     "skip_rate_pct": 24.7,
+     "avg_watch_s": 38.4
+    },
+    {
+     "date": "2026-12-24",
+     "slug": "avariya",
+     "views": 41295,
+     "shares": 212,
+     "share_pct": 0.51,
+     "skip_rate_pct": 29.7,
+     "avg_watch_s": 20.1
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "pasport",
+     "views": 55631,
+     "shares": 126,
+     "share_pct": 0.23,
+     "skip_rate_pct": 19.6,
+     "avg_watch_s": 22.9
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "gaz-tarif",
+     "views": 18127,
+     "shares": 107,
+     "share_pct": 0.59,
+     "skip_rate_pct": 28.9,
+     "avg_watch_s": 16.7
+    },
+    {
+     "date": "2026-12-26",
+     "slug": "svet",
+     "views": 14937,
+     "shares": 127,
+     "share_pct": 0.85,
+     "skip_rate_pct": 34.5,
+     "avg_watch_s": 21.7
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "migrant",
+     "views": 19722,
+     "shares": 69,
+     "share_pct": 0.35,
+     "skip_rate_pct": 23.1,
+     "avg_watch_s": 21.4
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 78337,
+     "shares": 166,
+     "share_pct": 0.21,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 21.5
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "suv-tarifi",
+     "views": 3530,
+     "shares": 4,
+     "share_pct": 0.11,
+     "skip_rate_pct": 33.8,
+     "avg_watch_s": 13.8
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "yashash-minimumi",
+     "views": 49742,
+     "shares": 188,
+     "share_pct": 0.38,
+     "skip_rate_pct": 22.2,
+     "avg_watch_s": 20.5
+    },
+    {
+     "date": "2026-12-30",
+     "slug": "dasturxon",
+     "views": 879,
+     "shares": 0,
+     "share_pct": 0.0,
+     "skip_rate_pct": 39.0,
+     "avg_watch_s": 9.5
+    },
+    {
+     "date": "2026-12-30",
+     "slug": "jarimalar",
+     "views": 10528,
+     "shares": 102,
+     "share_pct": 0.97,
+     "skip_rate_pct": 26.8,
+     "avg_watch_s": 19.3
+    }
+   ],
+   "followers_total": 2346,
+   "new_followers_by_day": {
+    "2026-12-24": 42,
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 32,
+    "2026-12-29": 16,
+    "2026-12-30": 0
+   },
+   "notes": "Obunachi 2331 -> 2346 (+15 kechadan). 29-dek 16 (kecha 0 edi — kechikish tasdiqlandi); 30-dek 0 hozircha kechikish bo'lishi mumkin. Jarimalar (seriya 1-qism, regular) 10,5k / 1% ulashish; dasturxon (trial, V5) 12 soatda 0,9k, skip 39%. Kambag'allik va boylik Windsor javobida yo'q (arxivlangan bo'lishi mumkin). Eng yuqori ulashish hali ham ajrim 7,9%, uy narxi 5,2%, qashqadaryo 4,0%, gaz 2,8%."
   }
  ],
  "next_promise": {
   "date": "2026-12-31",
-  "slot": "am",
-  "topic": "DORI: dorixonalar ustamani oshirib qancha ortiqcha pul oldi (Raqobat qo'mitasi, spot 30.11) — PIPELINE bayram rejasi 3-band, V2",
-  "series": "Narxlar #4",
-  "notes": "Videoda 'Obuna bo'ling — ertaga: dorixonalar qancha ortiqcha pul oldi?' deb aytildi. 3-yan am — Biz va qo'shnilar 2-qism MASHINA (va'da qilingan). 4-yan NARXLAR endi Narxlar #5."
+  "slot": "pm",
+  "topic": "1-YANVARDAN cho'ntakda nima o'zgaradi (PIPELINE bayram rejasi 4-band; faqat kuchga kirgani tasdiqlanganlari), TRIAL",
+  "series": "Narxlar #5",
+  "notes": "Videoda 'Obuna bo'ling, kechqurun: yangi yildan cho'ntagingizda nima o'zgaradi?' deb aytildi. 4-yan NARXLAR endi Narxlar #6 (agar pm Narxlar #5 bo'lsa). 3-yan am — Biz va qo'shnilar 2-qism MASHINA."
  }
 }
