@@ -1122,6 +1122,48 @@
    "caption_file": "episodes/2026-12-31-1-yanvardan/caption.txt",
    "duration_s": 53.2,
    "next_promise": "ertaga: kontrakt puli necha oylikka teng?"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "am",
+   "slug": "2027-01-01-kontrakt",
+   "status": "posted",
+   "reel_type": "regular",
+   "media_id": "18115380977528099",
+   "posted_at": "2027-01-01T09:20+05:00",
+   "youtube_video_id": null,
+   "youtube_note": "ertalab YouTube'ga yuklanmaydi (Windsor limiti)",
+   "topic": "Kontrakt necha oylikka teng: TDYU kunduzgi bakalavr 16,7 -> 22,5 mln; viloyat o'rtacha oyligiga nisbatan Toshkent sh. ~1,8, Navoiy 2,55, Qashqadaryo 4,53, Surxondaryo 4,51 oylik; O'zMU eng arzoni 8,14 mln, super-kontrakt 3x gacha (yuristlik 37,1 mln = Qashqadaryo 7,5 oylik)",
+   "topic_type": "Pul / narx (Narxlar seriyasi) — PIPELINE bayram rejasi 5-band (KONTRAKT) + next_promise",
+   "series": "Narxlar #6",
+   "version": "V2 sun'iy yo'ldosh (dori film.py asosida: Qashqadaryo hook, 14 viloyat 'necha oylik' issiq shkala, kontrakt vs oylik ustunlari, qalpoq ikonkalari)",
+   "variants": [
+    "A (tanlandi, 5/5): kontrakt necha oylik viloyatlarda — shaxsan ha (bola o'qishi), viloyat ha (14 hudud), guruh+zarba ha ('qashqadaryolik ota'), farq ha (4,5 vs 1,8 = 2,5x), ulashish ha",
+    "B (4/5): TDYU tabaqalashtirilgan 270 mln — viloyat yo'q; raqam ikkinchi manbada tasdiqlanmadi, O'zMU 3x qoidasiga zid -> ishlatilmadi",
+    "C (4/5): OTMlar o'rtasida kontrakt farqi (O'zMU 8,1 vs TDYU 22,5) — viloyat yo'q; A ichiga qo'shildi"
+   ],
+   "choice_reason": "Juma ertalab, V8 to'xtatilgan (YO'Q). next_promise + bayram rejasi = KONTRAKT; last_30dT captionlarda kontrakt yo'q. Oxirgi post (1-yanvardan) Narxlar/V5 -> bugun V2.",
+   "sources": [
+    "infoedu.uz/tdyu-kontrakt-narxlari-46-foizgacha-oshdi (2.09.2026, yangil. 26.10.2026: 16 695 000 -> 22 496 700)",
+    "infoedu.uz/ozmu-kontrakt-super-kontrakt-narxlari-2026-2027 (6.09.2026: 8 140 000 – 12 375 000; super 1,5–3x)",
+    "talimxabarlari.uz/78472 (5.09.2026, super-kontrakt qoidasi)",
+    "spot.uz/oz/2026/10/27/salary (14 hudud o'rtacha oylik yanv–sent 2026)",
+    "uz.kursiv.media 2026-10-27 (7 274,1 ming, +18%)"
+   ],
+   "calc": "22 496,7/12 300,8=1,83; /8 820,5=2,55; /4 969,7=4,53; /4 988,9=4,51; 12 375x3=37 125 /4 969,7=7,47; 2025 oylik 7 274,1/1,18=6 164; kontrakt +34,8% vs oylik +18%",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2027-01-01-kontrakt/video.mp4",
+   "duration_s": 53.08,
+   "thumb_offset": 4500,
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "QT0LSgddHpUp5OSz3VGa",
+    "credits": 877,
+    "word_timing": "media.words",
+    "note": "120 so'z = 50,9 s"
+   },
+   "next_promise": "ertaga: Qozog'istonga endi ruxsatnoma kerakmi?",
+   "caption": "Nega qashqadaryolik ota farzandini yuristlikka o'qitish uchun 4,5 oylik maoshini berishi kerak? 🎓\n\nToshkent davlat yuridik universiteti, kunduzgi bakalavr, 1 yillik kontrakt: o'tgan yili 16,7 mln so'm, bu yil 22,5 mln. Kontrakt bir yilda oylikdan deyarli 2 baravar tez qimmatladi (o'rtacha oylik 6,2 → 7,3 mln).\n\nShu kontrakt necha oylikka teng (viloyatdagi o'rtacha oylik bilan):\nToshkent shahri — qariyb 2 oylik (12,3 mln)\nNavoiy — 2,5 oylik\nQashqadaryo va Surxondaryo — 4,5 oylik\n\nMilliy universitetda eng arzoni 8,1 mln. Ball ozgina yetmasa (super-kontrakt) — 3 baravargacha: yuristlikda 37 mln, qashqadaryolik uchun 7,5 oylik maosh.\n\nNarxlar #6 — raqamlar ortidagi O'zbekiston\n\nSizning viloyatingizda kontrakt necha oylik? Izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n🔔 Obuna bo'ling — ertaga: Qozog'istonga endi ruxsatnoma kerakmi?\n\nManba: TDYU kontrakt miqdorlari 2026/2027 (infoedu.uz, 2.09.2026); O'zMU kontrakt va super-kontrakt tartibi 2026/2027 (infoedu.uz 6.09.2026, talimxabarlari.uz 5.09.2026); o'rtacha oylik — Milliy statistika qo'mitasi, yanvar–sentabr 2026 (spot.uz, kursiv.media 27.10.2026). O'rtacha oylik — hisoblangan, soliqqacha; 2025 oyligi va \"necha oylik\" — o'z hisobimiz, yaxlitlangan\n\n#kontrakt #talaba #universitet #qashqadaryo #ozbekiston\n"
   }
  ],
  "stories": [
@@ -1485,6 +1527,21 @@
     "stories/2026-12-31-pm-q.jpg",
     "stories/2026-12-31-pm-a.jpg"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "am",
+   "type": "quiz",
+   "q": "QAYSI VILOYATDA KONTRAKT ENG KO'P OYLIKKA TENG?",
+   "ok": "B Qashqadaryo 4,5 oylik (Navoiy 2,5; Toshkent sh. ~2)",
+   "media_ids": [
+    "17882709156573382",
+    "18451048144183585"
+   ],
+   "files": [
+    "stories/2027-01-01-am-q.jpg",
+    "stories/2027-01-01-am-a.jpg"
+   ]
   }
  ],
  "errors": [
@@ -1826,6 +1883,34 @@
    "error": "pyshp/shapely o'rnatilmagan edi (pm)",
    "next": "pip install --break-system-packages pyshp shapely scipy",
    "resolved": "2026-12-31 pm: o'rnatildi"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi sessiyada yo'q (am)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2027-01-01 am: push ishladi"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (am)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2027-01-01 am: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~2 daqiqa 404",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2027-01-01 am: 200 video/mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "storis",
+   "error": "make_quiz_story variantlarga harfni o'zi qo'shadi — 'A Navoiy' berilsa 'A A Navoiy' chiqadi",
+   "next": "variantlarni harfsiz ber",
+   "resolved": "2027-01-01 am: qayta yasaldi"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -6352,13 +6437,74 @@
     }
    ],
    "notes": "Yangi obunachi 27-dek 68 -> 30-dek 0 (pasayish). Oxirgi 3 kun ko'rishlar keskin tushgan (dasturxon 1,2k, dori 0,45k); jarimalar ulashish 1,07% — 14 kunda gazdan keyin eng yaxshi nisbat."
+  },
+  {
+   "taken_at": "2027-01-01T09:25+05:00",
+   "period": "last_30dT (Windsor 19 media qaytardi; 28–31-dek ba'zi postlar ro'yxatda yo'q)",
+   "followers_total": 2362,
+   "new_followers_by_day": {
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 32,
+    "2026-12-29": 16,
+    "2026-12-30": 37,
+    "2026-12-31": 0
+   },
+   "media": [
+    {
+     "date": "2026-12-31",
+     "slug": "1-yanvardan (trial, <1 kun)",
+     "views": 846,
+     "shares": 0,
+     "skip_rate_pct": 40.3,
+     "avg_watch_s": 12.4
+    },
+    {
+     "date": "2026-12-30",
+     "slug": "jarimalar (seriya 1)",
+     "views": 12031,
+     "shares": 126,
+     "share_pct": 1.05,
+     "skip_rate_pct": 27.0,
+     "avg_watch_s": 19.4
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "yashash-minimumi",
+     "views": 50961,
+     "shares": 193,
+     "share_pct": 0.38,
+     "skip_rate_pct": 22.3,
+     "avg_watch_s": 20.5
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 78365,
+     "shares": 166,
+     "share_pct": 0.21,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 21.5
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 658149,
+     "shares": 18597,
+     "share_pct": 2.83,
+     "skip_rate_pct": 25.5,
+     "avg_watch_s": 25.9
+    }
+   ],
+   "takeaway": "Jarimalar (seriya 1-qism) 12k — ko'rish kam, lekin ulashish/ko'rish 1,05% (gazdan keyin eng yuqorilardan); 31-dek obuna 0 (bayram kuni)."
   }
  ],
  "next_promise": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slot": "am",
-  "topic": "Kontrakt puli necha oylikka teng? (PIPELINE bayram rejasi 5-band: TDYU bakalavr 22,5 mln, magistr 18,6->24,4 mln; O'zMU 8,1–12,4 mln — qayta tekshir, o'rtacha/mediana oylikka nisbatan)",
-  "series": "Narxlar #6 (shunda 4-yan NARXLAR = Narxlar #7)",
-  "notes": "Videoda 'Obuna bo'ling — ertaga: kontrakt puli necha oylikka teng?' deb aytildi."
+  "topic": "Qozog'iston ruxsatnomasi (QazETA): 1-yan Ostona/Olmaota aeroportlari, 1-mart boshqa punktlar, 1-iyul majburiy — narxi va kimga tegishini tekshir (PIPELINE bayram rejasi 7-band, V2)",
+  "series": "Biz vs qo'shnilar / Narxlar — run hal qiladi",
+  "notes": "Videoda 'Obuna bo'ling, ertaga: Qozog'istonga endi ruxsatnoma kerakmi?' deyildi."
  }
 }
