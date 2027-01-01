@@ -1164,6 +1164,48 @@
    },
    "next_promise": "ertaga: Qozog'istonga endi ruxsatnoma kerakmi?",
    "caption": "Nega qashqadaryolik ota farzandini yuristlikka o'qitish uchun 4,5 oylik maoshini berishi kerak? 🎓\n\nToshkent davlat yuridik universiteti, kunduzgi bakalavr, 1 yillik kontrakt: o'tgan yili 16,7 mln so'm, bu yil 22,5 mln. Kontrakt bir yilda oylikdan deyarli 2 baravar tez qimmatladi (o'rtacha oylik 6,2 → 7,3 mln).\n\nShu kontrakt necha oylikka teng (viloyatdagi o'rtacha oylik bilan):\nToshkent shahri — qariyb 2 oylik (12,3 mln)\nNavoiy — 2,5 oylik\nQashqadaryo va Surxondaryo — 4,5 oylik\n\nMilliy universitetda eng arzoni 8,1 mln. Ball ozgina yetmasa (super-kontrakt) — 3 baravargacha: yuristlikda 37 mln, qashqadaryolik uchun 7,5 oylik maosh.\n\nNarxlar #6 — raqamlar ortidagi O'zbekiston\n\nSizning viloyatingizda kontrakt necha oylik? Izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n🔔 Obuna bo'ling — ertaga: Qozog'istonga endi ruxsatnoma kerakmi?\n\nManba: TDYU kontrakt miqdorlari 2026/2027 (infoedu.uz, 2.09.2026); O'zMU kontrakt va super-kontrakt tartibi 2026/2027 (infoedu.uz 6.09.2026, talimxabarlari.uz 5.09.2026); o'rtacha oylik — Milliy statistika qo'mitasi, yanvar–sentabr 2026 (spot.uz, kursiv.media 27.10.2026). O'rtacha oylik — hisoblangan, soliqqacha; 2025 oyligi va \"necha oylik\" — o'z hisobimiz, yaxlitlangan\n\n#kontrakt #talaba #universitet #qashqadaryo #ozbekiston\n"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "pm",
+   "slug": "2027-01-01-chaqaloqlar",
+   "status": "posted",
+   "reel_type": "trial",
+   "trial_params": {
+    "graduation_strategy": "SS_PERFORMANCE"
+   },
+   "media_id": "17874984531662608",
+   "posted_at": "2027-01-01T20:05+05:00",
+   "youtube_video_id": "i0ayL6Hzhlk",
+   "youtube_url": "https://www.youtube.com/watch?v=i0ayL6Hzhlk",
+   "topic": "Yilning birinchi chaqaloqlari (1-yanvar 17:00 gacha): 2027 — 902 (7 yildagi eng kam; 2026 1 094, 2022 1 448); Samarqand 118, Farg'ona 138->109, Surxondaryo 135->96, Namangan 90, Andijon 68, Sirdaryo 19->20; 480 o'g'il / 422 qiz (2026: 539/555), 9 juft egizak",
+   "topic_type": "Viloyat va hayot (oila/bola) — PIPELINE bayram rejasi 6-band",
+   "series": "Viloyatlar #3",
+   "version": "Hidden Origins (suv-tarifi film.py asosida; 6 hudud bo'yalgan — vazirlik faqat 6 tasini e'lon qildi; 7 yillik ustunlar paneli, o'g'il/qiz paneli)",
+   "variants": [
+    "A (tanlandi, 5/5): birinchi chaqaloqlar — shaxsan ha (oila/bola), viloyat ha (6 hudud + 'viloyatingizda nechta?'), guruh+zarba ha ('7 yildagi eng kam'), farq ha (1 448 -> 902; Samarqand 118 vs Sirdaryo 20), ulashish ha (hayrat)",
+    "B (3/5, rad): HAVO — Toshkent havosi (zaxira, anhor 27.12) — faqat Toshkent, viloyat yo'q",
+    "C (3/5, rad): yoshlar ishsizligi — 3-yan kechqurun rejada, oldindan olinmaydi; 2025 raqami"
+   ],
+   "choice_reason": "Juma kechqurun: V8 to'xtatilgan (YO'Q). Bayram rejasi 6-band: yangi 2027 raqami chiqqan (vazirlik, 17:00 holatiga) -> shu mavzu, HO. Ertalab V2 (Narxlar) -> kechqurun HO, boshqa tur. 18-dek 'tug'ilish' (9 oy, Toshkent) boshqa ko'rsatkich va Windsor'da yo'q (arxivlangan); muallif 29-dek shu mavzuni o'zi rejalashtirgan. Sabab aytilmadi (savol qilib qo'yildi).",
+   "sources": [
+    "gazeta.uz/oz/2027/01/01/births (902, 480/422, 9 egizak, 6 viloyat, 2021–2026 qatori)",
+    "kun.uz 1.01.2027 (xuddi shu)",
+    "yuz.uz 1.01.2027",
+    "anhor.uz/uzl/news/1-yanvar-kuni-qancha-chaqaloq-tugildi (2026: 17:00, 1 094, 539/555, viloyatlar)"
+   ],
+   "calc": "1094-902=192; 1448-902=546; 138-109=29; 135-96=39; 20-19=+1",
+   "video_url": "https://khafiz13.github.io/xu11as_v/episodes/2027-01-01-chaqaloqlar/video.mp4",
+   "duration_s": "46.2",
+   "caption": "Nega Yangi yilning birinchi kuni chaqaloqlar 7 yildagi eng kam tug'ildi? 👶\n\n1-yanvar kuni soat 17:00 gacha O'zbekistonda 902 ta chaqaloq dunyoga keldi. O'tgan yili shu paytgacha 1 094 ta edi, 2022-yilda esa 1 448 ta.\nEng ko'pi Samarqandda — 118 ta. Farg'ona 138 tadan 109 taga, Surxondaryo 135 tadan 96 taga tushdi. Sirdaryoda esa aksincha: 19 tadan 20 taga.\nBu yil o'g'il bolalar ko'proq: 480 o'g'il, 422 qiz (o'tgan yili 539 va 555 edi), 9 juft egizak.\n\nViloyatlar #3 — raqamlar ortidagi O'zbekiston\n\nSizningcha, nega kamaydi? Viloyatingizni izohda yozing 👇\n📌 Saqlab qo'ying va do'stingizga yuboring\n🔔 Obuna bo'ling — ertaga: Qozog'istonga endi ruxsatnoma kerakmi?\n\nManba: Sog'liqni saqlash vazirligi, 1-yanvar soat 17:00 holatiga (gazeta.uz, kun.uz 1.01.2027; 2026 — anhor.uz 1.01.2026). Vazirlik 14 hududdan 6 tasining raqamini e'lon qildi. Farqlar — o'z hisobimiz\n\n#chaqaloq #yangiyil #ozbekiston #samarqand #statistika\n",
+   "elevenlabs": {
+    "voice": "agoC45V78njTIxYzwmSb",
+    "model": "eleven_v4",
+    "flow_id": "Lq4pSUr8kOSFiwf7uVVg",
+    "credits": 775,
+    "word_timing": "media.words",
+    "note": "43,5 s, 1 take"
+   }
   }
  ],
  "stories": [
@@ -1542,6 +1584,21 @@
     "stories/2027-01-01-am-q.jpg",
     "stories/2027-01-01-am-a.jpg"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "pm",
+   "type": "quiz",
+   "q": "1-YANVAR KUNI QAYSI VILOYATDA ENG KO'P CHAQALOQ TUG'ILDI?",
+   "ok": "B Samarqand 118 (Farg'ona 109, Surxondaryo 96)",
+   "media_ids": [
+    "18105997250410719",
+    "18088747445541491"
+   ],
+   "files": [
+    "stories/2027-01-01-pm-q.jpg",
+    "stories/2027-01-01-pm-a.jpg"
+   ]
   }
  ],
  "errors": [
@@ -1911,6 +1968,41 @@
    "error": "make_quiz_story variantlarga harfni o'zi qo'shadi — 'A Navoiy' berilsa 'A A Navoiy' chiqadi",
    "next": "variantlarni harfsiz ber",
    "resolved": "2027-01-01 am: qayta yasaldi"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi sessiyada yo'q (pm)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2027-01-01 pm: push ishladi"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (pm)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2027-01-01 pm: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~90 s 404",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2027-01-01 pm: 200 video/mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "render (shrift)",
+   "error": "Poppins'da '→' belgisi yo'q — stills'da kvadrat chiqdi",
+   "next": "film.py matnlarida '→' o'rniga '»' ishlat",
+   "resolved": "2027-01-01 pm: renderdan oldin tuzatildi"
+  },
+  {
+   "date": "2027-01-01",
+   "step": "mosaic extentlari",
+   "error": "uz/tash mozaika koordinatalari repoda yozilmagan edi",
+   "next": "uz: mosaic('uz',8,52,78,30,50); tash: mosaic('tash',9,68.3,71.6,39.8,42.6) — ishladi, kadr to'liq",
+   "resolved": "2027-01-01 pm"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -6498,13 +6590,82 @@
     }
    ],
    "takeaway": "Jarimalar (seriya 1-qism) 12k — ko'rish kam, lekin ulashish/ko'rish 1,05% (gazdan keyin eng yuqorilardan); 31-dek obuna 0 (bayram kuni)."
+  },
+  {
+   "taken_at": "2027-01-01T19:50+05:00",
+   "period": "last_30dT (Windsor 20 media)",
+   "followers_total": 2371,
+   "new_followers_by_day": {
+    "2026-12-25": 42,
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 32,
+    "2026-12-29": 16,
+    "2026-12-30": 37,
+    "2026-12-31": 0
+   },
+   "media": [
+    {
+     "date": "2027-01-01",
+     "slug": "kontrakt (regular, ~16 soat)",
+     "views": 3846,
+     "shares": 1,
+     "skip_rate_pct": 27.6,
+     "avg_watch_s": 15.1
+    },
+    {
+     "date": "2026-12-31",
+     "slug": "1-yanvardan (trial, ~29 soat)",
+     "views": 1739,
+     "shares": 1,
+     "skip_rate_pct": 39.4,
+     "avg_watch_s": 12.5
+    },
+    {
+     "date": "2026-12-30",
+     "slug": "jarimalar (seriya 1)",
+     "views": 12206,
+     "shares": 126,
+     "share_pct": 1.03,
+     "skip_rate_pct": 27.0,
+     "avg_watch_s": 19.4
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "yashash-minimumi",
+     "views": 51368,
+     "shares": 198,
+     "share_pct": 0.39,
+     "skip_rate_pct": 22.3,
+     "avg_watch_s": 20.5
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 78397,
+     "shares": 168,
+     "share_pct": 0.21,
+     "skip_rate_pct": 25.0,
+     "avg_watch_s": 21.5
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 660871,
+     "shares": 18605,
+     "share_pct": 2.82,
+     "skip_rate_pct": 25.6,
+     "avg_watch_s": 25.9
+    }
+   ],
+   "takeaway": "Bayram kunlari (31-dek, 1-yan) postlari juda past: 1-yanvardan 1,7k (skip 39%), kontrakt 3,8k; 31-dek obuna 0. Yashash minimumi 51k va go'sht 78k hali o'sishda. Eng kuchli ulashish hamon gaz (2,8%) va ko'chish (4%)."
   }
  ],
  "next_promise": {
   "date": "2027-01-02",
   "slot": "am",
-  "topic": "Qozog'iston ruxsatnomasi (QazETA): 1-yan Ostona/Olmaota aeroportlari, 1-mart boshqa punktlar, 1-iyul majburiy — narxi va kimga tegishini tekshir (PIPELINE bayram rejasi 7-band, V2)",
-  "series": "Biz vs qo'shnilar / Narxlar — run hal qiladi",
-  "notes": "Videoda 'Obuna bo'ling, ertaga: Qozog'istonga endi ruxsatnoma kerakmi?' deyildi."
+  "topic": "Qozog'iston ruxsatnomasi (QazETA) — PIPELINE bayram rejasi 7-band, V2",
+  "series": "run hal qiladi",
+  "notes": "1-yan am va pm videolari ikkalasi ham 'Obuna bo'ling, ertaga: Qozog'istonga endi ruxsatnoma kerakmi?' dedi."
  }
 }
