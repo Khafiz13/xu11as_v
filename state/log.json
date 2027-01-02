@@ -1206,6 +1206,31 @@
     "word_timing": "media.words",
     "note": "43,5 s, 1 take"
    }
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "am",
+   "slug": "2027-01-02-qazeta",
+   "status": "posted",
+   "reel_type": "regular",
+   "media_id": "18038020049883196",
+   "posted_at": "2027-01-02T09:05+05:00",
+   "youtube_video_id": null,
+   "topic": "QazETA — Qozog'istonga kirish elektron ruxsatnomasi: 1-yan Ostona/Olmaota aeroportlari, 1-mart barcha punktlar, 30-iyungacha faqat ogohlantirish, 1-iyuldan ruxsatnomasiz kiritilmaydi; 72 soat oldin, bepul, 180 kun; 16 yoshgacha va 65 dan kattalarga kerak emas; 2026 yan-noy o'zbekistonliklar Qozog'istonga 1 280 778 marta (turistik maqsadda, stat)",
+   "topic_type": "Qo'shni davlat / chegara — PIPELINE bayram rejasi 7-band",
+   "series": "Biz vs qo'shnilar #2",
+   "version": "V2 sun'iy yo'ldosh (jarimalar film.py asosida: Qozog'iston qizil porlash, O'zb sariq, UZ-KZ chegara pulsi, aeroport pinlari, 4 bosqichli timeline kartalari, 72/bepul/180 plitkalari, Toshkent->Qozog'iston oqim strelkalari, 1 280 000 hisoblagich)",
+   "variants": [
+    "A (tanlandi, 4/5): QazETA — shaxsan ha (ish/safar, chegara), viloyat yo'q, guruh+zarba ha ('ruxsatnomasiz chegaradan qaytarishadi'), farq ha (1,28 mln safar, 1-iyuldan kiritmaydi), ulashish ha (foydali, 'boradigan do'stingizga')",
+    "B (3/5, rad): HAVO — Toshkent havosi (zaxira) — faqat Toshkent",
+    "C (3/5, rad): yoshlar ishsizligi — 3-yan kechqurun rejada"
+   ],
+   "choice_reason": "V8 to'xtatilgan (YO'Q). next_promise + bayram rejasi 7-band: QazETA, V2; kechqurun Viloyatlar (HO) — versiyalar takrorlanmaydi. Narx/boj bepul ekani 4 manbada tasdiqlandi; ID-karta bo'yicha manbalar zid — ishlatilmadi; Ranking.kz 3,97 mln kesishuv o'rniga rasmiy stat.uz raqami olindi.",
+   "voice": "ElevenLabs eleven_v4 Davronbek, 1 take, 48 s",
+   "duration_s": 49.9,
+   "caption": "Nega 1-iyuldan ruxsatnomasi yo'q o'zbekistonlikni Qozog'iston chegarasidan qaytarishadi? 🛂\n\nQozog'iston kirish uchun elektron ruxsatnoma joriy qildi — QazETA:\n✈️ 1-yanvardan — Ostona va Olmaota aeroportlarida\n🚗 1-martdan — hamma chegara punktlarida\n⚠️ 30-iyungacha ruxsatnomasiz ham kiritadi, faqat ogohlantiradi. 1-iyuldan — kiritmaydi.\n\n📱 Ariza QazETA ilovasi yoki qazeta.kz orqali, safardan kamida 72 soat oldin. Hozircha bepul, 180 kun amal qiladi, bir necha marta kirish mumkin. Bir safarda bo'lish muddati o'zgarmaydi.\n👶👴 16 yoshgacha bolalar va 65 yoshdan kattalarga kerak emas.\n\nO'tgan yili 11 oyda o'zbekistonliklar Qozog'istonga 1 million 280 ming marta safar qilgan.\n\nBiz vs qo'shnilar #2 — raqamlar ortidagi O'zbekiston\n\nSiz Qozog'istonga borasizmi? Izohda yozing 👇\n📌 Saqlab qo'ying va Qozog'istonga boradigan do'stingizga yuboring\n🔔 Obuna bo'ling — ertaga: Cobalt kimga qimmat?\n\nManba: Qozog'iston Hukumatining 10.10.2026 dagi 890-son qarori; QR TIV (kapital.kz 2.12.2026, exclusive.kz 16.11.2026, airpress.kz 1.01.2027, spot.uz 3.11.2026, anhor.uz 14.10.2026); safarlar — Milliy statistika qo'mitasi, yanvar–noyabr 2026, turistik maqsadda (anhor.uz 16.12.2026). Yakuniy qarorni chegarachi qabul qiladi.\n\n#qazeta #qozogiston #ozbekiston #chegara #sayohat\n",
+   "next_promise": "ertaga: Cobalt kimga qimmat? (Biz va qo'shnilar 2-qism)",
+   "url": "https://khafiz13.github.io/xu11as_v/episodes/2027-01-02-qazeta/video.mp4"
   }
  ],
  "stories": [
@@ -1598,6 +1623,21 @@
    "files": [
     "stories/2027-01-01-pm-q.jpg",
     "stories/2027-01-01-pm-a.jpg"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "am",
+   "type": "quiz",
+   "q": "QOZOG'ISTONGA RUXSATNOMASIZ KIRISH QACHONDAN TAQIQLANADI?",
+   "ok": "C 1-iyuldan (1-yan aeroportlar, 1-mart punktlar — faqat ogohlantirish)",
+   "media_ids": [
+    "17922524289515329",
+    "18145411528725278"
+   ],
+   "files": [
+    "stories/2027-01-02-am-q.jpg",
+    "stories/2027-01-02-am-a.jpg"
    ]
   }
  ],
@@ -2003,6 +2043,27 @@
    "error": "uz/tash mozaika koordinatalari repoda yozilmagan edi",
    "next": "uz: mosaic('uz',8,52,78,30,50); tash: mosaic('tash',9,68.3,71.6,39.8,42.6) — ishladi, kadr to'liq",
    "resolved": "2027-01-01 pm"
+  },
+  {
+   "date": "2027-01-02",
+   "step": "muhit (repo ulash)",
+   "error": "add_repo vositasi sessiyada yo'q (am)",
+   "next": "mavjud klon bilan davom et",
+   "resolved": "2027-01-02 am: push ishladi"
+  },
+  {
+   "date": "2027-01-02",
+   "step": "mix.sh audio",
+   "error": "loudnorm yana 96 kHz aac (am)",
+   "next": "mix'dan keyin -c:v copy -ar 48000 (mix.sh tuzatish — muallif qarori)",
+   "resolved": "2027-01-02 am: 48 kHz ga qayta kodlandi"
+  },
+  {
+   "date": "2027-01-02",
+   "step": "Pages havola",
+   "error": "push'dan keyin ~110 s 404",
+   "next": "odatiy deploy kechikishi, 3 daqiqagacha kut",
+   "resolved": "2027-01-02 am: 200 video/mp4"
   }
  ],
  "notes": "status: ready / posted / failed. Muallif tasdiqladi 18-dek 2026 20:47; jadval 19-dekdan.",
@@ -6659,13 +6720,97 @@
     }
    ],
    "takeaway": "Bayram kunlari (31-dek, 1-yan) postlari juda past: 1-yanvardan 1,7k (skip 39%), kontrakt 3,8k; 31-dek obuna 0. Yashash minimumi 51k va go'sht 78k hali o'sishda. Eng kuchli ulashish hamon gaz (2,8%) va ko'chish (4%)."
+  },
+  {
+   "taken_at": "2027-01-02T09:00+05:00",
+   "period": "last_30dT (Windsor 21 media)",
+   "followers_total": 2380,
+   "new_followers_by_day": {
+    "2026-12-26": 54,
+    "2026-12-27": 68,
+    "2026-12-28": 32,
+    "2026-12-29": 16,
+    "2026-12-30": 37,
+    "2026-12-31": 18,
+    "2027-01-01": 0
+   },
+   "media": [
+    {
+     "date": "2027-01-01",
+     "slug": "chaqaloqlar (trial, ~13 soat)",
+     "views": 4769,
+     "shares": 8,
+     "skip_rate_pct": 35.6,
+     "avg_watch_s": 16.4
+    },
+    {
+     "date": "2027-01-01",
+     "slug": "kontrakt (regular, ~29 soat)",
+     "views": 5175,
+     "shares": 4,
+     "skip_rate_pct": 27.9,
+     "avg_watch_s": 14.7
+    },
+    {
+     "date": "2026-12-31",
+     "slug": "1-yanvardan (trial)",
+     "views": 2126,
+     "shares": 7,
+     "skip_rate_pct": 40.3,
+     "avg_watch_s": 12.6
+    },
+    {
+     "date": "2026-12-30",
+     "slug": "jarimalar (seriya 1)",
+     "views": 12281,
+     "shares": 127,
+     "share_pct": 1.03,
+     "skip_rate_pct": 27.1,
+     "avg_watch_s": 19.4
+    },
+    {
+     "date": "2026-12-29",
+     "slug": "yashash-minimumi",
+     "views": 51549,
+     "shares": 198,
+     "share_pct": 0.38,
+     "comments": 290,
+     "skip_rate_pct": 22.3,
+     "avg_watch_s": 20.5
+    },
+    {
+     "date": "2026-12-27",
+     "slug": "gosht",
+     "views": 78408,
+     "shares": 168,
+     "skip_rate_pct": 25.0
+    },
+    {
+     "date": "2026-12-20",
+     "slug": "gaz-import",
+     "views": 662985,
+     "shares": 18610,
+     "share_pct": 2.81,
+     "skip_rate_pct": 25.6,
+     "avg_watch_s": 25.9
+    },
+    {
+     "date": "2026-12-04",
+     "slug": "qashqadaryodan-ketish",
+     "views": 178471,
+     "shares": 7042,
+     "share_pct": 3.95
+    }
+   ],
+   "takeaway": "Bayram kunlari (31-dek – 1-yan) 2–5k ko'rish, 1-yanvar 0 yangi obunachi; jarimalar (qo'shnilar) ulashish 1% — bayramdagi eng yaxshisi. Qo'shni davlat solishtiruvi va ko'chish/gaz kabi shaxsan tegadigan mavzular ulashishda kuchliroq."
   }
  ],
  "next_promise": {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slot": "am",
-  "topic": "Qozog'iston ruxsatnomasi (QazETA) — PIPELINE bayram rejasi 7-band, V2",
-  "series": "run hal qiladi",
-  "notes": "1-yan am va pm videolari ikkalasi ham 'Obuna bo'ling, ertaga: Qozog'istonga endi ruxsatnoma kerakmi?' dedi."
+  "topic": "Biz va qo'shnilar 2-qism: MASHINA — Cobalt kimga qimmat? (PIPELINE seriya bo'limi, narx/oylikni yangilab qayta hisobla)",
+  "series": "biz-va-qoshnilar",
+  "episode": 2,
+  "notes": "2-yan am videosi 'Obuna bo'ling — ertaga: Cobalt kimga qimmat?' dedi. 2-yan pm: Viloyatlar (HO) — va'dani o'zgartirmasin."
  }
 }
